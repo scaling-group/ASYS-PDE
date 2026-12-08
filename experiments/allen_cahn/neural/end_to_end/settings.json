@@ -1,0 +1,18 @@
+{
+  "wall_seconds": 12600,
+  "sweep_seconds": 3600,
+  "final_fits": 6,
+  "final_margin_seconds": 60,
+  "counts": [4096, 512, 64],
+  "save_reserve_seconds": 15,
+  "guards_per_1200_seconds": {"steps": 100000, "closures": 20000},
+  "adam": {"lr_start": 0.001, "lr_end": 0.0001},
+  "configs": [
+    {"name": "d4w64-lbfgs", "depth": 4, "width": 64, "adam_fraction": 0},
+    {"name": "d4w64-adam-lbfgs", "depth": 4, "width": 64, "adam_fraction": 0.3333333333333333},
+    {"name": "d4w128-lbfgs", "depth": 4, "width": 128, "adam_fraction": 0},
+    {"name": "d4w128-adam-lbfgs", "depth": 4, "width": 128, "adam_fraction": 0.3333333333333333},
+    {"name": "d6w64-lbfgs", "depth": 6, "width": 64, "adam_fraction": 0},
+    {"name": "d6w64-adam-lbfgs", "depth": 6, "width": 64, "adam_fraction": 0.3333333333333333}
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "config": {
+    "steps": 200000,
+    "lr": 0.001,
+    "decay_rate": 0.9,
+    "decay_steps": 2000,
+    "weighting": "grad_norm",
+    "weight_every": 1000,
+    "weight_momentum": 0.9,
+    "log_every": 1000,
+    "eval_every": 10000,
+    "seed": 0,
+    "extra": {
+      "out": "states/seed0",
+      "steps": 200000,
+      "batch": 4096,
+      "arch": "mlp",
+      "fourier_scale": 2.0,
+      "tf32": false,
+      "compile": false,
+      "seed": 0,
+      "log_every": 1000,
+      "eval_every": 10000
+    }
+  },
+  "final": {
+    "step": 199999,
+    "seconds": 4154.662928845035,
+    "steps_per_s": 46.665308348831516,
+    "loss": 1.438010421850322e-08,
+    "lr": 2.6561398887587545e-08,
+    "loss_ics": 3.0208802126452383e-10,
+    "loss_res": 2.0350835683302648e-08,
+    "w_ics": 12.125708394305152,
+    "w_res": 0.526615839795294,
+    "val_res": 1.6005587744061245e-08,
+    "val_ics": 3.0199479028603093e-10
+  },
+  "seconds": 4154.738856842043,
+  "parameters": 265090,
+  "max_memory_gb": 0.6101584434509277,
+  "device": "NVIDIA A40"
+}

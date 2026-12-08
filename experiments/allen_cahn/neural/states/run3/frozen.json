@@ -1,0 +1,13 @@
+{
+  "fit": "final-0",
+  "config": {
+    "name": "d6w64-adam-lbfgs",
+    "depth": 6,
+    "width": 64,
+    "adam_fraction": 0.3333333333333333
+  },
+  "best_loss": 0.00011195556855550131,
+  "parameters": 21121,
+  "initialization_seed": 2028110421,
+  "selected_sha256": "8803307bb91980240921f825bb0d4e7cb51ab94cb6242f6ac046f39e1a5300c2"
+}

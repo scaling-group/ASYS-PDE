@@ -1,0 +1,230 @@
+diff --git a/src/scaling_evolve/providers/agent/codex_hooks.py b/src/scaling_evolve/providers/agent/codex_hooks.py
+index 08c3fd1c..6362f64b 100644
+--- a/src/scaling_evolve/providers/agent/codex_hooks.py
++++ b/src/scaling_evolve/providers/agent/codex_hooks.py
+@@ -62,7 +62,7 @@ def codex_hooks_payload(*, repo_root: Path | None = None) -> dict[str, object]:
+         "hooks": {
+             "PreToolUse": [
+                 {
+-                    "matcher": "Bash|Read|Edit|Write|MultiEdit|Glob|Grep",
++                    "matcher": "Bash|Read|Edit|Write|MultiEdit|Glob|Grep|WebFetch|WebSearch",
+                     "hooks": [{"type": "command", "command": hook_command}],
+                 }
+             ],
+diff --git a/src/scaling_evolve/providers/agent/hooks/workspace_guard.py b/src/scaling_evolve/providers/agent/hooks/workspace_guard.py
+index 9ead652b..874c89ca 100644
+--- a/src/scaling_evolve/providers/agent/hooks/workspace_guard.py
++++ b/src/scaling_evolve/providers/agent/hooks/workspace_guard.py
+@@ -28,7 +28,8 @@ _ROLLOUT_PROMPT_CONFIG_RELATIVE_PATH = Path(".hooks/rollout_prompts.json")
+ 
+ 
+ def _resolve(path_str: str, cwd: Path) -> Path:
+-    candidate = Path(path_str)
++    # Expand both `~/x` and `$HOME/x` to a path under the user's home directory.
++    candidate = Path(os.path.expandvars(path_str)).expanduser()
+     if not candidate.is_absolute():
+         candidate = cwd / candidate
+     return candidate.expanduser().resolve(strict=False)
+@@ -50,10 +51,30 @@ def _find_config(cwd: Path) -> Path | None:
+     return None
+ 
+ 
++def _infer_solver_workspace(cwd: Path) -> Path | None:
++    """EvE phase-2 rollouts run in `<run_root>/solver_workspaces/<workspace>` without a
++    `.sandbox_config.json`; treat that workspace as the sandbox so the path checks apply."""
++
++    for candidate in (cwd, *cwd.parents):
++        if candidate.parent.name == "solver_workspaces":
++            return candidate
++    return None
++
++
++def _is_own_claude_session_dir(path: Path, own_workspace: Path) -> bool:
++    """Claude Code keeps this workspace's session files (incl. persisted tool output)
++    under `~/.claude/projects/<workspace path with non-alphanumerics as dashes>/`."""
++
++    key = re.sub(r"[^A-Za-z0-9]", "-", str(own_workspace))
++    session_dir = (Path.home() / ".claude" / "projects" / key).resolve(strict=False)
++    return _is_under(path, session_dir)
++
++
+ def _load_config(cwd: Path) -> tuple[Path | None, list[Path]]:
+     config_path = _find_config(cwd)
+     if config_path is None:
+-        return (None, [])
++        inferred = _infer_solver_workspace(cwd)
++        return (inferred.resolve(strict=False) if inferred else None, [])
+     payload = json.loads(config_path.read_text(encoding="utf-8"))
+     own_workspace_raw = payload.get("own_workspace")
+     own_workspace = (
+@@ -267,6 +288,100 @@ def _string(value: object) -> str | None:
+     return value if isinstance(value, str) else None
+ 
+ 
++_KILL_BY_NAME_RE = re.compile(r"(?<![\w.-])(pkill|killall)(?![\w.-])")
++_XARGS_KILL_RE = re.compile(r"\bxargs\b[^;&|\n]*(?<![\w.-])kill(?![\w.-])")
++_KILL_RE = re.compile(r"(?<![\w.-])kill(?![\w.-])")
++_PID_LOOKUP_RE = re.compile(r"(?<![\w.-])(pgrep|pidof|lsof|ps)(?![\w.-])")
++_KILL_GROUP_RE = re.compile(r"(?<![\w.-])kill\s+(?:-\S+\s+)*(?:--\s+-\d|-1\b(?!\s+\S)|0\b)")
++_KILL_ADVICE = (
++    "workers share this machine with other runs, so processes may only be stopped by "
++    "the PID you recorded when you started them (e.g. `cmd & echo $! > job.pid`, then "
++    "`kill $(cat job.pid)` or `kill %1`)."
++)
++
++
++_WEB_TOOLS = {"WebFetch", "WebSearch"}
++_NETWORK_RE = re.compile(
++    r"(?<![\w.-])(curl|wget|lynx|w3m|aria2c|httpie|nc|ncat|telnet|ftp)(?![\w.-])"
++    r"|https?://|\burllib\b|\brequests\.(get|post|Session)|\bhttp\.client\b|\bsocket\.create_connection"
++)
++
++
++# Network use inside code a rollout writes or runs (imports and calls, not bare URLs:
++# docstrings legitimately cite papers by URL).
++_NETWORK_CODE_RE = re.compile(
++    r"^\s*(import|from)\s+(urllib|urllib3|requests|httpx|aiohttp|http\.client|http|socket|ftplib|"
++    r"smtplib|telnetlib|websocket|websockets|pycurl)\b"
++    r"|\b(urlopen|urlretrieve|create_connection|getaddrinfo)\s*\("
++    r"|\brequests\.(get|post|put|head|Session)\s*\("
++    r"|\brequire\(\s*['\"](http|https|net|axios|node-fetch)['\"]\s*\)|\bfetch\(\s*['\"`]https?:"
++    r"|\b(curl|wget)\s+[-\w]*\s*['\"]?https?:",
++    re.M,
++)
++_SCRIPT_SUFFIXES = (".py", ".js", ".mjs", ".sh", ".zsh", ".bash")
++
++
++def _check_network_code(text: str, where: str) -> None:
++    if _NETWORK_CODE_RE.search(text):
++        _block(f"{where} contains network calls; network access is disabled for rollouts.")
++
++
++def _check_scripts_in_command(tokens: list[str], cwd: Path) -> None:
++    for token in tokens:
++        token = token.rstrip(";|&>)")
++        if not token.endswith(_SCRIPT_SUFFIXES):
++            continue
++        path = _resolve(token, cwd)
++        try:
++            if path.is_file() and path.stat().st_size < 2_000_000:
++                _check_network_code(path.read_text(encoding="utf-8", errors="ignore"), f"script {token}")
++        except OSError:
++            continue
++
++
++def _check_network(command: str) -> None:
++    """Rollouts of the matched ablation run offline: no fetching from the network."""
++
++    if _NETWORK_RE.search(command):
++        _block("network access is disabled for rollouts (no curl/wget/URLs/HTTP clients); "
++               "work from the task files, the workspace and what you know.")
++
++
++_REMOTE_COPY_RE = re.compile(r"(?<![\w.-])(ssh|scp|sftp|rsync)(?![\w.-])")
++
++
++def _check_remote_access(command: str) -> None:
++    """Rollouts have no business on other hosts (the evaluation runs elsewhere)."""
++
++    if _REMOTE_COPY_RE.search(command):
++        _block("ssh/scp/sftp/rsync are not available to rollouts; work inside your workspace.")
++
++
++_KILL_SCHEDULER_RE = re.compile(
++    r"(?<![\w.-])kill\s+(?:-\S+\s+)*?(?:-s\s+)?-?(?:SIG)?(CONT|STOP|TSTP|19|17|18)(?![\w])"
++)
++_DEVICE_PATHS = ("/dev/null", "/dev/stdout", "/dev/stderr", "/dev/stdin", "/dev/tty",
++                 "/dev/zero", "/dev/random", "/dev/urandom", "/dev/fd/")
++
++
++def _check_process_kill(command: str) -> None:
++    """Refuse kills that select processes by name or pattern machine-wide."""
++
++    if _KILL_SCHEDULER_RE.search(command):
++        _block("the host pauses and resumes rollout processes itself to share the machine "
++               "(at most one compute process per workspace runs at a time; the others wait "
++               "and resume automatically). Do not send STOP/CONT; start fewer jobs at once.")
++
++    if _KILL_BY_NAME_RE.search(command):
++        _block("pkill/killall match processes of every run on this machine; " + _KILL_ADVICE)
++    if _XARGS_KILL_RE.search(command):
++        _block("kill fed by a process search can hit other runs; " + _KILL_ADVICE)
++    if _KILL_RE.search(command) and _PID_LOOKUP_RE.search(command):
++        _block("kill combined with pgrep/ps/pidof/lsof selects by name; " + _KILL_ADVICE)
++    if _KILL_GROUP_RE.search(command):
++        _block("kill of a process group, 0 or -1 can hit other runs; " + _KILL_ADVICE)
++
++
+ def _check_bash_command(
+     command: str,
+     *,
+@@ -287,17 +402,30 @@ def _check_bash_command(
+             raw_paths.append(token)
+ 
+     workspace_root = own_workspace.parent
++    # `cd sub && cmd ../x`: relative paths may be meant from a directory the command
++    # changes into; accept such a base only if it is itself inside the own workspace.
++    bases = [cwd]
++    for previous, token in zip(tokens, tokens[1:]):
++        if previous == "cd" and not token.startswith("-"):
++            target = _resolve(token.rstrip(";|&>)"), cwd)
++            if _is_under(target, own_workspace):
++                bases.append(target)
+     seen: set[str] = set()
+     for raw_path in raw_paths:
+         raw_path = raw_path.rstrip(";|&>)")
+         if not raw_path or raw_path in seen:
+             continue
+         seen.add(raw_path)
+-        resolved = _resolve(raw_path, cwd)
++        candidates = [_resolve(raw_path, base) for base in bases]
++        resolved = next((c for c in candidates if _is_under(c, own_workspace)), candidates[0])
++        if str(resolved).startswith(_DEVICE_PATHS) or raw_path.startswith(_DEVICE_PATHS):
++            continue
+         if _is_evaluator_path(resolved, evaluator_dirs):
+             _block(f"Bash evaluator source is off-limits: {resolved}")
+         if _is_claude_background_task_output(resolved, session_id):
+             continue
++        if _is_own_claude_session_dir(resolved, own_workspace):
++            continue
+         if _is_under(resolved, own_workspace):
+             continue
+         if _is_under(resolved, workspace_root):
+@@ -317,6 +445,26 @@ def main() -> None:
+         if event_name == "PreToolUse":
+             tool_name = str(hook_input.get("tool_name", ""))
+             tool_input = hook_input.get("tool_input", {})
++            if tool_name in _WEB_TOOLS:
++                _block(f"{tool_name} is disabled for rollouts; the study runs without web access.")
++            if tool_name == "Bash":
++                # Applies with or without a sandbox config: rollouts share the host.
++                command = tool_input.get("command", "")
++                if isinstance(command, str) and command:
++                    _check_process_kill(command)
++                    _check_remote_access(command)
++                    _check_network(command)
++                    _check_network_code(command, "command")
++                    try:
++                        _check_scripts_in_command(shlex.split(command), cwd)
++                    except ValueError:
++                        _check_scripts_in_command(command.split(), cwd)
++            if tool_name in {"Write", "Edit", "MultiEdit"}:
++                parts = [tool_input.get("content"), tool_input.get("new_string")]
++                parts += [e.get("new_string") for e in tool_input.get("edits", []) if isinstance(e, dict)]
++                text = "\n".join(p for p in parts if isinstance(p, str))
++                if text:
++                    _check_network_code(text, f"{tool_name} content")
+             own_workspace, evaluator_dirs = _load_config(cwd)
+             if own_workspace is None:
+                 raise SystemExit(0)
+@@ -345,6 +493,10 @@ def main() -> None:
+                 _is_claude_background_task_output(resolved, _string(hook_input.get("session_id")))
+             ):
+                 raise SystemExit(0)
++            if tool_name not in {"Edit", "Write", "MultiEdit"} and _is_own_claude_session_dir(
++                resolved, own_workspace
++            ):
++                raise SystemExit(0)
+             workspace_root = own_workspace.parent
+             if tool_name in {"Edit", "Write", "MultiEdit"} and not _is_under(
+                 resolved, own_workspace

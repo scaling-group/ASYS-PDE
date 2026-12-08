@@ -329,7 +329,7 @@ Make the smallest defensible change, keep unrelated files untouched, and validat
 """
 
 [[skills.config]]
-path = "/Users/me/.agents/skills/docs-editor/SKILL.md"
+path = "/path/to/.agents/skills/docs-editor/SKILL.md"
 enabled = false
 ```
 

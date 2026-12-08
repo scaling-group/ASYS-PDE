@@ -1,4 +1,4 @@
-"""Frozen radial Fujita formulas, response swaps and neural controls."""
+"""Frozen radial Fujita formulas, response swaps and the standard end-to-end PINN record."""
 import argparse
 import importlib.util
 import json
@@ -46,7 +46,7 @@ def assess(model, radii, times, truth):
 
 
 def residuals(model):
-    """Original fitting samples and the manuscript's independent neural-control samples."""
+    """Original fitting samples and the manuscript's independent samples."""
     sys.path.insert(0, str(ROOT / 'neural/sources'))
     from fujita_problem import Problem
 
@@ -90,26 +90,28 @@ def evaluate(reference, cases):
                 model = formula(arm, ROOT/'response_swap'/f'{state}.pt')
                 rows.append(dict(case='response-swap', state=state, response=arm,
                                  **residuals(model), **assess(model, radii, times, truth)))
-    for sampling in ('dense', 'sparse'):
-        if sampling not in cases:
-            continue
-        sys.path.insert(0, str(ROOT / 'neural'))
-        from neural import Neural
-        for seed in (2026110501, 2026110511, 2026110521):
-            for budget, name in ((600, 'checkpoint600.pt'), (3600, 'selected.pt')):
-                model = Neural(seed).double()
-                model.load_state_dict(torch.load(ROOT/f'neural/states/{sampling}/{seed}'/name,
-                                                  map_location='cpu', weights_only=True), strict=True)
-                rows.append(dict(case=sampling, seed=seed, budget_seconds=budget,
-                                 **assess(model, radii, times, truth)))
+    if 'standard-pinn' in cases:
+        sys.path.insert(0, str(ROOT / 'neural/standard'))
+        from model import Neural
+        for run in (1, 2, 3):
+            folder = ROOT / f'neural/standard/states/run{run}'
+            record = json.loads((folder / 'run.json').read_text())
+            chosen = record['selected_config']
+            model = Neural(record['selected_seed'], chosen['depth'], chosen['width']).double()
+            model.load_state_dict(torch.load(folder / 'selected.pt', map_location='cpu', weights_only=True),
+                                  strict=True)
+            rows.append(dict(case='standard-pinn', run=run, selected_fit=record['selected_fit'],
+                             seed=record['selected_seed'], parameters=record['parameters'],
+                             selected_config=chosen, selected_training_loss=record['selected_training_loss'],
+                             **residuals(model), **assess(model, radii, times, truth)))
     return dict(units='Field errors are percentages; radial measure is dr, core radius is 0.5. Residual diagnostics are normalized MSEs.', rows=rows)
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--reference', type=Path, required=True)
-    parser.add_argument('--cases', nargs='+', choices=('selected','dense','sparse','response-swap'),
-                        default=('selected','dense','sparse','response-swap'))
+    parser.add_argument('--cases', nargs='+', choices=('selected','response-swap','standard-pinn'),
+                        default=('selected','response-swap','standard-pinn'))
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
     torch.set_num_threads(1)

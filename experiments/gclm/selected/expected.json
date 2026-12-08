@@ -7,9 +7,9 @@
   "K": 0.4121828309082989,
   "tail_balance_error_percent": 0.0024930384652677162,
   "provenance": {
-    "source": "paper-assets/asys/data/figure-data/gclm.json",
+    "source": "gCLM selected H3 tail readout",
     "source_sha256": "c389e4082a81009e0d9e9cbe85e3aa55f0eaf48c1bc4caf44d93811dc5c212d2",
-    "upstream_tail_readout": "output/results-overview-sample/gclm-nls-source-readouts.json",
+    "upstream_tail_readout": "gCLM/NLS source readouts (manuscript working data)",
     "original_values": [
       "beta",
       "alpha",

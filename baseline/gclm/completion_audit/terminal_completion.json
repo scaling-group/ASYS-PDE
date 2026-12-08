@@ -1,0 +1,2469 @@
+{
+  "completed_terminal_schedule_updates": 20000,
+  "matched_coarse_seconds": 1800,
+  "matched_terminal_pool_size": 2,
+  "matched_condition_reference_readout": "experiments/gclm/ablation/results/runs.json",
+  "replay_cpu_seconds": 113474,
+  "post_hoc_pbs": {
+    "job_id": "1624207.<pbs-server>",
+    "exit_status": 0,
+    "cpu_seconds": 207,
+    "wall_seconds": 221
+  },
+  "replay_pbs": [
+    {
+      "job_id": "1620068.<pbs-server>",
+      "exit_status": 0,
+      "cpu_seconds": 7323,
+      "wall_seconds": 7403
+    },
+    {
+      "job_id": "1620167.<pbs-server>",
+      "exit_status": 0,
+      "cpu_seconds": 13113,
+      "wall_seconds": 13232
+    },
+    {
+      "job_id": "1620638.<pbs-server>",
+      "exit_status": 0,
+      "cpu_seconds": 11657,
+      "wall_seconds": 11770
+    },
+    {
+      "job_id": "1620874.<pbs-server>",
+      "exit_status": 0,
+      "cpu_seconds": 9027,
+      "wall_seconds": 9116
+    },
+    {
+      "job_id": "1621533.<pbs-server>",
+      "exit_status": 0,
+      "cpu_seconds": 12514,
+      "wall_seconds": 12624
+    },
+    {
+      "job_id": "1622824.<pbs-server>",
+      "exit_status": 0,
+      "cpu_seconds": 11305,
+      "wall_seconds": 11412
+    },
+    {
+      "job_id": "1623798.<pbs-server>",
+      "exit_status": 0,
+      "cpu_seconds": 3255,
+      "wall_seconds": 3302
+    },
+    {
+      "job_id": "1620352.<pbs-server>",
+      "exit_status": 0,
+      "cpu_seconds": 11232,
+      "wall_seconds": 11334
+    },
+    {
+      "job_id": "1620697.<pbs-server>",
+      "exit_status": 0,
+      "cpu_seconds": 11196,
+      "wall_seconds": 11310
+    },
+    {
+      "job_id": "1620981.<pbs-server>",
+      "exit_status": 0,
+      "cpu_seconds": 7858,
+      "wall_seconds": 7943
+    },
+    {
+      "job_id": "1621826.<pbs-server>",
+      "exit_status": 0,
+      "cpu_seconds": 8045,
+      "wall_seconds": 8122
+    },
+    {
+      "job_id": "1622513.<pbs-server>",
+      "exit_status": 0,
+      "cpu_seconds": 6949,
+      "wall_seconds": 7022
+    }
+  ],
+  "selections": [
+    {
+      "run": "v0-symbolic-s0",
+      "original_winner": "20261121_191018_step_5_6eb7d9d6a585",
+      "original_score": -8.234579381857198e-11,
+      "original_relative_l2": 7.85946380420069e-06,
+      "original_abs_beta_error": 8.882710693658424e-07,
+      "winner": {
+        "workspace": "20261121_191018_step_5_6eb7d9d6a585",
+        "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-191450-20261121_191018_step_5_6eb7d9d6a585-27019",
+        "original_score": -8.234579381857198e-11,
+        "completed_score": -8.16500920894708e-11,
+        "terminal": "terminal-00",
+        "native_score": -8.16500920894708e-11,
+        "path": "<scratch>/fex-terminal/v0-symbolic-s0/1602331.<pbs-server>/terminal-00",
+        "replayed": true,
+        "relative_l2": 7.07240841404665e-06,
+        "absolute_beta_error": 7.505852684941416e-07
+      },
+      "candidates": [
+        {
+          "workspace": null,
+          "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-105321-20261121_105321_seed-23822",
+          "original_score": -5.067924149887098e-07,
+          "completed_score": -5.067924149887098e-07,
+          "terminal": "terminal-01",
+          "native_score": -5.067924149887098e-07,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-105321-20261121_105321_seed-23822/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_114701_step_1_5d01de233e46",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-114948-20261121_114701_step_1_5d01de233e46-24196",
+          "original_score": -1.737921273188901e-09,
+          "completed_score": -1.737921273188901e-09,
+          "terminal": "terminal-00",
+          "native_score": -1.737921273188901e-09,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-114948-20261121_114701_step_1_5d01de233e46-24196/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_114701_step_1_692043c3cef2",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-114849-20261121_114701_step_1_692043c3cef2-28220",
+          "original_score": -1.7379212740184902e-09,
+          "completed_score": -1.7379212740184902e-09,
+          "terminal": "terminal-00",
+          "native_score": -1.7379212740184902e-09,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-114849-20261121_114701_step_1_692043c3cef2-28220/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_144933_step_2_57b6d8df82db",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-145245-20261121_144933_step_2_57b6d8df82db-19626",
+          "original_score": -1.2530728608029291e-09,
+          "completed_score": -1.2530728608029291e-09,
+          "terminal": "terminal-01",
+          "native_score": -1.2530728608029291e-09,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-145245-20261121_144933_step_2_57b6d8df82db-19626/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_144933_step_2_849723f8e942",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-145434-20261121_144933_step_2_849723f8e942-15043",
+          "original_score": -4.096582665933361e-10,
+          "completed_score": -4.096582665933361e-10,
+          "terminal": "terminal-00",
+          "native_score": -4.096582665933361e-10,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-145434-20261121_144933_step_2_849723f8e942-15043/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_155604_step_3_56be6702e213",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-155911-20261121_155604_step_3_56be6702e213-22309",
+          "original_score": -4.096582665933361e-10,
+          "completed_score": -4.096582665933361e-10,
+          "terminal": "terminal-01",
+          "native_score": -4.096582665933361e-10,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-155911-20261121_155604_step_3_56be6702e213-22309/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_155604_step_3_dda76fd48646",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-155918-20261121_155604_step_3_dda76fd48646-21762",
+          "original_score": -1.648752870591262e-09,
+          "completed_score": -1.648752870591262e-09,
+          "terminal": "terminal-01",
+          "native_score": -1.648752870591262e-09,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-155918-20261121_155604_step_3_dda76fd48646-21762/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_175825_step_4_a3417a5ba93c",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-180252-20261121_175825_step_4_a3417a5ba93c-11412",
+          "original_score": -1.1892056895976787e-09,
+          "completed_score": -1.1892056895976787e-09,
+          "terminal": "terminal-01",
+          "native_score": -1.1892056895976787e-09,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-180252-20261121_175825_step_4_a3417a5ba93c-11412/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_175825_step_4_c0d60d1facc4",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-180056-20261121_175825_step_4_c0d60d1facc4-26477",
+          "original_score": -1.4652227468134892e-09,
+          "completed_score": -1.4577357018508754e-09,
+          "terminal": "terminal-01",
+          "native_score": -1.4577357018508754e-09,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s0/1602077.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_191018_step_5_6eb7d9d6a585",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-191450-20261121_191018_step_5_6eb7d9d6a585-27019",
+          "original_score": -8.234579381857198e-11,
+          "completed_score": -8.16500920894708e-11,
+          "terminal": "terminal-00",
+          "native_score": -8.16500920894708e-11,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s0/1602331.<pbs-server>/terminal-00",
+          "replayed": true,
+          "relative_l2": 7.07240841404665e-06,
+          "absolute_beta_error": 7.505852684941416e-07
+        },
+        {
+          "workspace": "20261121_191018_step_5_8b968193df45",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-191931-20261121_191018_step_5_8b968193df45-15867",
+          "original_score": -1.0517505390420134e-10,
+          "completed_score": -1.0517505383298167e-10,
+          "terminal": "terminal-00",
+          "native_score": -1.0517505383298167e-10,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s0/1602336.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_203705_step_6_8d8a43776014",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-204005-20261121_203705_step_6_8d8a43776014-3943",
+          "original_score": -1.9220543645340662e-10,
+          "completed_score": -1.917607427487955e-10,
+          "terminal": "terminal-01",
+          "native_score": -1.917607427487955e-10,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s0/1602595.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_203705_step_6_c29fbab25f9d",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-204033-20261121_203705_step_6_c29fbab25f9d-32140",
+          "original_score": -3.073454789007037e-10,
+          "completed_score": -2.8995551175619533e-10,
+          "terminal": "terminal-01",
+          "native_score": -2.8995551175619533e-10,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s0/1602596.<pbs-server>/terminal-01",
+          "replayed": true
+        }
+      ],
+      "winner_changed": false,
+      "completed_winner_score_ties": 1,
+      "replayed_terminal_count": 9
+    },
+    {
+      "run": "v0-symbolic-s1",
+      "original_winner": "20261121_175825_step_4_2d8928e75a47",
+      "original_score": -3.65240872943901e-12,
+      "original_relative_l2": 7.261051502841632e-06,
+      "original_abs_beta_error": 9.636850258898377e-07,
+      "winner": {
+        "workspace": "20261121_175825_step_4_2d8928e75a47",
+        "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-180111-20261121_175825_step_4_2d8928e75a47-2657",
+        "original_score": -3.65240872943901e-12,
+        "completed_score": -3.6515287399263566e-12,
+        "terminal": "terminal-01",
+        "native_score": -3.6515287399263566e-12,
+        "path": "<scratch>/fex-terminal/v0-symbolic-s1/1602078.<pbs-server>/terminal-01",
+        "replayed": true,
+        "relative_l2": 7.250853805079896e-06,
+        "absolute_beta_error": 9.615464613421665e-07
+      },
+      "candidates": [
+        {
+          "workspace": null,
+          "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-105323-20261121_105323_seed-25637",
+          "original_score": -5.067924149887098e-07,
+          "completed_score": -5.067924149887098e-07,
+          "terminal": "terminal-01",
+          "native_score": -5.067924149887098e-07,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-105323-20261121_105323_seed-25637/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_114702_step_1_743fee2c01d7",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-114923-20261121_114702_step_1_743fee2c01d7-20735",
+          "original_score": -6.311383198698847e-09,
+          "completed_score": -6.311383198698847e-09,
+          "terminal": "terminal-00",
+          "native_score": -6.311383198698847e-09,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-114923-20261121_114702_step_1_743fee2c01d7-20735/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_114702_step_1_b29d0e6a878f",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-115121-20261121_114702_step_1_b29d0e6a878f-28917",
+          "original_score": -1.7379212740184902e-09,
+          "completed_score": -1.7379212740184902e-09,
+          "terminal": "terminal-00",
+          "native_score": -1.7379212740184902e-09,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-115121-20261121_114702_step_1_b29d0e6a878f-28917/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_144922_step_2_11c8a4e0de54",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-145235-20261121_144922_step_2_11c8a4e0de54-17888",
+          "original_score": -2.9256236899302984e-11,
+          "completed_score": -2.9256236899302984e-11,
+          "terminal": "terminal-00",
+          "native_score": -2.9256236899302984e-11,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-145235-20261121_144922_step_2_11c8a4e0de54-17888/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_144922_step_2_495ae350aaf0",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-145220-20261121_144922_step_2_495ae350aaf0-21802",
+          "original_score": -2.9256236899302984e-11,
+          "completed_score": -2.9256236899302984e-11,
+          "terminal": "terminal-00",
+          "native_score": -2.9256236899302984e-11,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-145220-20261121_144922_step_2_495ae350aaf0-21802/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_155540_step_3_426b118f6115",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-155857-20261121_155540_step_3_426b118f6115-27524",
+          "original_score": -1.0198490367156767e-09,
+          "completed_score": -1.019195213002427e-09,
+          "terminal": "terminal-00",
+          "native_score": -1.019195213002427e-09,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s1/1601832.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_155540_step_3_cd9e72f3cc89",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-155848-20261121_155540_step_3_cd9e72f3cc89-30973",
+          "original_score": -4.150955568693365e-09,
+          "completed_score": -4.150955568693365e-09,
+          "terminal": "terminal-00",
+          "native_score": -4.150955568693365e-09,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-155848-20261121_155540_step_3_cd9e72f3cc89-30973/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_175825_step_4_23cc21e8975c",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-180041-20261121_175825_step_4_23cc21e8975c-10897",
+          "original_score": -4.092492040127896e-11,
+          "completed_score": -3.7685512907885706e-11,
+          "terminal": "terminal-01",
+          "native_score": -3.7685512907885706e-11,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s1/1602076.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_175825_step_4_2d8928e75a47",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-180111-20261121_175825_step_4_2d8928e75a47-2657",
+          "original_score": -3.65240872943901e-12,
+          "completed_score": -3.6515287399263566e-12,
+          "terminal": "terminal-01",
+          "native_score": -3.6515287399263566e-12,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s1/1602078.<pbs-server>/terminal-01",
+          "replayed": true,
+          "relative_l2": 7.250853805079896e-06,
+          "absolute_beta_error": 9.615464613421665e-07
+        },
+        {
+          "workspace": "20261121_191106_step_5_134b71699da8",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-191446-20261121_191106_step_5_134b71699da8-9789",
+          "original_score": -4.005508259127054e-10,
+          "completed_score": -4.0055066745829175e-10,
+          "terminal": "terminal-01",
+          "native_score": -4.0055066745829175e-10,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s1/1602330.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_191106_step_5_b8db736b26db",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-191319-20261121_191106_step_5_b8db736b26db-4081",
+          "original_score": -2.8281674330703915e-11,
+          "completed_score": -2.651085359183929e-11,
+          "terminal": "terminal-00",
+          "native_score": -2.651085359183929e-11,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s1/1602306.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_203021_step_6_13c5369b06ae",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-203405-20261121_203021_step_6_13c5369b06ae-8228",
+          "original_score": -9.365448538932344e-10,
+          "completed_score": -7.779199412823387e-10,
+          "terminal": "terminal-00",
+          "native_score": -7.779199412823387e-10,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s1/1602581.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_203021_step_6_fa1010a3c8d7",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-203400-20261121_203021_step_6_fa1010a3c8d7-22608",
+          "original_score": -2.7847355727307416e-10,
+          "completed_score": -2.70573039093451e-10,
+          "terminal": "terminal-01",
+          "native_score": -2.70573039093451e-10,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s1/1602580.<pbs-server>/terminal-01",
+          "replayed": true
+        }
+      ],
+      "winner_changed": false,
+      "completed_winner_score_ties": 1,
+      "replayed_terminal_count": 14
+    },
+    {
+      "run": "v0-symbolic-s2",
+      "original_winner": "20261121_203435_step_6_d9953e7c23d8",
+      "original_score": -3.6042710525598257e-12,
+      "original_relative_l2": 3.873224325733282e-06,
+      "original_abs_beta_error": 3.3748693328838897e-07,
+      "winner": {
+        "workspace": "20261121_203435_step_6_d9953e7c23d8",
+        "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-203706-20261121_203435_step_6_d9953e7c23d8-19841",
+        "original_score": -3.6042710525598257e-12,
+        "completed_score": -3.5798386067030066e-12,
+        "terminal": "terminal-00",
+        "native_score": -3.5798386067030066e-12,
+        "path": "<scratch>/fex-terminal/v0-symbolic-s2/1602592.<pbs-server>/terminal-00",
+        "replayed": true,
+        "relative_l2": 3.840353950934894e-06,
+        "absolute_beta_error": 3.308719148664707e-07
+      },
+      "candidates": [
+        {
+          "workspace": null,
+          "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-105327-20261121_105327_seed-2112",
+          "original_score": -5.067924149887098e-07,
+          "completed_score": -5.067924149887098e-07,
+          "terminal": "terminal-01",
+          "native_score": -5.067924149887098e-07,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-105327-20261121_105327_seed-2112/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_115305_step_1_4cf401d2c46a",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-115525-20261121_115305_step_1_4cf401d2c46a-26008",
+          "original_score": -1.7379212729117082e-09,
+          "completed_score": -1.7379212729117082e-09,
+          "terminal": "terminal-00",
+          "native_score": -1.7379212729117082e-09,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-115525-20261121_115305_step_1_4cf401d2c46a-26008/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_115305_step_1_7c18c9649164",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-115525-20261121_115305_step_1_7c18c9649164-8343",
+          "original_score": -1.7379213879463505e-09,
+          "completed_score": -1.7379212740184902e-09,
+          "terminal": "terminal-00",
+          "native_score": -1.7379212740184902e-09,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s2/1601346.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_144923_step_2_52471e1ea17c",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-145256-20261121_144923_step_2_52471e1ea17c-10883",
+          "original_score": -5.600148888672995e-09,
+          "completed_score": -5.600148888672995e-09,
+          "terminal": "terminal-01",
+          "native_score": -5.600148888672995e-09,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-145256-20261121_144923_step_2_52471e1ea17c-10883/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_144923_step_2_5b1ee396fdc2",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-145216-20261121_144923_step_2_5b1ee396fdc2-12184",
+          "original_score": -1.599994466160648e-08,
+          "completed_score": -1.599994165376614e-08,
+          "terminal": "terminal-01",
+          "native_score": -1.599994165376614e-08,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s2/1601604.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_160140_step_3_6b083080e72b",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-160414-20261121_160140_step_3_6b083080e72b-16772",
+          "original_score": -2.129243502633553e-09,
+          "completed_score": -2.067055303358528e-09,
+          "terminal": "terminal-01",
+          "native_score": -2.067055303358528e-09,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s2/1601850.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_160140_step_3_bf840b12e21b",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-160357-20261121_160140_step_3_bf840b12e21b-3833",
+          "original_score": -2.0954194134102087e-09,
+          "completed_score": -2.0954194134102087e-09,
+          "terminal": "terminal-00",
+          "native_score": -2.0954194134102087e-09,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-160357-20261121_160140_step_3_bf840b12e21b-3833/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_175825_step_4_38273a578af9",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-180204-20261121_175825_step_4_38273a578af9-19375",
+          "original_score": -1.4791546047644093e-11,
+          "completed_score": -1.4791546047644093e-11,
+          "terminal": "terminal-01",
+          "native_score": -1.4791546047644093e-11,
+          "path": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-180204-20261121_175825_step_4_38273a578af9-19375/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_175825_step_4_8013bb878f52",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-180125-20261121_175825_step_4_8013bb878f52-845",
+          "original_score": -4.117453220546371e-10,
+          "completed_score": -4.1122304477005834e-10,
+          "terminal": "terminal-01",
+          "native_score": -4.1122304477005834e-10,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s2/1602079.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_191048_step_5_2fd0452c7ceb",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-191450-20261121_191048_step_5_2fd0452c7ceb-23319",
+          "original_score": -6.462501411663224e-10,
+          "completed_score": -6.454803754900182e-10,
+          "terminal": "terminal-01",
+          "native_score": -6.454803754900182e-10,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s2/1602332.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_191048_step_5_cafb1859b197",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-191335-20261121_191048_step_5_cafb1859b197-26120",
+          "original_score": -2.361110608555771e-07,
+          "completed_score": -2.3611052868110554e-07,
+          "terminal": "terminal-00",
+          "native_score": -2.3611052868110554e-07,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s2/1602307.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_203435_step_6_c093eb901ee0",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-203646-20261121_203435_step_6_c093eb901ee0-3908",
+          "original_score": -7.889411078580322e-10,
+          "completed_score": -6.745642646489115e-10,
+          "terminal": "terminal-00",
+          "native_score": -6.745642646489115e-10,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s2/1602589.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_203435_step_6_d9953e7c23d8",
+          "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-203706-20261121_203435_step_6_d9953e7c23d8-19841",
+          "original_score": -3.6042710525598257e-12,
+          "completed_score": -3.5798386067030066e-12,
+          "terminal": "terminal-00",
+          "native_score": -3.5798386067030066e-12,
+          "path": "<scratch>/fex-terminal/v0-symbolic-s2/1602592.<pbs-server>/terminal-00",
+          "replayed": true,
+          "relative_l2": 3.840353950934894e-06,
+          "absolute_beta_error": 3.308719148664707e-07
+        }
+      ],
+      "winner_changed": false,
+      "completed_winner_score_ties": 1,
+      "replayed_terminal_count": 16
+    },
+    {
+      "run": "v1-symbolic-s0",
+      "original_winner": "20261122_035800_step_5_7997cffccb0b",
+      "original_score": -1.9102652581545357e-12,
+      "original_relative_l2": 2.717402451898013e-06,
+      "original_abs_beta_error": 2.308035343956405e-07,
+      "winner": {
+        "workspace": "20261122_051414_step_6_86d6e2d8eaad",
+        "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-051752-20261122_051414_step_6_86d6e2d8eaad-19959",
+        "original_score": -8.29346756240526e-12,
+        "completed_score": -1.2583222659213088e-12,
+        "terminal": "terminal-00",
+        "native_score": -1.2583222659213088e-12,
+        "path": "<scratch>/fex-terminal/v1-symbolic-s0/1605051.<pbs-server>/terminal-00",
+        "replayed": true,
+        "relative_l2": 3.7733593079365788e-06,
+        "absolute_beta_error": 3.206974760194825e-07
+      },
+      "candidates": [
+        {
+          "workspace": null,
+          "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261121-214116-20261121_214116_seed-28652",
+          "original_score": -5.067924149887098e-07,
+          "completed_score": -5.067924149887098e-07,
+          "terminal": "terminal-01",
+          "native_score": -5.067924149887098e-07,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261121-214116-20261121_214116_seed-28652/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_224852_step_1_247598697cf7",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261121-225056-20261121_224852_step_1_247598697cf7-705",
+          "original_score": -1.7379215024911349e-09,
+          "completed_score": -1.7379212740184902e-09,
+          "terminal": "terminal-00",
+          "native_score": -1.7379212740184902e-09,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s0/1602870.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_224852_step_1_3db9cc8dba32",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261121-225106-20261121_224852_step_1_3db9cc8dba32-2656",
+          "original_score": -1.737921560143622e-09,
+          "completed_score": -1.7379212740184902e-09,
+          "terminal": "terminal-00",
+          "native_score": -1.7379212740184902e-09,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s0/1602871.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_000031_step_2_2c81c0968142",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-000327-20261122_000031_step_2_2c81c0968142-21451",
+          "original_score": -5.6001488886683246e-09,
+          "completed_score": -5.600148888672995e-09,
+          "terminal": "terminal-01",
+          "native_score": -5.600148888672995e-09,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s0/1603147.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_000031_step_2_cd07a1df7e03",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-000453-20261122_000031_step_2_cd07a1df7e03-14270",
+          "original_score": -3.013385391078007e-11,
+          "completed_score": -2.9256236899302984e-11,
+          "terminal": "terminal-00",
+          "native_score": -2.9256236899302984e-11,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s0/1603169.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_011917_step_3_042ce09623ec",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-012249-20261122_011917_step_3_042ce09623ec-8762",
+          "original_score": -3.1444068916139865e-07,
+          "completed_score": -3.1444068916139865e-07,
+          "terminal": "terminal-01",
+          "native_score": -3.1444068916139865e-07,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-012249-20261122_011917_step_3_042ce09623ec-8762/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261122_011917_step_3_a163d60438b5",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-012243-20261122_011917_step_3_a163d60438b5-23612",
+          "original_score": -4.119577730474042e-11,
+          "completed_score": -3.7685512907885706e-11,
+          "terminal": "terminal-01",
+          "native_score": -3.7685512907885706e-11,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s0/1603654.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_023231_step_4_510b0cb8b7fd",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-023641-20261122_023231_step_4_510b0cb8b7fd-28159",
+          "original_score": -8.659063889504713e-12,
+          "completed_score": -6.985019995456072e-12,
+          "terminal": "terminal-01",
+          "native_score": -6.985019995456072e-12,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s0/1604023.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_023231_step_4_9eb120ffc08a",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-023819-20261122_023231_step_4_9eb120ffc08a-19165",
+          "original_score": -1.4022166687465153e-09,
+          "completed_score": -1.3705747521154536e-09,
+          "terminal": "terminal-01",
+          "native_score": -1.3705747521154536e-09,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s0/1604034.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_035800_step_5_6d0f5037651b",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-040116-20261122_035800_step_5_6d0f5037651b-31133",
+          "original_score": -1.2011273695573467e-11,
+          "completed_score": -1.835664154927697e-12,
+          "terminal": "terminal-01",
+          "native_score": -1.835664154927697e-12,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s0/1604236.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_035800_step_5_7997cffccb0b",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-040451-20261122_035800_step_5_7997cffccb0b-30352",
+          "original_score": -1.9102652581545357e-12,
+          "completed_score": -1.835664154927697e-12,
+          "terminal": "terminal-01",
+          "native_score": -1.835664154927697e-12,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s0/1604555.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_051414_step_6_462caa538d25",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-051809-20261122_051414_step_6_462caa538d25-573",
+          "original_score": -3.063761050093096e-10,
+          "completed_score": -2.768378391746499e-11,
+          "terminal": "terminal-00",
+          "native_score": -2.768378391746499e-11,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s0/1605052.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_051414_step_6_86d6e2d8eaad",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-051752-20261122_051414_step_6_86d6e2d8eaad-19959",
+          "original_score": -8.29346756240526e-12,
+          "completed_score": -1.2583222659213088e-12,
+          "terminal": "terminal-00",
+          "native_score": -1.2583222659213088e-12,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s0/1605051.<pbs-server>/terminal-00",
+          "replayed": true,
+          "relative_l2": 3.7733593079365788e-06,
+          "absolute_beta_error": 3.206974760194825e-07
+        }
+      ],
+      "winner_changed": true,
+      "completed_winner_score_ties": 1,
+      "winner_change_reason": "higher_completed_public_score",
+      "replayed_terminal_count": 22
+    },
+    {
+      "run": "v1-symbolic-s1",
+      "original_winner": "20261122_023514_step_4_4e2e2ce50818",
+      "original_score": -3.654887966054191e-12,
+      "original_relative_l2": 7.253025818072966e-06,
+      "original_abs_beta_error": 9.617609713075126e-07,
+      "winner": {
+        "workspace": "20261122_012059_step_3_af7493023f3c",
+        "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-012430-20261122_012059_step_3_af7493023f3c-16824",
+        "original_score": -3.654944757323512e-12,
+        "completed_score": -3.654887966054191e-12,
+        "terminal": "terminal-01",
+        "native_score": -3.654887966054191e-12,
+        "path": "<scratch>/fex-terminal/v1-symbolic-s1/1603658.<pbs-server>/terminal-01",
+        "replayed": true,
+        "relative_l2": 7.253025818072966e-06,
+        "absolute_beta_error": 9.617609713075126e-07
+      },
+      "candidates": [
+        {
+          "workspace": null,
+          "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261121-214127-20261121_214127_seed-31332",
+          "original_score": -5.067924149887098e-07,
+          "completed_score": -5.067924149887098e-07,
+          "terminal": "terminal-01",
+          "native_score": -5.067924149887098e-07,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261121-214127-20261121_214127_seed-31332/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_224751_step_1_1fdf739145fc",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261121-224940-20261121_224751_step_1_1fdf739145fc-1851",
+          "original_score": -1.7379214190699672e-09,
+          "completed_score": -1.737921273188901e-09,
+          "terminal": "terminal-00",
+          "native_score": -1.737921273188901e-09,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s1/1602865.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_224751_step_1_cb65b46435f5",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261121-225001-20261121_224751_step_1_cb65b46435f5-25567",
+          "original_score": -1.7379213714142754e-09,
+          "completed_score": -1.737921273188901e-09,
+          "terminal": "terminal-00",
+          "native_score": -1.737921273188901e-09,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s1/1602866.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_235924_step_2_08b8cc65ab7a",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-000631-20261121_235924_step_2_08b8cc65ab7a-3887",
+          "original_score": -3.0004140284061744e-11,
+          "completed_score": -2.9277105653857585e-11,
+          "terminal": "terminal-00",
+          "native_score": -2.9277105653857585e-11,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s1/1603173.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261121_235924_step_2_fb021f929902",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-000307-20261121_235924_step_2_fb021f929902-21419",
+          "original_score": -2.1684507591381617e-09,
+          "completed_score": -2.067546429427681e-09,
+          "terminal": "terminal-01",
+          "native_score": -2.067546429427681e-09,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s1/1603145.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_012059_step_3_5067df355f67",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-012456-20261122_012059_step_3_5067df355f67-30119",
+          "original_score": -5.4886398810540445e-11,
+          "completed_score": -4.120942723424772e-12,
+          "terminal": "terminal-01",
+          "native_score": -4.120942723424772e-12,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s1/1603660.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_012059_step_3_af7493023f3c",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-012430-20261122_012059_step_3_af7493023f3c-16824",
+          "original_score": -3.654944757323512e-12,
+          "completed_score": -3.654887966054191e-12,
+          "terminal": "terminal-01",
+          "native_score": -3.654887966054191e-12,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s1/1603658.<pbs-server>/terminal-01",
+          "replayed": true,
+          "relative_l2": 7.253025818072966e-06,
+          "absolute_beta_error": 9.617609713075126e-07
+        },
+        {
+          "workspace": "20261122_023514_step_4_4e2e2ce50818",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-023854-20261122_023514_step_4_4e2e2ce50818-6731",
+          "original_score": -3.654887966054191e-12,
+          "completed_score": -3.654887966054191e-12,
+          "terminal": "terminal-01",
+          "native_score": -3.654887966054191e-12,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-023854-20261122_023514_step_4_4e2e2ce50818-6731/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261122_023514_step_4_e96b530cc0e4",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-023914-20261122_023514_step_4_e96b530cc0e4-1047",
+          "original_score": -1.3718853518974107e-10,
+          "completed_score": -1.545934877702306e-11,
+          "terminal": "terminal-01",
+          "native_score": -1.545934877702306e-11,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s1/1604037.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_035959_step_5_2a088191019d",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-040337-20261122_035959_step_5_2a088191019d-21893",
+          "original_score": -2.727283600899301e-10,
+          "completed_score": -2.7259614954528567e-10,
+          "terminal": "terminal-00",
+          "native_score": -2.7259614954528567e-10,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s1/1604240.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_035959_step_5_2cd63383a648",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-040513-20261122_035959_step_5_2cd63383a648-18828",
+          "original_score": -8.302672431556887e-10,
+          "completed_score": -8.302672431556887e-10,
+          "terminal": "terminal-00",
+          "native_score": -8.302672431556887e-10,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-040513-20261122_035959_step_5_2cd63383a648-18828/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261122_051257_step_6_13a8f8c4c1e8",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-051635-20261122_051257_step_6_13a8f8c4c1e8-26419",
+          "original_score": -6.161106252464855e-12,
+          "completed_score": -6.161106252464855e-12,
+          "terminal": "terminal-00",
+          "native_score": -6.161106252464855e-12,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-051635-20261122_051257_step_6_13a8f8c4c1e8-26419/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261122_051257_step_6_1c121d0f6575",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-051540-20261122_051257_step_6_1c121d0f6575-17307",
+          "original_score": -3.204868792560878e-09,
+          "completed_score": -3.204868792560878e-09,
+          "terminal": "terminal-00",
+          "native_score": -3.204868792560878e-09,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-051540-20261122_051257_step_6_1c121d0f6575-17307/work/terminal/terminal-00",
+          "replayed": false
+        }
+      ],
+      "winner_changed": true,
+      "completed_winner_score_ties": 2,
+      "winner_change_reason": "exact_public_score_tie",
+      "replayed_terminal_count": 17
+    },
+    {
+      "run": "v1-symbolic-s2",
+      "original_winner": "20261122_061912_step_4_f809a8893897",
+      "original_score": -3.654887966054191e-12,
+      "original_relative_l2": 7.253025818072966e-06,
+      "original_abs_beta_error": 9.617609713075126e-07,
+      "winner": {
+        "workspace": "20261122_061912_step_4_f809a8893897",
+        "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-062102-20261122_061912_step_4_f809a8893897-5125",
+        "original_score": -3.654887966054191e-12,
+        "completed_score": -3.654887966054191e-12,
+        "terminal": "terminal-01",
+        "native_score": -3.654887966054191e-12,
+        "path": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-062102-20261122_061912_step_4_f809a8893897-5125/work/terminal/terminal-01",
+        "replayed": false,
+        "relative_l2": 7.253025818072966e-06,
+        "absolute_beta_error": 9.617609713075126e-07
+      },
+      "candidates": [
+        {
+          "workspace": null,
+          "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261121-214137-20261121_214137_seed-5103",
+          "original_score": -5.067924149887098e-07,
+          "completed_score": -5.067924149887098e-07,
+          "terminal": "terminal-01",
+          "native_score": -5.067924149887098e-07,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261121-214137-20261121_214137_seed-5103/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_224058_step_1_6c03413fc15e",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261121-224333-20261121_224058_step_1_6c03413fc15e-23802",
+          "original_score": -6.679457975646877e-09,
+          "completed_score": -6.679457975646877e-09,
+          "terminal": "terminal-01",
+          "native_score": -6.679457975646877e-09,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261121-224333-20261121_224058_step_1_6c03413fc15e-23802/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261121_224058_step_1_beca2c10b7c9",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261121-224318-20261121_224058_step_1_beca2c10b7c9-1948",
+          "original_score": -1.737921350903604e-09,
+          "completed_score": -1.737921273188901e-09,
+          "terminal": "terminal-00",
+          "native_score": -1.737921273188901e-09,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s2/1602856.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_040230_step_2_1eb4423afbef",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-040544-20261122_040230_step_2_1eb4423afbef-8696",
+          "original_score": -2.9277105653857585e-11,
+          "completed_score": -2.9277105653857585e-11,
+          "terminal": "terminal-00",
+          "native_score": -2.9277105653857585e-11,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-040544-20261122_040230_step_2_1eb4423afbef-8696/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261122_040230_step_2_99b478a80107",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-040540-20261122_040230_step_2_99b478a80107-2402",
+          "original_score": -5.600148888671028e-09,
+          "completed_score": -5.600148888671028e-09,
+          "terminal": "terminal-01",
+          "native_score": -5.600148888671028e-09,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-040540-20261122_040230_step_2_99b478a80107-2402/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261122_051104_step_3_c8128ab8dc4f",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-051345-20261122_051104_step_3_c8128ab8dc4f-18267",
+          "original_score": -1.0371907354181122e-09,
+          "completed_score": -1.0371907354181122e-09,
+          "terminal": "terminal-01",
+          "native_score": -1.0371907354181122e-09,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-051345-20261122_051104_step_3_c8128ab8dc4f-18267/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261122_051104_step_3_ecc59e0a36b8",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-051353-20261122_051104_step_3_ecc59e0a36b8-10987",
+          "original_score": -1.1938262016813211e-11,
+          "completed_score": -1.1938262016813211e-11,
+          "terminal": "terminal-00",
+          "native_score": -1.1938262016813211e-11,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-051353-20261122_051104_step_3_ecc59e0a36b8-10987/work/terminal/terminal-00",
+          "replayed": false
+        },
+        {
+          "workspace": "20261122_061912_step_4_44802276183f",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-062253-20261122_061912_step_4_44802276183f-19566",
+          "original_score": -4.257521738919272e-11,
+          "completed_score": -4.18528383789897e-11,
+          "terminal": "terminal-00",
+          "native_score": -4.18528383789897e-11,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s2/1605138.<pbs-server>/terminal-00",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_061912_step_4_f809a8893897",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-062102-20261122_061912_step_4_f809a8893897-5125",
+          "original_score": -3.654887966054191e-12,
+          "completed_score": -3.654887966054191e-12,
+          "terminal": "terminal-01",
+          "native_score": -3.654887966054191e-12,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-062102-20261122_061912_step_4_f809a8893897-5125/work/terminal/terminal-01",
+          "replayed": false,
+          "relative_l2": 7.253025818072966e-06,
+          "absolute_beta_error": 9.617609713075126e-07
+        },
+        {
+          "workspace": "20261122_073216_step_5_27388b168df2",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-073548-20261122_073216_step_5_27388b168df2-12756",
+          "original_score": -2.362577892492045e-11,
+          "completed_score": -1.459318702346281e-11,
+          "terminal": "terminal-01",
+          "native_score": -1.459318702346281e-11,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s2/1605314.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_073216_step_5_f1e91ff17b1f",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-073523-20261122_073216_step_5_f1e91ff17b1f-16147",
+          "original_score": -3.9653435663509297e-10,
+          "completed_score": -3.9653435663509297e-10,
+          "terminal": "terminal-01",
+          "native_score": -3.9653435663509297e-10,
+          "path": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-073523-20261122_073216_step_5_f1e91ff17b1f-16147/work/terminal/terminal-01",
+          "replayed": false
+        },
+        {
+          "workspace": "20261122_084609_step_6_153e94b542cd",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-085031-20261122_084609_step_6_153e94b542cd-21409",
+          "original_score": -4.2609418536120936e-10,
+          "completed_score": -4.260941853499256e-10,
+          "terminal": "terminal-01",
+          "native_score": -4.260941853499256e-10,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s2/1605487.<pbs-server>/terminal-01",
+          "replayed": true
+        },
+        {
+          "workspace": "20261122_084609_step_6_39d5240545e4",
+          "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-084914-20261122_084609_step_6_39d5240545e4-32535",
+          "original_score": -4.0055069220802056e-10,
+          "completed_score": -4.005506882210872e-10,
+          "terminal": "terminal-01",
+          "native_score": -4.005506882210872e-10,
+          "path": "<scratch>/fex-terminal/v1-symbolic-s2/1605486.<pbs-server>/terminal-01",
+          "replayed": true
+        }
+      ],
+      "winner_changed": false,
+      "completed_winner_score_ties": 1,
+      "replayed_terminal_count": 12
+    }
+  ],
+  "replay_endpoints": [
+    {
+      "path": "fex-terminal/v0-symbolic-s0/1602077.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s0",
+      "workspace": "20261121_175825_step_4_c0d60d1facc4",
+      "old_job": "1602077.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 17642,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.9043667422437403e-09,
+      "cpu_seconds": 1007.2958868649999,
+      "jobs": [
+        "1620352.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s0/1602077.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s0",
+      "workspace": "20261121_175825_step_4_c0d60d1facc4",
+      "old_job": "1602077.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 17220,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.4577357018508754e-09,
+      "cpu_seconds": 975.882730316,
+      "jobs": [
+        "1620352.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s0/1602331.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s0",
+      "workspace": "20261121_191018_step_5_6eb7d9d6a585",
+      "old_job": "1602331.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 10511,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -8.16500920894708e-11,
+      "cpu_seconds": 1641.896766243,
+      "jobs": [
+        "1620352.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s0/1602331.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s0",
+      "workspace": "20261121_191018_step_5_6eb7d9d6a585",
+      "old_job": "1602331.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 10473,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.181739472667005e-10,
+      "cpu_seconds": 1702.258157103,
+      "jobs": [
+        "1620352.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s0/1602336.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s0",
+      "workspace": "20261121_191018_step_5_8b968193df45",
+      "old_job": "1602336.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 19876,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.0517505383298167e-10,
+      "cpu_seconds": 1166.217293533,
+      "jobs": [
+        "1620352.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s0/1602595.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s0",
+      "workspace": "20261121_203705_step_6_8d8a43776014",
+      "old_job": "1602595.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 11271,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.2259517925219166e-09,
+      "cpu_seconds": 1627.437132513,
+      "jobs": [
+        "1620352.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s0/1602595.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s0",
+      "workspace": "20261121_203705_step_6_8d8a43776014",
+      "old_job": "1602595.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 11097,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.917607427487955e-10,
+      "cpu_seconds": 1553.654424519,
+      "jobs": [
+        "1620352.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s0/1602596.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s0",
+      "workspace": "20261121_203705_step_6_c29fbab25f9d",
+      "old_job": "1602596.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 13893,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.2259517925219166e-09,
+      "cpu_seconds": 1525.710061293,
+      "jobs": [
+        "1620352.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s0/1602596.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s0",
+      "workspace": "20261121_203705_step_6_c29fbab25f9d",
+      "old_job": "1602596.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 13554,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.8995551175619533e-10,
+      "cpu_seconds": 1777.064756334,
+      "jobs": [
+        "1620697.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1601832.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_155540_step_3_426b118f6115",
+      "old_job": "1601832.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 17622,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.019195213002427e-09,
+      "cpu_seconds": 1066.934243291,
+      "jobs": [
+        "1620697.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1601832.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_155540_step_3_426b118f6115",
+      "old_job": "1601832.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 15075,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.7496482076868566e-08,
+      "cpu_seconds": 1260.2689788550001,
+      "jobs": [
+        "1620697.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1602076.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_175825_step_4_23cc21e8975c",
+      "old_job": "1602076.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 9499,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.919626585954349e-11,
+      "cpu_seconds": 1939.709721737,
+      "jobs": [
+        "1620697.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1602076.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_175825_step_4_23cc21e8975c",
+      "old_job": "1602076.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 10117,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -3.7685512907885706e-11,
+      "cpu_seconds": 1801.668953741,
+      "jobs": [
+        "1620697.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1602078.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_175825_step_4_2d8928e75a47",
+      "old_job": "1602078.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 15817,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -9.941926393050426e-10,
+      "cpu_seconds": 1171.638937265,
+      "jobs": [
+        "1620697.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1602078.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_175825_step_4_2d8928e75a47",
+      "old_job": "1602078.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 18423,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -3.6515287399263566e-12,
+      "cpu_seconds": 1075.4250868220001,
+      "jobs": [
+        "1620697.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1602306.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_191106_step_5_b8db736b26db",
+      "old_job": "1602306.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 16768,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.651085359183929e-11,
+      "cpu_seconds": 1071.5987024219999,
+      "jobs": [
+        "1620697.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1602306.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_191106_step_5_b8db736b26db",
+      "old_job": "1602306.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 16761,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.1921742907306687e-10,
+      "cpu_seconds": 963.823118559,
+      "jobs": [
+        "1620981.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1602330.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_191106_step_5_134b71699da8",
+      "old_job": "1602330.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 15962,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.032128281367938e-10,
+      "cpu_seconds": 966.501498431,
+      "jobs": [
+        "1620981.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1602330.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_191106_step_5_134b71699da8",
+      "old_job": "1602330.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 16637,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.0055066745829175e-10,
+      "cpu_seconds": 941.8556321469999,
+      "jobs": [
+        "1620981.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1602580.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_203021_step_6_fa1010a3c8d7",
+      "old_job": "1602580.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 16277,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -6.316337292481821e-10,
+      "cpu_seconds": 962.228571176,
+      "jobs": [
+        "1620981.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1602580.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_203021_step_6_fa1010a3c8d7",
+      "old_job": "1602580.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 15906,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.70573039093451e-10,
+      "cpu_seconds": 1008.742103466,
+      "jobs": [
+        "1620981.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1602581.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_203021_step_6_13c5369b06ae",
+      "old_job": "1602581.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 16051,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -7.779199412823387e-10,
+      "cpu_seconds": 947.751497406,
+      "jobs": [
+        "1620981.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s1/1602581.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s1",
+      "workspace": "20261121_203021_step_6_13c5369b06ae",
+      "old_job": "1602581.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 15058,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -8.330109014722355e-09,
+      "cpu_seconds": 1025.7972072080001,
+      "jobs": [
+        "1620981.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1601346.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_115305_step_1_7c18c9649164",
+      "old_job": "1601346.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 16956,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.7379212740184902e-09,
+      "cpu_seconds": 1017.10010193,
+      "jobs": [
+        "1620981.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1601346.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_115305_step_1_7c18c9649164",
+      "old_job": "1601346.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 16402,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.3899922442177315e-08,
+      "cpu_seconds": 747.689090268,
+      "jobs": [
+        "1621826.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1601604.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_144923_step_2_5b1ee396fdc2",
+      "old_job": "1601604.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 15759,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.4398214276722905e-08,
+      "cpu_seconds": 1162.5045764449999,
+      "jobs": [
+        "1621826.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1601604.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_144923_step_2_5b1ee396fdc2",
+      "old_job": "1601604.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 16968,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.599994165376614e-08,
+      "cpu_seconds": 1148.760862499,
+      "jobs": [
+        "1621826.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1601850.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_160140_step_3_6b083080e72b",
+      "old_job": "1601850.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 14922,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.4398214276722905e-08,
+      "cpu_seconds": 1186.7298952150002,
+      "jobs": [
+        "1621826.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1601850.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_160140_step_3_6b083080e72b",
+      "old_job": "1601850.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 13766,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.067055303358528e-09,
+      "cpu_seconds": 1422.702691442,
+      "jobs": [
+        "1621826.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1602079.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_175825_step_4_8013bb878f52",
+      "old_job": "1602079.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 18318,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.339175337171824e-10,
+      "cpu_seconds": 744.588674243,
+      "jobs": [
+        "1621826.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1602079.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_175825_step_4_8013bb878f52",
+      "old_job": "1602079.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 19219,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.1122304477005834e-10,
+      "cpu_seconds": 712.326573909,
+      "jobs": [
+        "1621826.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1602307.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_191048_step_5_cafb1859b197",
+      "old_job": "1602307.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 15844,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.3611052868110554e-07,
+      "cpu_seconds": 894.1723058790001,
+      "jobs": [
+        "1621826.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1602307.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_191048_step_5_cafb1859b197",
+      "old_job": "1602307.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 16794,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.3758083043388046e-07,
+      "cpu_seconds": 1013.775313945,
+      "jobs": [
+        "1622513.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1602332.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_191048_step_5_2fd0452c7ceb",
+      "old_job": "1602332.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 15816,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -6.466943307340174e-07,
+      "cpu_seconds": 1049.549729044,
+      "jobs": [
+        "1622513.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1602332.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_191048_step_5_2fd0452c7ceb",
+      "old_job": "1602332.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 18016,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -6.454803754900182e-10,
+      "cpu_seconds": 955.7240225129999,
+      "jobs": [
+        "1622513.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1602589.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_203435_step_6_c093eb901ee0",
+      "old_job": "1602589.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 17444,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -6.745642646489115e-10,
+      "cpu_seconds": 975.0373888979999,
+      "jobs": [
+        "1622513.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1602589.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_203435_step_6_c093eb901ee0",
+      "old_job": "1602589.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 17761,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -6.68308154874297e-09,
+      "cpu_seconds": 926.2745694500001,
+      "jobs": [
+        "1622513.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1602592.<pbs-server>/terminal-00/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_203435_step_6_d9953e7c23d8",
+      "old_job": "1602592.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 16435,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -3.5798386067030066e-12,
+      "cpu_seconds": 982.4221890809999,
+      "jobs": [
+        "1622513.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v0-symbolic-s2/1602592.<pbs-server>/terminal-01/result.json",
+      "run": "v0-symbolic-s2",
+      "workspace": "20261121_203435_step_6_d9953e7c23d8",
+      "old_job": "1602592.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 15203,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -7.354566253365574e-11,
+      "cpu_seconds": 1025.329114901,
+      "jobs": [
+        "1622513.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1602870.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261121_224852_step_1_247598697cf7",
+      "old_job": "1602870.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 16468,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.7379212740184902e-09,
+      "cpu_seconds": 1014.6480046510001,
+      "jobs": [
+        "1620068.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1602870.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261121_224852_step_1_247598697cf7",
+      "old_job": "1602870.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 17312,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.3899922442177315e-08,
+      "cpu_seconds": 865.180671372,
+      "jobs": [
+        "1620068.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1602871.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261121_224852_step_1_3db9cc8dba32",
+      "old_job": "1602871.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 16311,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.7379212740184902e-09,
+      "cpu_seconds": 897.75474632,
+      "jobs": [
+        "1620068.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1602871.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261121_224852_step_1_3db9cc8dba32",
+      "old_job": "1602871.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 16869,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.3899922442177315e-08,
+      "cpu_seconds": 865.953737257,
+      "jobs": [
+        "1620068.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1603147.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_000031_step_2_2c81c0968142",
+      "old_job": "1603147.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 15583,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -6.642571824738383e-09,
+      "cpu_seconds": 981.457821693,
+      "jobs": [
+        "1620068.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1603147.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_000031_step_2_2c81c0968142",
+      "old_job": "1603147.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 16779,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -5.600148888672995e-09,
+      "cpu_seconds": 928.7259740190001,
+      "jobs": [
+        "1620068.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1603169.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_000031_step_2_cd07a1df7e03",
+      "old_job": "1603169.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 16324,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.9256236899302984e-11,
+      "cpu_seconds": 889.520455582,
+      "jobs": [
+        "1620068.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1603169.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_000031_step_2_cd07a1df7e03",
+      "old_job": "1603169.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 17534,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -3.204868792577535e-09,
+      "cpu_seconds": 853.902916136,
+      "jobs": [
+        "1620068.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1603654.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_011917_step_3_a163d60438b5",
+      "old_job": "1603654.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 9820,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.919626585954349e-11,
+      "cpu_seconds": 1963.067066027,
+      "jobs": [
+        "1620167.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1603654.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_011917_step_3_a163d60438b5",
+      "old_job": "1603654.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 10246,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -3.7685512907885706e-11,
+      "cpu_seconds": 1800.444118554,
+      "jobs": [
+        "1620167.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1604023.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_023231_step_4_510b0cb8b7fd",
+      "old_job": "1604023.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 11602,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -3.1757700887728887e-10,
+      "cpu_seconds": 1735.180586142,
+      "jobs": [
+        "1620167.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1604023.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_023231_step_4_510b0cb8b7fd",
+      "old_job": "1604023.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 11112,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -6.985019995456072e-12,
+      "cpu_seconds": 1663.930499494,
+      "jobs": [
+        "1620167.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1604034.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_023231_step_4_9eb120ffc08a",
+      "old_job": "1604034.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 16587,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.207899047306673e-09,
+      "cpu_seconds": 1203.3253934479999,
+      "jobs": [
+        "1620167.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1604034.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_023231_step_4_9eb120ffc08a",
+      "old_job": "1604034.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 18362,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.3705747521154536e-09,
+      "cpu_seconds": 1124.018191109,
+      "jobs": [
+        "1620167.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1604236.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_035800_step_5_6d0f5037651b",
+      "old_job": "1604236.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 10193,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -7.746820065168245e-11,
+      "cpu_seconds": 1807.187855435,
+      "jobs": [
+        "1620167.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1604236.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_035800_step_5_6d0f5037651b",
+      "old_job": "1604236.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 10861,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.835664154927697e-12,
+      "cpu_seconds": 1784.910595599,
+      "jobs": [
+        "1620167.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1604555.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_035800_step_5_7997cffccb0b",
+      "old_job": "1604555.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 11999,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -7.746820065168245e-11,
+      "cpu_seconds": 1607.965178084,
+      "jobs": [
+        "1620638.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1604555.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_035800_step_5_7997cffccb0b",
+      "old_job": "1604555.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 13134,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.835664154927697e-12,
+      "cpu_seconds": 1600.728606465,
+      "jobs": [
+        "1620638.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1605051.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_051414_step_6_86d6e2d8eaad",
+      "old_job": "1605051.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 11835,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.2583222659213088e-12,
+      "cpu_seconds": 1636.172648539,
+      "jobs": [
+        "1620638.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1605051.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_051414_step_6_86d6e2d8eaad",
+      "old_job": "1605051.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 13097,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -3.236708554626815e-11,
+      "cpu_seconds": 1574.818500288,
+      "jobs": [
+        "1620638.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1605052.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_051414_step_6_462caa538d25",
+      "old_job": "1605052.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 12066,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.768378391746499e-11,
+      "cpu_seconds": 1567.8237225530002,
+      "jobs": [
+        "1620638.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s0/1605052.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s0",
+      "workspace": "20261122_051414_step_6_462caa538d25",
+      "old_job": "1605052.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 12017,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.2097880749722975e-10,
+      "cpu_seconds": 1665.665252815,
+      "jobs": [
+        "1620638.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1602865.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261121_224751_step_1_1fdf739145fc",
+      "old_job": "1602865.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 16770,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.737921273188901e-09,
+      "cpu_seconds": 1021.042239981,
+      "jobs": [
+        "1620638.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1602865.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261121_224751_step_1_1fdf739145fc",
+      "old_job": "1602865.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 17255,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.3899922442175118e-08,
+      "cpu_seconds": 957.0926278510001,
+      "jobs": [
+        "1620638.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1602866.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261121_224751_step_1_cb65b46435f5",
+      "old_job": "1602866.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 17047,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.737921273188901e-09,
+      "cpu_seconds": 998.1331071310001,
+      "jobs": [
+        "1620874.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1602866.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261121_224751_step_1_cb65b46435f5",
+      "old_job": "1602866.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 18042,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.3899922442175118e-08,
+      "cpu_seconds": 943.824396643,
+      "jobs": [
+        "1620874.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1603145.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261121_235924_step_2_fb021f929902",
+      "old_job": "1603145.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 10777,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.439821332970925e-08,
+      "cpu_seconds": 1546.542089355,
+      "jobs": [
+        "1620874.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1603145.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261121_235924_step_2_fb021f929902",
+      "old_job": "1603145.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 10595,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.067546429427681e-09,
+      "cpu_seconds": 1595.9033342569999,
+      "jobs": [
+        "1620874.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1603173.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261121_235924_step_2_08b8cc65ab7a",
+      "old_job": "1603173.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 16633,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.9277105653857585e-11,
+      "cpu_seconds": 998.792459594,
+      "jobs": [
+        "1620874.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1603173.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261121_235924_step_2_08b8cc65ab7a",
+      "old_job": "1603173.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 18685,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -3.204868792560878e-09,
+      "cpu_seconds": 991.680204269,
+      "jobs": [
+        "1620874.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1603658.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261122_012059_step_3_af7493023f3c",
+      "old_job": "1603658.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 18026,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -9.92990041561733e-10,
+      "cpu_seconds": 1011.558840107,
+      "jobs": [
+        "1620874.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1603658.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261122_012059_step_3_af7493023f3c",
+      "old_job": "1603658.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 19409,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -3.654887966054191e-12,
+      "cpu_seconds": 911.288163439,
+      "jobs": [
+        "1620874.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1603660.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261122_012059_step_3_5067df355f67",
+      "old_job": "1603660.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 13991,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.915820936796885e-11,
+      "cpu_seconds": 1948.550887074,
+      "jobs": [
+        "1621533.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1603660.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261122_012059_step_3_5067df355f67",
+      "old_job": "1603660.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 13944,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.120942723424772e-12,
+      "cpu_seconds": 1947.9410694629998,
+      "jobs": [
+        "1621533.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1604036.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261122_023514_step_4_4e2e2ce50818",
+      "old_job": "1604036.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 18877,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.1927026539740156e-10,
+      "cpu_seconds": 1147.433602908,
+      "jobs": [
+        "1621533.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1604037.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261122_023514_step_4_e96b530cc0e4",
+      "old_job": "1604037.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 10908,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -3.833367134444391e-10,
+      "cpu_seconds": 1933.764356081,
+      "jobs": [
+        "1621533.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1604037.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261122_023514_step_4_e96b530cc0e4",
+      "old_job": "1604037.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 10601,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.545934877702306e-11,
+      "cpu_seconds": 1915.441165122,
+      "jobs": [
+        "1621533.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1604240.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261122_035959_step_5_2a088191019d",
+      "old_job": "1604240.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 19187,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.7259614954528567e-10,
+      "cpu_seconds": 1212.9854223700002,
+      "jobs": [
+        "1621533.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s1/1604240.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s1",
+      "workspace": "20261122_035959_step_5_2a088191019d",
+      "old_job": "1604240.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 18978,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -3.6492598536225724e-10,
+      "cpu_seconds": 1185.8820481310001,
+      "jobs": [
+        "1621533.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s2/1602856.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s2",
+      "workspace": "20261121_224058_step_1_beca2c10b7c9",
+      "old_job": "1602856.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 17210,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.737921273188901e-09,
+      "cpu_seconds": 1187.969268951,
+      "jobs": [
+        "1621533.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s2/1602856.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s2",
+      "workspace": "20261121_224058_step_1_beca2c10b7c9",
+      "old_job": "1602856.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 17901,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -2.3899922442175118e-08,
+      "cpu_seconds": 1173.8090937759998,
+      "jobs": [
+        "1622824.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s2/1605136.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s2",
+      "workspace": "20261122_061912_step_4_f809a8893897",
+      "old_job": "1605136.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 17524,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -9.92990041561733e-10,
+      "cpu_seconds": 1177.381526511,
+      "jobs": [
+        "1622824.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s2/1605138.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s2",
+      "workspace": "20261122_061912_step_4_44802276183f",
+      "old_job": "1605138.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 17205,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.18528383789897e-11,
+      "cpu_seconds": 1291.019682104,
+      "jobs": [
+        "1622824.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s2/1605138.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s2",
+      "workspace": "20261122_061912_step_4_44802276183f",
+      "old_job": "1605138.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 19084,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.1301901905445783e-09,
+      "cpu_seconds": 1214.7458925120002,
+      "jobs": [
+        "1622824.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s2/1605313.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s2",
+      "workspace": "20261122_073216_step_5_f1e91ff17b1f",
+      "old_job": "1605313.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 18475,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -9.92990041561733e-10,
+      "cpu_seconds": 1236.4078913380001,
+      "jobs": [
+        "1622824.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s2/1605314.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s2",
+      "workspace": "20261122_073216_step_5_27388b168df2",
+      "old_job": "1605314.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 10498,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -5.425217646359245e-10,
+      "cpu_seconds": 1998.025101277,
+      "jobs": [
+        "1622824.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s2/1605314.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s2",
+      "workspace": "20261122_073216_step_5_27388b168df2",
+      "old_job": "1605314.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 11638,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -1.459318702346281e-11,
+      "cpu_seconds": 1959.0210128669999,
+      "jobs": [
+        "1622824.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s2/1605486.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s2",
+      "workspace": "20261122_084609_step_6_39d5240545e4",
+      "old_job": "1605486.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 17263,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.03208551348066e-10,
+      "cpu_seconds": 1220.6040932439998,
+      "jobs": [
+        "1622824.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s2/1605486.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s2",
+      "workspace": "20261122_084609_step_6_39d5240545e4",
+      "old_job": "1605486.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 19058,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.005506882210872e-10,
+      "cpu_seconds": 1040.8641608040002,
+      "jobs": [
+        "1623798.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s2/1605487.<pbs-server>/terminal-00/result.json",
+      "run": "v1-symbolic-s2",
+      "workspace": "20261122_084609_step_6_153e94b542cd",
+      "old_job": "1605487.<pbs-server>",
+      "terminal": "terminal-00",
+      "original_updates": 19390,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -5.40752389189499e-09,
+      "cpu_seconds": 1073.8952427240001,
+      "jobs": [
+        "1623798.<pbs-server>"
+      ]
+    },
+    {
+      "path": "fex-terminal/v1-symbolic-s2/1605487.<pbs-server>/terminal-01/result.json",
+      "run": "v1-symbolic-s2",
+      "workspace": "20261122_084609_step_6_153e94b542cd",
+      "old_job": "1605487.<pbs-server>",
+      "terminal": "terminal-01",
+      "original_updates": 19665,
+      "completed_updates": 20000,
+      "prior_loss_relative_error": 0.0,
+      "public_admissible": true,
+      "public_native_score": -4.260941853499256e-10,
+      "cpu_seconds": 1128.7937058710002,
+      "jobs": [
+        "1623798.<pbs-server>"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# @package _global_
+application:
+  name: asys-gclm-symbolic
+  path: configs/eve/application/asys-gclm-symbolic
+  editable:
+    files:
+    - solver_config.yaml
+    folders: []
+  boundary_failure_score:
+    physics: -1000000000.0
+    normalization: -1000000000.0
+    refinement: -1000000000.0
+    summary: configuration evaluation failed
+    score: -1000000000.0

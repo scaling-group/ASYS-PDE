@@ -1,0 +1,3431 @@
+{
+  "reference": "references/fujita/fujita-forward.npz",
+  "reference_sha256": "1e31f899f297fb4b3936ed74d858b4f9f26aa11f908d2312ed8e588fa1a743a4",
+  "units": "Field errors are percentages (relative L2, dr dt).",
+  "rows": [
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s1",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step000001.pt",
+      "steps": 1,
+      "state_sha256": "b3960b47e18fc45d8ed84cef2dd1e8e985662c86c7f20cb6452cfcdf9c4f1d67",
+      "full_percent": 93.75764955131667,
+      "full_final_percent": 99.76497450003913,
+      "core_percent": 96.32943686548624,
+      "core_final_percent": 99.82863607358208,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 79.01959602972336,
+          "u_origin": 1.234960432177279,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 94.87798854934294,
+          "u_origin": 0.37365799393511917,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 98.16421935163402,
+          "u_origin": 0.18144004444002026,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 98.86482528222022,
+          "u_origin": 0.1577346427890282,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 99.09155597555494,
+          "u_origin": 0.15925413960287058,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 99.30688115335218,
+          "u_origin": 0.16204513512559576,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 99.44111265893387,
+          "u_origin": 0.16337256401917677,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 99.54687185549153,
+          "u_origin": 0.16409974253980159,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 99.69491182861438,
+          "u_origin": 0.16470718227231482,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 99.76497450003914,
+          "u_origin": 0.16486298971459742,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s1",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step020001.pt",
+      "steps": 20001,
+      "state_sha256": "2aba37da4d5688c53c7cb614ba7031f03833162d47901f6572aeab7aa5eaeacd",
+      "full_percent": 17.399313788752206,
+      "full_final_percent": 68.42604431332337,
+      "core_percent": 27.760134376196298,
+      "core_final_percent": 71.9769286461528,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.528241332698846,
+          "u_origin": 5.789014907009039,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 1.0566213506770337,
+          "u_origin": 7.109639605983972,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 1.4600358223654346,
+          "u_origin": 9.976062015131117,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 2.112713644222584,
+          "u_origin": 15.410687827831659,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 7.345118598618959,
+          "u_origin": 19.53754276446945,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 19.099391245268013,
+          "u_origin": 24.082252455167314,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 30.59308984254011,
+          "u_origin": 26.386068458385168,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 41.76148648841456,
+          "u_origin": 27.65048400148062,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 59.507291253169214,
+          "u_origin": 28.682903446928453,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 68.42604431332336,
+          "u_origin": 28.94223471259255,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s1",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step040001.pt",
+      "steps": 40001,
+      "state_sha256": "29152303e196165aaacc4bbd5c40b0491bc28e0f2ae9d36adfb42d24ab615d69",
+      "full_percent": 15.929497779463983,
+      "full_final_percent": 64.84758896832584,
+      "core_percent": 25.401919445374936,
+      "core_final_percent": 68.21328064965418,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.17181757256524466,
+          "u_origin": 5.753785867905443,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.4003160694298714,
+          "u_origin": 7.038369413747867,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 1.040956530359322,
+          "u_origin": 9.765817012925915,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 3.4254098469486793,
+          "u_origin": 14.966244303117346,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 7.804859421395031,
+          "u_origin": 19.561859017675104,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 17.32008398588093,
+          "u_origin": 25.255213347681394,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 26.868358094745265,
+          "u_origin": 28.985427267813773,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 37.14095225941277,
+          "u_origin": 31.287578129317353,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 55.25323413129064,
+          "u_origin": 33.162228650367624,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 64.84758896832584,
+          "u_origin": 33.61788356900339,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s1",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step060001.pt",
+      "steps": 60001,
+      "state_sha256": "5cc01834e47beda9f88431ffdc33f23d97eb7f4081636b267e4fb2c2806f46d6",
+      "full_percent": 17.732254449813315,
+      "full_final_percent": 66.87782272779813,
+      "core_percent": 28.055105503519755,
+      "core_final_percent": 70.27662714820404,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.14998340191418744,
+          "u_origin": 5.746679052834134,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.6278165192742156,
+          "u_origin": 6.9828172928427605,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.0561164605789903,
+          "u_origin": 9.591230529627206,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 6.009762860050941,
+          "u_origin": 14.363287089642867,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 11.377290885566838,
+          "u_origin": 18.50867465916757,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 21.46448387557939,
+          "u_origin": 23.615134984656127,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 31.24702742040736,
+          "u_origin": 26.81966993926501,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 41.13958525410694,
+          "u_origin": 28.9640403410245,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 57.96631746528402,
+          "u_origin": 31.03728230840789,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 66.87782272779815,
+          "u_origin": 31.621472950428764,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s1",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step080001.pt",
+      "steps": 80001,
+      "state_sha256": "2109b2ed8a1468e8eb5dfa329b81f4d5259185cd8b2d3c9025ec8836cd5cd9d2",
+      "full_percent": 15.046353261396925,
+      "full_final_percent": 61.924730442958,
+      "core_percent": 23.933920510165283,
+      "core_final_percent": 65.12275196574434,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.1728806720543918,
+          "u_origin": 5.744996103593712,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.5350134389942824,
+          "u_origin": 6.998199239494962,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 1.4403749844494178,
+          "u_origin": 9.695078745198382,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 4.084034781254513,
+          "u_origin": 14.825251068295389,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 7.9954810068037565,
+          "u_origin": 19.59086676050795,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 16.20268880606036,
+          "u_origin": 26.012083349021378,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 25.075884059364746,
+          "u_origin": 30.430767962904003,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 34.669986629836515,
+          "u_origin": 33.69737787139913,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 52.150914564497,
+          "u_origin": 37.260973152401725,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 61.924730442958,
+          "u_origin": 38.27637243459865,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s1",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step100001.pt",
+      "steps": 100001,
+      "state_sha256": "2fbc3e205124d0497d2f3adee6c6feb31cd7ae93e52eab19dff2b627090a0cee",
+      "full_percent": 13.212305340717073,
+      "full_final_percent": 58.407074170284545,
+      "core_percent": 21.07528799542809,
+      "core_final_percent": 61.44593441570454,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.09591430997101964,
+          "u_origin": 5.752216087500709,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.32709623435617546,
+          "u_origin": 7.023148413612167,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 0.9650135923351417,
+          "u_origin": 9.769294756587012,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 2.9589507952262135,
+          "u_origin": 15.09276686296734,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 6.038117825924674,
+          "u_origin": 20.24546131853512,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 12.808105845128262,
+          "u_origin": 27.666469143328378,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 20.821314427729572,
+          "u_origin": 33.0338523585092,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 29.924699030338424,
+          "u_origin": 37.39494286904319,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 47.75785401483411,
+          "u_origin": 41.92877138166081,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 58.407074170284524,
+          "u_origin": 42.72111386703149,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s1",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step120001.pt",
+      "steps": 120001,
+      "state_sha256": "a334e318fc4a27137e825c04b782bbb47a9b78ee65360df4ee99937ecf168bc6",
+      "full_percent": 12.064488267093262,
+      "full_final_percent": 56.89198642880693,
+      "core_percent": 19.28900531750803,
+      "core_final_percent": 59.86748550798689,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.05752015461487137,
+          "u_origin": 5.75692152700905,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.1976664729756946,
+          "u_origin": 7.042075104322554,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 0.5787376665814519,
+          "u_origin": 9.836941830071794,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 2.0589483866195404,
+          "u_origin": 15.302178651475216,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 4.660871345491669,
+          "u_origin": 20.681306390648103,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 10.631458463158056,
+          "u_origin": 28.678488327037034,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 17.767251460717638,
+          "u_origin": 34.993620600220396,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 26.389032644094502,
+          "u_origin": 40.21829071068308,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 45.450319062682475,
+          "u_origin": 43.68750573921561,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 56.89198642880691,
+          "u_origin": 44.06121700503483,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s1",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step140001.pt",
+      "steps": 140001,
+      "state_sha256": "fd77f588005171a67bbf8e1f1775dd40279a7ee9e187f6f6a34c61a50422bb52",
+      "full_percent": 12.819986472446532,
+      "full_final_percent": 57.58583360386385,
+      "core_percent": 20.453103495095863,
+      "core_final_percent": 60.58433743985543,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.09193151062442499,
+          "u_origin": 5.752768762644919,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.3056281214665213,
+          "u_origin": 7.026562470831994,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 0.8932031044279273,
+          "u_origin": 9.783164407969766,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 2.7833239466384994,
+          "u_origin": 15.139242644621412,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 5.724738230404487,
+          "u_origin": 20.357489305310644,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 12.203564669374476,
+          "u_origin": 27.973595650330555,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 19.87957632241757,
+          "u_origin": 33.686819685648935,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 28.859157236803775,
+          "u_origin": 38.24889558319667,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 46.7080256647178,
+          "u_origin": 43.05412385308033,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 57.585833603863854,
+          "u_origin": 43.750729324019815,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s1",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step160001.pt",
+      "steps": 160001,
+      "state_sha256": "5b7c9a017797840bffb4824757c8573f5d16207149c804f804b4e5774a43b95f",
+      "full_percent": 12.508417078186405,
+      "full_final_percent": 57.08885995780626,
+      "core_percent": 19.967641886483655,
+      "core_final_percent": 60.06573325977832,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.08875754295613167,
+          "u_origin": 5.753143312656624,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.29749079320037514,
+          "u_origin": 7.0277210712892,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 0.8480376800279736,
+          "u_origin": 9.790858932299686,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 2.5928684865529426,
+          "u_origin": 15.184143027432809,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 5.40955045414676,
+          "u_origin": 20.45749064486443,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 11.722577108205913,
+          "u_origin": 28.18492979372852,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 19.113334951668623,
+          "u_origin": 34.19627492323975,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 27.892157504598092,
+          "u_origin": 39.01799070241392,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 46.00770219845064,
+          "u_origin": 43.66145738816344,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 57.08885995780627,
+          "u_origin": 44.273405301268554,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s1",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step180001.pt",
+      "steps": 180001,
+      "state_sha256": "53411e2229bc4f5b9a8931232129409c95d689220a74c4d1fedebe5747f3bd20",
+      "full_percent": 13.29411113902928,
+      "full_final_percent": 58.27145619365373,
+      "core_percent": 21.198963804761025,
+      "core_final_percent": 61.300174407383324,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.09406581351021363,
+          "u_origin": 5.752635794038592,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.313726597580719,
+          "u_origin": 7.025800437842998,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 0.9481693093579987,
+          "u_origin": 9.77442578409354,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 2.979674019080177,
+          "u_origin": 15.087804907149655,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 6.198355456553525,
+          "u_origin": 20.18838908237536,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 13.092646687549475,
+          "u_origin": 27.53196541941223,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 21.003229014559032,
+          "u_origin": 32.974360203537785,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 30.177624826588108,
+          "u_origin": 37.16307505673153,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 47.84667216625626,
+          "u_origin": 42.11363958599415,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 58.271456193653705,
+          "u_origin": 43.27138400272814,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s1",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step200000.pt",
+      "steps": 200000,
+      "state_sha256": "03e6dfcabf2f5557989e884d06f0db8178b563c923d70249bcef7e0d3a76f6d5",
+      "full_percent": 13.11591277964011,
+      "full_final_percent": 57.960423397250935,
+      "core_percent": 20.92178423268689,
+      "core_final_percent": 60.975764149615486,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.09829772899613055,
+          "u_origin": 5.752302885733666,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.30784079070655346,
+          "u_origin": 7.026562626386448,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 0.9159131190435682,
+          "u_origin": 9.779166015066902,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 2.894984507992883,
+          "u_origin": 15.106782249019338,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 6.021098867982069,
+          "u_origin": 20.244473634416224,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 12.756638218679637,
+          "u_origin": 27.69315754767802,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 20.58771533051636,
+          "u_origin": 33.22198833834343,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 29.68693317562423,
+          "u_origin": 37.54922247113257,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 47.41341257170641,
+          "u_origin": 42.532320684664114,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 57.96042339725095,
+          "u_origin": 43.59984355769924,
+          "u_origin_reference": 159.8497862746324
+        }
+      ],
+      "training_uniform_normalized_pde": 2.263294093271451e-05,
+      "training_core_normalized_pde": 0.006772047623619665,
+      "independent_uniform_normalized_pde": 5.142042782119076e-05,
+      "independent_core_normalized_pde": 0.0066074986810956355,
+      "original_training_objective": 0.0013770424656566476,
+      "independent_objective": 0.001372920164040318,
+      "train_seconds": 5666.554044799879,
+      "parameters": 264706,
+      "device": "NVIDIA A40"
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s2",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step000001.pt",
+      "steps": 1,
+      "state_sha256": "64666f6ccff7592d241b85dbb11298c1441a2723973466db96855c98992ab535",
+      "full_percent": 1827.6351641883264,
+      "full_final_percent": 761.634579051705,
+      "core_percent": 1181.5014258664107,
+      "core_final_percent": 265.2925658600107,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 286.00527699669783,
+          "u_origin": 20.8829039580238,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 1143.9575033202143,
+          "u_origin": 76.17092849368403,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2395.514142950271,
+          "u_origin": 189.37672344818478,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 2514.2959417534316,
+          "u_origin": 263.12045006601244,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 2184.4691719225093,
+          "u_origin": 280.8739852182544,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 1750.4689525076217,
+          "u_origin": 289.0676663867016,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 1465.807077902756,
+          "u_origin": 291.55168539097116,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 1239.9772471237784,
+          "u_origin": 292.7025963240546,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 918.9444752879101,
+          "u_origin": 293.57318753199434,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 761.6345790517049,
+          "u_origin": 293.7845782262462,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s2",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step020001.pt",
+      "steps": 20001,
+      "state_sha256": "296e478775ca5b85595a62283886335a18ef5430c309570560d5070f1efea92d",
+      "full_percent": 45.47926189253555,
+      "full_final_percent": 90.26677833997365,
+      "core_percent": 62.79649525120086,
+      "core_final_percent": 92.90850383974501,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 4.348241402375189,
+          "u_origin": 5.393962924370186,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 12.305298567055921,
+          "u_origin": 5.8392842427843314,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 27.42993589645255,
+          "u_origin": 6.310533380603218,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 46.51861460747381,
+          "u_origin": 6.62406422031355,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 57.921268075442036,
+          "u_origin": 6.738518176957253,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 69.06945075091967,
+          "u_origin": 6.80459078918364,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 75.6546182235162,
+          "u_origin": 6.827389180783982,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 80.61227595108133,
+          "u_origin": 6.838630734511158,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 87.24141248232591,
+          "u_origin": 6.847490798733128,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 90.26677833997365,
+          "u_origin": 6.849694466688732,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s2",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step040001.pt",
+      "steps": 40001,
+      "state_sha256": "625acbb020b21788a73422d2017991838b3c6e5a028050e596f2ae236613c7da",
+      "full_percent": 16.878013662505694,
+      "full_final_percent": 66.20758773358196,
+      "core_percent": 26.8451796092202,
+      "core_final_percent": 69.60268435241942,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.12715365588711935,
+          "u_origin": 5.7643438170255825,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.2935457439007337,
+          "u_origin": 7.050522146102488,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 1.0299870658305104,
+          "u_origin": 9.758819666753247,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 4.516320902910934,
+          "u_origin": 14.631016970397612,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 9.645768115905243,
+          "u_origin": 18.933176785472362,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 19.393409487425124,
+          "u_origin": 24.498433131202795,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 29.109313500926625,
+          "u_origin": 27.962235361913116,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 39.363375198663114,
+          "u_origin": 30.026805957715233,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 56.971896501596945,
+          "u_origin": 31.74558111066682,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 66.20758773358196,
+          "u_origin": 32.17684135769174,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s2",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step060001.pt",
+      "steps": 60001,
+      "state_sha256": "12ff9ea9b260fcac57d5ab3d3b8b7f221faace2f3e154a76b6581f52dc5fba35",
+      "full_percent": 15.480788689964955,
+      "full_final_percent": 62.99879366539653,
+      "core_percent": 24.659650143917943,
+      "core_final_percent": 66.25607229537553,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.1691455831559979,
+          "u_origin": 5.743813221043465,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.5270717715837459,
+          "u_origin": 6.99413174728673,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 1.4783630272467339,
+          "u_origin": 9.670584698406563,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 4.304650314772031,
+          "u_origin": 14.711390305743105,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 8.390035693562666,
+          "u_origin": 19.37254575801452,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 17.000087359864825,
+          "u_origin": 25.542764013627362,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 26.038751614687015,
+          "u_origin": 29.77016544273999,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 35.744911714738,
+          "u_origin": 32.82405211276587,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 53.27072515822222,
+          "u_origin": 35.851706964446905,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 62.99879366539651,
+          "u_origin": 36.56432024511397,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s2",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step080001.pt",
+      "steps": 80001,
+      "state_sha256": "b9b6145dd2a77cbb2092592be80fa97093e86c7209ef45a097b61742781a7a7a",
+      "full_percent": 16.245332348257012,
+      "full_final_percent": 64.40993673675422,
+      "core_percent": 25.843162533529362,
+      "core_final_percent": 67.72554592215776,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.13455861536647912,
+          "u_origin": 5.7467919270576395,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.4985389256540745,
+          "u_origin": 6.996768706478306,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 1.5457257659320363,
+          "u_origin": 9.656089557838687,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 4.7565989647610785,
+          "u_origin": 14.598670009206385,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 9.251762063173963,
+          "u_origin": 19.093275231274966,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 18.380398494274488,
+          "u_origin": 24.91827582806001,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 27.857436246598038,
+          "u_origin": 28.68642908417089,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 37.68420097083108,
+          "u_origin": 31.395500748077048,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 55.02328389931906,
+          "u_origin": 34.04727982367791,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 64.40993673675419,
+          "u_origin": 34.830787656728226,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s2",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step100001.pt",
+      "steps": 100001,
+      "state_sha256": "195972129bde5e623deb95c86ace051621022356ea2ceb2673590910159c9521",
+      "full_percent": 13.667189931376141,
+      "full_final_percent": 59.49033104528204,
+      "core_percent": 21.82220680792513,
+      "core_final_percent": 62.58689328513848,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.08877286050570483,
+          "u_origin": 5.752350024879014,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.30899787268549156,
+          "u_origin": 7.023334832305869,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 0.9506276003353153,
+          "u_origin": 9.760713292416527,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 3.0917543544134207,
+          "u_origin": 15.007789790453378,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 6.450896478555625,
+          "u_origin": 20.021089042113807,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 13.627185895285892,
+          "u_origin": 27.18266411842913,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 21.802543227699214,
+          "u_origin": 32.3923767206979,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 31.10073294667965,
+          "u_origin": 36.42412011997167,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 49.00498316531631,
+          "u_origin": 40.44158783644613,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 59.49033104528204,
+          "u_origin": 41.170269322640756,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s2",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step120001.pt",
+      "steps": 120001,
+      "state_sha256": "ebb9c0d7d03495804b76b28c0cc34e865c3bd51ab8a3e931b7b4960c4c3769c4",
+      "full_percent": 13.638526651875695,
+      "full_final_percent": 59.31362090572222,
+      "core_percent": 21.769492844744363,
+      "core_final_percent": 62.39979546508221,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.11603057376479828,
+          "u_origin": 5.74938301512009,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.36678145291074005,
+          "u_origin": 7.01583024362789,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 1.0536350755443518,
+          "u_origin": 9.744805288938716,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 3.217552693460575,
+          "u_origin": 14.987340915888623,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 6.441276933325765,
+          "u_origin": 20.049241766370656,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 13.639200778640415,
+          "u_origin": 27.184451992978218,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 21.82403274823624,
+          "u_origin": 32.41732225476649,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 31.0033093387844,
+          "u_origin": 36.56013331468909,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 48.82468928699425,
+          "u_origin": 40.70918225833678,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 59.313620905722196,
+          "u_origin": 41.467752251533824,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s2",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step140001.pt",
+      "steps": 140001,
+      "state_sha256": "dfdb1c8f4267db5715c672aa46a21e0b815773032ca78b797d93f2b8bab97de9",
+      "full_percent": 12.99054943776357,
+      "full_final_percent": 58.37933185311728,
+      "core_percent": 20.754929494922276,
+      "core_final_percent": 61.42474825675831,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.0885072546533843,
+          "u_origin": 5.752398575557502,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.29409905803012537,
+          "u_origin": 7.025466732307119,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 0.8839193979803465,
+          "u_origin": 9.773822673055971,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 2.781841928060173,
+          "u_origin": 15.09228177658526,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 5.78684632960471,
+          "u_origin": 20.25885271328857,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 12.381570453749005,
+          "u_origin": 27.8147856397251,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 20.102405941418358,
+          "u_origin": 33.48128474839093,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 29.121219261172566,
+          "u_origin": 38.030515596545335,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 47.474876255285544,
+          "u_origin": 41.852956239177615,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 58.379331853117264,
+          "u_origin": 42.390199358939896,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s2",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step160001.pt",
+      "steps": 160001,
+      "state_sha256": "807d212dd14ae7866356a11ea603b95ea4431608740632fef1b4bbb9025cc5d0",
+      "full_percent": 14.24877658475058,
+      "full_final_percent": 60.402412128870154,
+      "core_percent": 22.719253131047132,
+      "core_final_percent": 63.534998110460606,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.12287677204597786,
+          "u_origin": 5.749002581570389,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.3834866919834897,
+          "u_origin": 7.014755273233188,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 1.1142961172593837,
+          "u_origin": 9.737076799685603,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 3.4845558783063266,
+          "u_origin": 14.924812775961502,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 7.072860461044514,
+          "u_origin": 19.842404481257617,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 14.724502929778035,
+          "u_origin": 26.70000750511081,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 23.170937554247008,
+          "u_origin": 31.623070628917645,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 32.6092613616119,
+          "u_origin": 35.23497499820244,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 50.36912315361172,
+          "u_origin": 39.22850248062497,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 60.40241212887014,
+          "u_origin": 40.38829430076332,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s2",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step180001.pt",
+      "steps": 180001,
+      "state_sha256": "9f3176134cf7043ed8fd105a80504c7bc8386382f9820179ca304dadbb93b480",
+      "full_percent": 13.877068087182739,
+      "full_final_percent": 59.55278391783904,
+      "core_percent": 22.132827961641564,
+      "core_final_percent": 62.644848258376804,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.11437739809320138,
+          "u_origin": 5.749789408097903,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.36132781682271703,
+          "u_origin": 7.017254999366209,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 1.059803302575648,
+          "u_origin": 9.745207760152429,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 3.3595274795850836,
+          "u_origin": 14.951151030481217,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 6.8559002028279314,
+          "u_origin": 19.916458648681424,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 14.160011931629107,
+          "u_origin": 26.980918376243107,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 22.36050585047444,
+          "u_origin": 32.135717612815554,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 31.64733946120674,
+          "u_origin": 36.03514305680304,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 49.299370857070436,
+          "u_origin": 40.42142281551825,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 59.552783917839015,
+          "u_origin": 41.445688058339236,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/free-rad-200k-s2",
+      "variant": "free-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step200000.pt",
+      "steps": 200000,
+      "state_sha256": "5cc4ba7d8ad04db27caccb8644f66aac36ca616608c26cd9f8aea4fed080d38c",
+      "full_percent": 12.620138726624708,
+      "full_final_percent": 57.75363305696142,
+      "core_percent": 20.174203358367055,
+      "core_final_percent": 60.77056913843927,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.08133866990788444,
+          "u_origin": 5.753286273370368,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.26905517360787123,
+          "u_origin": 7.029051614753159,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 0.8010956834416004,
+          "u_origin": 9.787961760410116,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 2.5819898019319205,
+          "u_origin": 15.136791961773994,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 5.441429331509564,
+          "u_origin": 20.36916616783455,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 11.748865882086236,
+          "u_origin": 28.12411982506957,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 19.17584247474485,
+          "u_origin": 34.083034214070466,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 27.98715626100929,
+          "u_origin": 38.95736985208677,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 46.62369797485176,
+          "u_origin": 42.62762320251599,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 57.753633056961405,
+          "u_origin": 43.09195944423535,
+          "u_origin_reference": 159.8497862746324
+        }
+      ],
+      "training_uniform_normalized_pde": 1.3543295245373394e-05,
+      "training_core_normalized_pde": 0.06360810844986284,
+      "independent_uniform_normalized_pde": 6.230493795788469e-05,
+      "independent_core_normalized_pde": 0.06276325474612456,
+      "original_training_objective": 0.01273516498521794,
+      "independent_objective": 0.012614955887182797,
+      "train_seconds": 5666.55769775901,
+      "parameters": 264706,
+      "device": "NVIDIA A40"
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s1",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step000001.pt",
+      "steps": 1,
+      "state_sha256": "1ae115235f9030669f66ab54e63b6072ac77fd545a0dd94a93b74356aad91409",
+      "full_percent": 71.73114425606637,
+      "full_final_percent": 94.1189373950185,
+      "core_percent": 71.62060348169823,
+      "core_final_percent": 95.97823619427653,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 84.74135849317516,
+          "u_origin": 6.331854568235941,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 60.22081217903488,
+          "u_origin": 5.701501002395153,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 51.12469146870776,
+          "u_origin": 4.821402641225563,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 64.06528866064866,
+          "u_origin": 4.2052061558718,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 72.72229750425494,
+          "u_origin": 4.000184553678481,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 80.54253908216256,
+          "u_origin": 3.8801846752507547,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 84.89892107340825,
+          "u_origin": 3.837595808798365,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 88.08391764620531,
+          "u_origin": 3.8163936727290473,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 92.24784638907927,
+          "u_origin": 3.799600392341337,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 94.11893739501849,
+          "u_origin": 3.7954131448364525,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s1",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step020001.pt",
+      "steps": 20001,
+      "state_sha256": "d2d354a7046413f37e84d59b64d5ee05d568d0eeb47566e709b12734d7da1bfc",
+      "full_percent": 25.380762227081462,
+      "full_final_percent": 77.31711868659872,
+      "core_percent": 39.84257440905004,
+      "core_final_percent": 81.09188132825248,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 1.7173782007512375,
+          "u_origin": 5.5716247703237185,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 2.8180312972259487,
+          "u_origin": 6.685164273534754,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 5.889109068628594,
+          "u_origin": 8.870162920654169,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 13.882478522134015,
+          "u_origin": 12.209243526910019,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 22.935201599457688,
+          "u_origin": 14.496343843995485,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 36.772580643837685,
+          "u_origin": 16.599120660547506,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 47.55343109817722,
+          "u_origin": 17.598104282968812,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 56.87749700607137,
+          "u_origin": 18.163913779613374,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 70.65291732426641,
+          "u_origin": 18.65590411219011,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 77.31711868659873,
+          "u_origin": 18.775341666690963,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s1",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step040001.pt",
+      "steps": 40001,
+      "state_sha256": "9e5fe008b5a4b6cdcab820f55445385ea0e952cfd14116d550f9229162ef0878",
+      "full_percent": 22.413404993631893,
+      "full_final_percent": 74.34160104788691,
+      "core_percent": 35.61375141973405,
+      "core_final_percent": 78.11820374135968,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.5303816403592136,
+          "u_origin": 5.695873435350346,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 1.2141033779777757,
+          "u_origin": 6.88139553925838,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 3.475236918737242,
+          "u_origin": 9.246349508690747,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 9.719527890353657,
+          "u_origin": 13.099298378055245,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 17.590173488534223,
+          "u_origin": 15.942266895630691,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 30.798926792426577,
+          "u_origin": 18.758687468340433,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 41.74745911505492,
+          "u_origin": 20.224673191630377,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 51.71908428812082,
+          "u_origin": 21.024502901906377,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 66.88443815214316,
+          "u_origin": 21.7276207207424,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 74.34160104788687,
+          "u_origin": 21.874264721774693,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s1",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step060001.pt",
+      "steps": 60001,
+      "state_sha256": "9776d6af283381f9aad791e2ac76a9626d2c9a93071bd79fb855630d6484d8f9",
+      "full_percent": 20.499815747660865,
+      "full_final_percent": 72.29318484848365,
+      "core_percent": 32.748314112030926,
+      "core_final_percent": 76.04196534871772,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.2872123367618816,
+          "u_origin": 5.722497918555465,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.9117191331589916,
+          "u_origin": 6.919614956945156,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.670792150552133,
+          "u_origin": 9.378110083368568,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 7.68968566125835,
+          "u_origin": 13.56202104610023,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 14.447723804187119,
+          "u_origin": 16.849522696315976,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 26.535929832601784,
+          "u_origin": 20.40507311843664,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 37.36108103249768,
+          "u_origin": 22.330997280203853,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 47.581738198854815,
+          "u_origin": 23.454773213352833,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 64.2798071737161,
+          "u_origin": 23.85379172668288,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 72.29318484848363,
+          "u_origin": 24.094309603708776,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s1",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step080001.pt",
+      "steps": 80001,
+      "state_sha256": "aed8bc1cb191a60e5dad36f3685b74e68b83a620a74b661210032127b7f1c699",
+      "full_percent": 19.617834715141942,
+      "full_final_percent": 70.54897726623219,
+      "core_percent": 31.37017113322365,
+      "core_final_percent": 74.22202811424731,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.28900906848663305,
+          "u_origin": 5.7249304496921525,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.8234523869822041,
+          "u_origin": 6.936890356995632,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.307174231318655,
+          "u_origin": 9.449453247743858,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 6.950207213072386,
+          "u_origin": 13.75140263401613,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 13.264837728738465,
+          "u_origin": 17.22351679798679,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 24.83940879631308,
+          "u_origin": 21.105702470524363,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 35.60449055554064,
+          "u_origin": 23.226538964689823,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 45.85129864906039,
+          "u_origin": 24.554987719823636,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 62.23655130302631,
+          "u_origin": 25.793019072642164,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 70.54897726623219,
+          "u_origin": 26.14199474889719,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s1",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step100001.pt",
+      "steps": 100001,
+      "state_sha256": "6f6473512e45c510a75a73721450412a1143a24d05fe00d05462ebce15cbaf15",
+      "full_percent": 19.103782730933062,
+      "full_final_percent": 70.10701299394846,
+      "core_percent": 30.582038770508497,
+      "core_final_percent": 73.76981083061138,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.2414787407374312,
+          "u_origin": 5.730738863133135,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.715427310456553,
+          "u_origin": 6.951793816426656,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.0984828971315967,
+          "u_origin": 9.486240850346643,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 6.281056547299759,
+          "u_origin": 13.914400842646454,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 12.227126035270572,
+          "u_origin": 17.5408488182344,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 23.553076254265633,
+          "u_origin": 21.621851440210406,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 34.28264543784556,
+          "u_origin": 23.89848955579952,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 44.82281978865685,
+          "u_origin": 25.113360619536397,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 61.681030338242095,
+          "u_origin": 26.26280378055693,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 70.10701299394844,
+          "u_origin": 26.639148958181302,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s1",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step120001.pt",
+      "steps": 120001,
+      "state_sha256": "634e1b9cb72125c142d133c731d90cfb9a964f10bd2e398edbbbaa11c5ab130b",
+      "full_percent": 19.04788147860519,
+      "full_final_percent": 69.78020601439817,
+      "core_percent": 30.48665370320013,
+      "core_final_percent": 73.4249839647915,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.22743597891867165,
+          "u_origin": 5.732013373029032,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.7334376853115655,
+          "u_origin": 6.9490773360451925,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.2137691686706362,
+          "u_origin": 9.466854479185773,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 6.426841267215043,
+          "u_origin": 13.88074645499338,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 12.352871025827719,
+          "u_origin": 17.504681712746592,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 23.609558616100376,
+          "u_origin": 21.61212181328242,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 34.28037015945846,
+          "u_origin": 23.89786577317363,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 44.58142737676967,
+          "u_origin": 25.357459792013,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 61.25581309010957,
+          "u_origin": 26.68027343248952,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 69.78020601439819,
+          "u_origin": 26.98917360338887,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s1",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step140001.pt",
+      "steps": 140001,
+      "state_sha256": "76f78b97d060c80a2b383bd168960421fc35afced79cfeef9e44809af49cc79c",
+      "full_percent": 19.091395837338627,
+      "full_final_percent": 69.87983716637859,
+      "core_percent": 30.556171455442975,
+      "core_final_percent": 73.52883040616713,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.23695440652706853,
+          "u_origin": 5.73087033434812,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.7174266071141849,
+          "u_origin": 6.951204509698541,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.13493334830682,
+          "u_origin": 9.479562862358794,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 6.410301196024825,
+          "u_origin": 13.88339191223406,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 12.349211854357533,
+          "u_origin": 17.50499274731756,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 23.708404535558884,
+          "u_origin": 21.56894713845316,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 34.354010110143456,
+          "u_origin": 23.86690116566351,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 44.68885618399695,
+          "u_origin": 25.28476005667944,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 61.394226495067585,
+          "u_origin": 26.548620062957266,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 69.87983716637859,
+          "u_origin": 26.899211761975106,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s1",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step160001.pt",
+      "steps": 160001,
+      "state_sha256": "00ea1cd7de08b3c7865090edee9cd8285ad1392df472b5c999eeeaf2af89d807",
+      "full_percent": 19.1644745336118,
+      "full_final_percent": 69.92275309782107,
+      "core_percent": 30.66730720264851,
+      "core_final_percent": 73.57188089264814,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.23830659973280371,
+          "u_origin": 5.730642681712889,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.7333047790517552,
+          "u_origin": 6.949028861471222,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.1821729683153985,
+          "u_origin": 9.47132570875478,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 6.515130571090309,
+          "u_origin": 13.858070528427449,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 12.50084469635701,
+          "u_origin": 17.45840399863887,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 23.892016699598603,
+          "u_origin": 21.49525631713226,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 34.55373589490031,
+          "u_origin": 23.7645888729744,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 44.848635102146,
+          "u_origin": 25.1857357077848,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 61.46670715190844,
+          "u_origin": 26.488939309770444,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 69.92275309782106,
+          "u_origin": 26.863311722001715,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s1",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step180001.pt",
+      "steps": 180001,
+      "state_sha256": "51debf00f745a7fb17564334e9f6271fa5da5adbdcc18b8f8a395c5160ca8c7c",
+      "full_percent": 19.14825955251347,
+      "full_final_percent": 69.8560678802354,
+      "core_percent": 30.641024929842843,
+      "core_final_percent": 73.50227542838616,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.23360336290477735,
+          "u_origin": 5.731156404067818,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.7289011513381449,
+          "u_origin": 6.949572880331468,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.1862506299032707,
+          "u_origin": 9.470571404263424,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 6.535586074010678,
+          "u_origin": 13.853030147802425,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 12.530215730648276,
+          "u_origin": 17.449580562044368,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 23.8922586377463,
+          "u_origin": 21.497937744840748,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 34.52620017395244,
+          "u_origin": 23.781847065455388,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 44.788943421169904,
+          "u_origin": 25.22563235207494,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 61.38435602974401,
+          "u_origin": 26.57149751726262,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 69.85606788023539,
+          "u_origin": 26.93114551894114,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s1",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 1,
+      "state": "step200000.pt",
+      "steps": 200000,
+      "state_sha256": "6736b4eddd0ea51b50216409c98a9ef302365bbf48989f801204bdd74bb869da",
+      "full_percent": 19.139028206420466,
+      "full_final_percent": 69.8361056405191,
+      "core_percent": 30.6266078245287,
+      "core_final_percent": 73.48147495627994,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.23306456347143467,
+          "u_origin": 5.731204541836829,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.7329179990664175,
+          "u_origin": 6.949027759004586,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.1982045346469756,
+          "u_origin": 9.4685287662782,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 6.538353629416684,
+          "u_origin": 13.852527617488755,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 12.512001916942864,
+          "u_origin": 17.454946662724538,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 23.877688773510943,
+          "u_origin": 21.50211395707023,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 34.503472499101576,
+          "u_origin": 23.795379726867232,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 44.76878318075381,
+          "u_origin": 25.240281120611687,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 61.35625681958656,
+          "u_origin": 26.59833037785777,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 69.83610564051908,
+          "u_origin": 26.948899241793704,
+          "u_origin_reference": 159.8497862746324
+        }
+      ],
+      "training_uniform_normalized_pde": 9.323531004259167e-05,
+      "training_core_normalized_pde": 0.002256880610290247,
+      "independent_uniform_normalized_pde": 0.00012704616520883957,
+      "independent_core_normalized_pde": 0.0023147177720989546,
+      "original_training_objective": 0.000544611432100641,
+      "independent_objective": 0.0005899897196286305,
+      "train_seconds": 6950.524072085042,
+      "parameters": 264706,
+      "device": "NVIDIA A40"
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s2",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step000001.pt",
+      "steps": 1,
+      "state_sha256": "1ea547ce712f587b182673be6b1d9044b5efcd31fa7a500177c7b56e604861ce",
+      "full_percent": 70.35236104412304,
+      "full_final_percent": 94.14271910715219,
+      "core_percent": 71.94610462780444,
+      "core_final_percent": 95.92861065233524,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 74.71135482933971,
+          "u_origin": 5.574104926886934,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 59.131690761954545,
+          "u_origin": 5.2208319063967705,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 55.05493632160592,
+          "u_origin": 4.627222928006426,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 66.09870144717672,
+          "u_origin": 4.172247631789486,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 73.74449785536844,
+          "u_origin": 4.016541629795572,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 80.98571996581711,
+          "u_origin": 3.9245203737508816,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 85.14017643821747,
+          "u_origin": 3.891694448695882,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 88.22199568792368,
+          "u_origin": 3.8753183413259658,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 92.2971084950561,
+          "u_origin": 3.8623309439632747,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 94.14271910715216,
+          "u_origin": 3.8590903387593336,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s2",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step020001.pt",
+      "steps": 20001,
+      "state_sha256": "3a863887f0105f72f5dac408ac12db7d61e907093260da5fc04719412b5dff42",
+      "full_percent": 25.811271226978473,
+      "full_final_percent": 77.93263387234855,
+      "core_percent": 40.51110973905371,
+      "core_final_percent": 81.72237119396392,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 1.0957633603852939,
+          "u_origin": 5.63804050271158,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 2.4564384715173087,
+          "u_origin": 6.726293541030033,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 5.872290274658798,
+          "u_origin": 8.862596041086485,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 14.158968459216737,
+          "u_origin": 12.110898579807476,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 23.556781018049154,
+          "u_origin": 14.26446074027335,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 37.711111212007225,
+          "u_origin": 16.178421790184814,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 48.559298594672875,
+          "u_origin": 17.059776678711515,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 57.82216832017982,
+          "u_origin": 17.566264029541234,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 71.38962885983585,
+          "u_origin": 17.980578756742137,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 77.93263387234852,
+          "u_origin": 18.064462771794176,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s2",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step040001.pt",
+      "steps": 40001,
+      "state_sha256": "f58fbeacd3457f109f50498a0fc87e328a0e9fe4c2b976b3e2476348a9aaf8f9",
+      "full_percent": 22.768115367067608,
+      "full_final_percent": 74.77055693896996,
+      "core_percent": 36.18028813881114,
+      "core_final_percent": 78.56993123065722,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.4515369334042664,
+          "u_origin": 5.705025369159797,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 1.2379696283396706,
+          "u_origin": 6.8769607725074335,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 3.5661909259846025,
+          "u_origin": 9.21876685326863,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 10.073447079782733,
+          "u_origin": 12.99369428694773,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 18.203290868632134,
+          "u_origin": 15.73119458243573,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 31.519992530638152,
+          "u_origin": 18.421920899717183,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 42.598744020065055,
+          "u_origin": 19.75588868992219,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 52.46808077802788,
+          "u_origin": 20.544117176888676,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 67.399819151121,
+          "u_origin": 21.23649817804717,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 74.77055693896992,
+          "u_origin": 21.368289342184504,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s2",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step060001.pt",
+      "steps": 60001,
+      "state_sha256": "0bf404626ccc17f6b5888fdc26412504d19cc7b4fae5d26e7e06fac613fc8711",
+      "full_percent": 27.95310066025535,
+      "full_final_percent": 80.1137086790432,
+      "core_percent": 43.32765300865136,
+      "core_final_percent": 83.82704763916745,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.8465824809754642,
+          "u_origin": 5.664064638856249,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 2.476800925841914,
+          "u_origin": 6.7358528018880115,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 6.652873974737185,
+          "u_origin": 8.770171734684414,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 16.952564617050964,
+          "u_origin": 11.580896300138791,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 27.592330649946913,
+          "u_origin": 13.300241155104079,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 41.99089313285206,
+          "u_origin": 14.77850766756481,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 52.64948184900948,
+          "u_origin": 15.35745877399754,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 61.52304611586453,
+          "u_origin": 15.637173222361778,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 74.15168550444089,
+          "u_origin": 15.84977688376808,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 80.11370867904317,
+          "u_origin": 15.901254074815347,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s2",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step080001.pt",
+      "steps": 80001,
+      "state_sha256": "d0facafc82c5510e0e941e4bd56cc42dc0845698879e8c4ed28f0faad26b7cfc",
+      "full_percent": 19.21845598170968,
+      "full_final_percent": 69.97277713706325,
+      "core_percent": 30.75685027565378,
+      "core_final_percent": 73.62983613103768,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.2747292841101636,
+          "u_origin": 5.725181563438571,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.7764945989688984,
+          "u_origin": 6.937974537865816,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.197386113424692,
+          "u_origin": 9.454704513861264,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 6.573574692533297,
+          "u_origin": 13.82954639477099,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 12.581900222174,
+          "u_origin": 17.413690631662778,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 24.058902820654758,
+          "u_origin": 21.382415413598302,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 34.70528672611126,
+          "u_origin": 23.629552655151684,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 44.962512538058235,
+          "u_origin": 25.058645582585047,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 61.50629369211524,
+          "u_origin": 26.40617369193337,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 69.97277713706322,
+          "u_origin": 26.74885218873814,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s2",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step100001.pt",
+      "steps": 100001,
+      "state_sha256": "edb0bead0aa71eb83106d6c74d57e91b69c3a0bd49417a7a51f373cad87f1dd0",
+      "full_percent": 20.07033888327142,
+      "full_final_percent": 71.69448118848935,
+      "core_percent": 32.09082243378261,
+      "core_final_percent": 75.41350410416473,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.26482738631013186,
+          "u_origin": 5.726836095178453,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.8122928589460905,
+          "u_origin": 6.934287855692016,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.2921635185097093,
+          "u_origin": 9.439244594688622,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 6.757865678777601,
+          "u_origin": 13.784013260854117,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 13.180080305905816,
+          "u_origin": 17.230415364197377,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 25.453146589282046,
+          "u_origin": 20.811211703347325,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 36.742674056615684,
+          "u_origin": 22.594915077883666,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 47.25733460132155,
+          "u_origin": 23.632211165122463,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 63.578887118027225,
+          "u_origin": 24.541558742839502,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 71.69448118848936,
+          "u_origin": 24.783280630395062,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s2",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step120001.pt",
+      "steps": 120001,
+      "state_sha256": "f5f064b89ac6fa9347fc73e30fe8899782e3e43c93ae7e682bc74fb0c124c2c3",
+      "full_percent": 21.158975681835663,
+      "full_final_percent": 72.72287214967675,
+      "core_percent": 33.70791265311123,
+      "core_final_percent": 76.45687950738956,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.3230426136747551,
+          "u_origin": 5.721210638757247,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.9847923353266104,
+          "u_origin": 6.9136888061600485,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.884205580389104,
+          "u_origin": 9.341928946119772,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 8.411285728757166,
+          "u_origin": 13.404652005176693,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 15.550135540209558,
+          "u_origin": 16.543304615583505,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 28.09959465897573,
+          "u_origin": 19.79951956204675,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 39.06562407382159,
+          "u_origin": 21.503309473283934,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 49.19434609507489,
+          "u_origin": 22.51672055088546,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 64.90445974208787,
+          "u_origin": 23.427230414225704,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 72.7228721496767,
+          "u_origin": 23.67389475302289,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s2",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step140001.pt",
+      "steps": 140001,
+      "state_sha256": "11d88fbff1b14c3f9ff0ecad554be10cbcad718d6be469ba23a04c4d2360bd86",
+      "full_percent": 20.4545100456854,
+      "full_final_percent": 71.73812183089403,
+      "core_percent": 32.65368043872633,
+      "core_final_percent": 75.45056543817587,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.3051855587930773,
+          "u_origin": 5.723167373682866,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.924477271048572,
+          "u_origin": 6.920715010311458,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.674465855388481,
+          "u_origin": 9.37554406766029,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 7.743055559119724,
+          "u_origin": 13.553646839032371,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 14.502048505714694,
+          "u_origin": 16.841467158637833,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 26.637917148387956,
+          "u_origin": 20.36348110339928,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 37.48056138885291,
+          "u_origin": 22.267065505833862,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 47.66003751450057,
+          "u_origin": 23.429009313685732,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 63.68535742715876,
+          "u_origin": 24.483854587740073,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 71.738121830894,
+          "u_origin": 24.76461876291166,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s2",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step160001.pt",
+      "steps": 160001,
+      "state_sha256": "5e0a766bd9b6f61252f1e7d2e1886192d6e127e73db58db54a13a942bd18ec93",
+      "full_percent": 20.34298054054745,
+      "full_final_percent": 71.59133441794873,
+      "core_percent": 32.48650573534803,
+      "core_final_percent": 75.29999415171662,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.3067304856847737,
+          "u_origin": 5.723400463897963,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.8928447475559674,
+          "u_origin": 6.924980967064569,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.587583153698955,
+          "u_origin": 9.389493517439115,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 7.60373176902097,
+          "u_origin": 13.58482120936474,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 14.314822478099373,
+          "u_origin": 16.895225424450143,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 26.403373773694867,
+          "u_origin": 20.454302050401658,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 37.24337426569987,
+          "u_origin": 22.381485260149347,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 47.43666133374221,
+          "u_origin": 23.56242835509598,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 63.50670564577231,
+          "u_origin": 24.640667792723526,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 71.59133441794872,
+          "u_origin": 24.929957175680826,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s2",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step180001.pt",
+      "steps": 180001,
+      "state_sha256": "57605dda1e4a58de1ee4ff27e2c36a0bba23fe324997579f2988e89c3e91d14b",
+      "full_percent": 20.2770002068688,
+      "full_final_percent": 71.4870477366382,
+      "core_percent": 32.3855777488497,
+      "core_final_percent": 75.19269668657842,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.30968388989088685,
+          "u_origin": 5.723558925485347,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.8831330091274194,
+          "u_origin": 6.926581175876829,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.575396784449591,
+          "u_origin": 9.391670781282283,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 7.566181958492457,
+          "u_origin": 13.593781744224867,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 14.232557227958175,
+          "u_origin": 16.919743346035688,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 26.267359594184448,
+          "u_origin": 20.508210318161993,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 37.089159111290925,
+          "u_origin": 22.457560469277404,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 47.28197859240785,
+          "u_origin": 23.656356977544657,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 63.38009270571503,
+          "u_origin": 24.75259902679568,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 71.48704773663819,
+          "u_origin": 25.048020866150924,
+          "u_origin_reference": 159.8497862746324
+        }
+      ]
+    },
+    {
+      "run": "<scratch>/runs/fj-jaxpi/r3-1582419.<pbs-server>/std-rad-200k-s2",
+      "variant": "std-norm",
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 2,
+      "state": "step200000.pt",
+      "steps": 200000,
+      "state_sha256": "7ec9fac659e1521c0fc395314a807954448f8b781454c38d54ca2f9e0062d39c",
+      "full_percent": 20.257529041279543,
+      "full_final_percent": 71.4574663925536,
+      "core_percent": 32.355600603797576,
+      "core_final_percent": 75.16228960007662,
+      "per_time": [
+        {
+          "t_fraction": 0.24764347681014345,
+          "percent": 0.3122893177227933,
+          "u_origin": 5.723514593198918,
+          "u_origin_reference": 5.763599327224499
+        },
+        {
+          "t_fraction": 0.5002398231564897,
+          "percent": 0.8875365849696882,
+          "u_origin": 6.926250952162477,
+          "u_origin_reference": 7.069386815047362
+        },
+        {
+          "t_fraction": 0.7478832999666333,
+          "percent": 2.5799110149033155,
+          "u_origin": 9.391136282099314,
+          "u_origin_reference": 9.943296967505578
+        },
+        {
+          "t_fraction": 0.9014222555889222,
+          "percent": 7.558723154277537,
+          "u_origin": 13.59574271988189,
+          "u_origin_reference": 15.852710247464941
+        },
+        {
+          "t_fraction": 0.950950950950951,
+          "percent": 14.208204497003058,
+          "u_origin": 16.927138569571728,
+          "u_origin_reference": 22.361632963804535
+        },
+        {
+          "t_fraction": 0.9797316211376946,
+          "percent": 26.224156479601284,
+          "u_origin": 20.525407444988723,
+          "u_origin_reference": 34.310164115431206
+        },
+        {
+          "t_fraction": 0.9899196385451803,
+          "percent": 37.04119888756225,
+          "u_origin": 22.48119428878622,
+          "u_origin_reference": 47.55404796208411
+        },
+        {
+          "t_fraction": 0.994987476329246,
+          "percent": 47.23526767809704,
+          "u_origin": 23.68460803161497,
+          "u_origin_reference": 64.60537243015901
+        },
+        {
+          "t_fraction": 0.9989997858446963,
+          "percent": 63.34357262828281,
+          "u_origin": 24.784635764299367,
+          "u_origin_reference": 112.40841768501689
+        },
+        {
+          "t_fraction": 1.0,
+          "percent": 71.45746639255357,
+          "u_origin": 25.081258677158033,
+          "u_origin_reference": 159.8497862746324
+        }
+      ],
+      "training_uniform_normalized_pde": 0.00011177838228474305,
+      "training_core_normalized_pde": 0.0006402734086202517,
+      "independent_uniform_normalized_pde": 0.0001302705475981444,
+      "independent_core_normalized_pde": 0.0006412747787874132,
+      "original_training_objective": 0.0002398330640087934,
+      "independent_objective": 0.00025852550335562705,
+      "train_seconds": 6950.523622184992,
+      "parameters": 264706,
+      "device": "NVIDIA A40"
+    }
+  ]
+}

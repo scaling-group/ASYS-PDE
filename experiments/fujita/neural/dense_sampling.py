@@ -1,8 +1,6 @@
 """Eight fixed original-size blocks; only collocation density changes."""
-from pathlib import Path
-import hashlib,json
+import hashlib
 import torch
-ROOT=Path(__file__).resolve().parent
 BLOCKS=((107014,107015),(107024,107025),(107034,107035),(107044,107045),(107054,107055),(107064,107065),(107074,107075),(107084,107085))
 def tensor_hash(t):return hashlib.sha256(t.detach().contiguous().numpy().tobytes()).hexdigest()
 def dense_batch(problem, blocks=8):
@@ -21,13 +19,3 @@ def dense_batch(problem, blocks=8):
  assert torch.isfinite(u).all() and torch.isfinite(c).all()
  assert u.shape==(512*blocks,2) and c.shape==(208*blocks,2) and int((c[:,0]==0).sum())==16*blocks
  return (u,original[1],original[2]),c,dict(blocks=metadata,uniform_count=512*blocks,core_count=208*blocks,off_origin_count=192*blocks,origin_count=16*blocks,core_weight=.2,construction='fixed blocks of 512 uniform and 208 core points')
-
-def verify_initial(model,seed):
- bindings=json.loads((ROOT/'ORIGINAL_BINDINGS.json').read_text())
- path=ROOT/'paired_initials'/f'{seed}.pt';digest=hashlib.sha256(path.read_bytes()).hexdigest()
- assert digest==bindings['initials'][str(seed)]['sha256']
- expected=torch.load(path,map_location='cpu',weights_only=True);actual=model.state_dict()
- assert actual.keys()==expected.keys()
- assert all(v.dtype==torch.float64 and torch.isfinite(v).all() and torch.equal(v,expected[k]) and tensor_hash(v)==tensor_hash(expected[k]) for k,v in actual.items()),'Constructor differs from paired unfitted initial state'
- assert torch.count_nonzero(model.net[-1].weight)==0 and torch.count_nonzero(model.net[-1].bias)==0
- return digest  # No model.load_state_dict: initialization is the unchanged fresh constructor.

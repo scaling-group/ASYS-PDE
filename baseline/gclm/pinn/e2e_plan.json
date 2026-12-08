@@ -1,0 +1,70 @@
+{
+  "budget_seconds": 32400,
+  "workers": 12,
+  "seed_base": 2026111300,
+  "sweep": {
+    "seconds": 7200,
+    "coordinates": [
+      "s",
+      "logr"
+    ],
+    "architectures": [
+      [
+        16,
+        2
+      ],
+      [
+        32,
+        3
+      ],
+      [
+        64,
+        4
+      ]
+    ],
+    "optimizers": {
+      "adam-lbfgs": [
+        {
+          "kind": "adam",
+          "lr": 0.001,
+          "cosine": true,
+          "fraction": 0.4
+        },
+        {
+          "kind": "lbfgs",
+          "fraction": 0.6
+        }
+      ],
+      "adam-lbfgs-lm": [
+        {
+          "kind": "adam",
+          "lr": 0.001,
+          "cosine": true,
+          "fraction": 0.2
+        },
+        {
+          "kind": "lbfgs",
+          "fraction": 0.2
+        },
+        {
+          "kind": "lm",
+          "fraction": 0.6
+        }
+      ]
+    }
+  },
+  "final": {
+    "top": 3,
+    "reserve_seconds": 900,
+    "note": "Final fits continue each top sweep fit with the last optimizer kind of its own schedule.",
+    "single_stage_fractions": [
+      1.0
+    ],
+    "multi_stage_fractions": {
+      "stage1": 0.4,
+      "stage2": 0.6
+    },
+    "min_seconds": 600
+  },
+  "export_reserve_seconds": 120
+}

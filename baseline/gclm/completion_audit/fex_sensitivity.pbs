@@ -1,0 +1,46 @@
+#!/bin/bash
+#PBS -j oe
+set -euo pipefail
+umask 007
+: "${BL_CASE:?Set a configuration key, smoke, or report}"
+: "${FEX_ARCHIVE_ROOT:?Set the archive directory for the published placeholders}"
+: "${FEX_CODE_ROOT:?Set the directory containing the archived evaluator checkouts}"
+: "${FEX_OUTPUT_ROOT:?Set a writable output directory}"
+deploy=${FEX_DEPLOY_DIR:-${PBS_O_WORKDIR:-$PWD}}
+archived=$FEX_CODE_ROOT
+python=${FEX_PYTHON:-python3}
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+runner="$deploy/fex_sensitivity.py"
+manifest="$deploy/sensitivity_manifest.json"
+output=$FEX_OUTPUT_ROOT
+archive_args=(--archive-root "$FEX_ARCHIVE_ROOT")
+if [[ -n ${FEX_PBS_SERVER:-} ]]; then
+    archive_args+=(--pbs-server "$FEX_PBS_SERVER")
+fi
+mkdir -p "$output"
+case "$BL_CASE" in
+    smoke)
+        smoke="$output/smoke"
+        mkdir -p "$smoke"
+        for invocation in first resume; do
+            flock -n "$smoke/run.lock" "$python" -u "$runner" --manifest "$manifest" "${archive_args[@]}" \
+                --code "$archived/v1-symbolic-s0" --root "$smoke" \
+                case v1-symbolic-s0-r1 --single-batch
+        done
+        test "$(wc -l < "$smoke/v1-symbolic-s0-r1/controller.jsonl")" -eq 2
+        ;;
+    report)
+        : "${FEX_TERMINAL_COMPLETED:?Set the completed-terminal selection JSON}"
+        : "${FEX_REFERENCES:?Set the gCLM reference-bank directory}"
+        flock -n "$output/report.lock" "$python" -u "$runner" --manifest "$manifest" "${archive_args[@]}" \
+            --code "$archived/v1-symbolic-s0" --root "$output" report \
+            --terminal-completed "$FEX_TERMINAL_COMPLETED" \
+            --references "$FEX_REFERENCES" \
+            --output "$output/comparison.json"
+        ;;
+    *)
+        run="${BL_CASE%-r*}"
+        flock -n "$output/$BL_CASE.lock" "$python" -u "$runner" --manifest "$manifest" "${archive_args[@]}" \
+            --code "$archived/$run" --root "$output" case "$BL_CASE"
+        ;;
+esac

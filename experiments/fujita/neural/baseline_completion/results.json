@@ -1,0 +1,665 @@
+{
+  "reference_sha256": "1e31f899f297fb4b3936ed74d858b4f9f26aa11f908d2312ed8e588fa1a743a4",
+  "matched_summary": {
+    "full_percent": {
+      "values": [
+        4.013678172984505,
+        5.755526388959254,
+        6.58645075771862
+      ],
+      "median": 5.755526388959254
+    },
+    "full_final_percent": {
+      "values": [
+        20.842822294359134,
+        23.616375927469047,
+        24.002844116575687
+      ],
+      "median": 23.616375927469047
+    },
+    "selected_training_loss": {
+      "values": [
+        0.0018783095265019947,
+        0.002692950937924962,
+        0.0021675479304423097
+      ],
+      "median": 0.0021675479304423097
+    },
+    "selected_validation_loss": {
+      "values": [
+        0.0003801709612698279,
+        0.0005212173968615276,
+        0.0003636030373001042
+      ],
+      "median": 0.0003801709612698279
+    },
+    "independent_objective": {
+      "values": [
+        0.0005005796174718643,
+        0.0007946042409045225,
+        0.0005039238464324929
+      ],
+      "median": 0.0005039238464324929
+    }
+  },
+  "completed_summary": {
+    "full_percent": {
+      "values": [
+        2.015340466738827,
+        2.302491841639619,
+        1.4720003466858869
+      ],
+      "median": 2.015340466738827
+    },
+    "full_final_percent": {
+      "values": [
+        10.564882173274366,
+        7.394529301760682,
+        3.719000143743146
+      ],
+      "median": 7.394529301760682
+    },
+    "selected_training_loss": {
+      "values": [
+        0.0004944034738495344,
+        0.0004697511103634855,
+        0.0005023381831704536
+      ],
+      "median": 0.0004944034738495344
+    },
+    "selected_validation_loss": {
+      "values": [
+        3.0058732228409666e-05,
+        0.0002621934441636406,
+        0.00010515426877841112
+      ],
+      "median": 0.00010515426877841112
+    },
+    "independent_objective": {
+      "values": [
+        0.00014499923075876053,
+        0.00014530088065019346,
+        0.0005706815859585984
+      ],
+      "median": 0.00014530088065019346
+    }
+  },
+  "physical_reference_matched": true,
+  "training_replay_cpu_seconds": 5011886,
+  "checkpoint_export_pbs": {
+    "job_id": "1626493.<pbs-server>",
+    "exit_status": 0,
+    "cpu_seconds": 44,
+    "wall_seconds": 54
+  },
+  "post_hoc_pbs": {
+    "job_id": "1626500.<pbs-server>",
+    "exit_status": 0,
+    "cpu_seconds": 14,
+    "wall_seconds": 25
+  },
+  "recipe_cap_audit": "cap_audit.json",
+  "runs": [
+    {
+      "run": 1,
+      "original_winner": "final-01",
+      "winner": "final-05",
+      "winner_selected_step": 201000,
+      "original_matched_readout": {
+        "run": 1,
+        "selected_fit": "final-01",
+        "seed": 2026116151,
+        "selected_state_sha256": "a99f01758f9739642bce83505d51f249d4d0072a6e9b7765e98a1bbf2e7ec5bf",
+        "parameters": 6371,
+        "selected_config": {
+          "name": "sweep-01",
+          "arm": "causal",
+          "inputs": "base",
+          "depth": 4,
+          "width": 32
+        },
+        "selected_validation_loss": 0.0003801709612698279,
+        "selected_training_loss": 0.0018783095265019947,
+        "training_uniform_normalized_pde": 0.0001881723771771011,
+        "training_core_normalized_pde": 4.245465130385056e-09,
+        "independent_uniform_normalized_pde": 0.0005005787591688283,
+        "independent_core_normalized_pde": 4.2915151802264234e-09,
+        "original_training_objective": 0.00018817322627012718,
+        "independent_objective": 0.0005005796174718643,
+        "full_percent": 4.013678172984505,
+        "full_final_percent": 20.842822294359134,
+        "core_percent": 5.6573812018377225,
+        "core_final_percent": 21.839492786743854
+      },
+      "completed_readout": {
+        "run": 1,
+        "selected_fit": "final-05",
+        "seed": 2026116155,
+        "selected_state_sha256": "f647662c65b138c59bc9fbac96d24c851ec32bce79d081a46a01f1afab765d3a",
+        "parameters": 6371,
+        "selected_config": {
+          "name": "sweep-01",
+          "arm": "causal",
+          "inputs": "base",
+          "depth": 4,
+          "width": 32
+        },
+        "selected_validation_loss": 3.0058732228409666e-05,
+        "selected_training_loss": 0.0004944034738495344,
+        "training_uniform_normalized_pde": 1.1553855183636777e-05,
+        "training_core_normalized_pde": 4.918494197934562e-11,
+        "independent_uniform_normalized_pde": 0.00014499921955176925,
+        "independent_core_normalized_pde": 5.6034956361849413e-11,
+        "original_training_objective": 1.1553865020625173e-05,
+        "independent_objective": 0.00014499923075876053,
+        "full_percent": 2.015340466738827,
+        "full_final_percent": 10.564882173274366,
+        "core_percent": 2.3996463966039325,
+        "core_final_percent": 10.939516996752802
+      },
+      "replay_cpu_seconds": 1510646,
+      "finalists": [
+        {
+          "final": "final-01",
+          "replay_cpu_seconds": 218768,
+          "pbs": [
+            {
+              "job_id": "1613321.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 128826,
+              "wall_seconds": 129604
+            },
+            {
+              "job_id": "1620122.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 89942,
+              "wall_seconds": 90414
+            }
+          ]
+        },
+        {
+          "final": "final-02",
+          "replay_cpu_seconds": 60322,
+          "pbs": [
+            {
+              "job_id": "1613329.<pbs-server>",
+              "exit_status": 0,
+              "cpu_seconds": 60322,
+              "wall_seconds": 60615
+            }
+          ]
+        },
+        {
+          "final": "final-03",
+          "replay_cpu_seconds": 137211,
+          "pbs": [
+            {
+              "job_id": "1613330.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 129013,
+              "wall_seconds": 129655
+            },
+            {
+              "job_id": "1620123.<pbs-server>",
+              "exit_status": 0,
+              "cpu_seconds": 8198,
+              "wall_seconds": 8254
+            }
+          ]
+        },
+        {
+          "final": "final-04",
+          "replay_cpu_seconds": 219000,
+          "pbs": [
+            {
+              "job_id": "1613331.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 129030,
+              "wall_seconds": 129655
+            },
+            {
+              "job_id": "1620124.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 89970,
+              "wall_seconds": 90408
+            }
+          ]
+        },
+        {
+          "final": "final-05",
+          "replay_cpu_seconds": 218918,
+          "pbs": [
+            {
+              "job_id": "1613332.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 129015,
+              "wall_seconds": 129651
+            },
+            {
+              "job_id": "1620125.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 89903,
+              "wall_seconds": 90401
+            }
+          ]
+        },
+        {
+          "final": "final-06",
+          "replay_cpu_seconds": 218908,
+          "pbs": [
+            {
+              "job_id": "1613333.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 129015,
+              "wall_seconds": 129651
+            },
+            {
+              "job_id": "1620126.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 89893,
+              "wall_seconds": 90401
+            }
+          ]
+        },
+        {
+          "final": "final-07",
+          "replay_cpu_seconds": 218790,
+          "pbs": [
+            {
+              "job_id": "1613334.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 128841,
+              "wall_seconds": 129616
+            },
+            {
+              "job_id": "1620127.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 89949,
+              "wall_seconds": 90403
+            }
+          ]
+        },
+        {
+          "final": "final-08",
+          "replay_cpu_seconds": 218729,
+          "pbs": [
+            {
+              "job_id": "1613335.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 128803,
+              "wall_seconds": 129616
+            },
+            {
+              "job_id": "1620128.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 89926,
+              "wall_seconds": 90404
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "original_winner": "final-02",
+      "winner": "final-06",
+      "winner_selected_step": 199000,
+      "original_matched_readout": {
+        "run": 2,
+        "selected_fit": "final-02",
+        "seed": 2026116252,
+        "selected_state_sha256": "58eef93f585b9ad83878ddafe068210038d23e957c05addefac10efb429521af",
+        "parameters": 25027,
+        "selected_config": {
+          "name": "sweep-02",
+          "arm": "causal",
+          "inputs": "base",
+          "depth": 4,
+          "width": 64
+        },
+        "selected_validation_loss": 0.0005212173968615276,
+        "selected_training_loss": 0.002692950937924962,
+        "training_uniform_normalized_pde": 0.0020699320527775354,
+        "training_core_normalized_pde": 1.9231785953033692e-08,
+        "independent_uniform_normalized_pde": 0.0007945999315488813,
+        "independent_core_normalized_pde": 2.154677820581415e-08,
+        "original_training_objective": 0.002069935899134726,
+        "independent_objective": 0.0007946042409045225,
+        "full_percent": 5.755526388959254,
+        "full_final_percent": 23.616375927469047,
+        "core_percent": 7.404167896878179,
+        "core_final_percent": 24.53228031863131
+      },
+      "completed_readout": {
+        "run": 2,
+        "selected_fit": "final-06",
+        "seed": 2026116256,
+        "selected_state_sha256": "2f6d4e0c1aeedb6a2d97e4f129601dff8100f5d84d2fd8f24f49bb85588fbe1b",
+        "parameters": 25027,
+        "selected_config": {
+          "name": "sweep-02",
+          "arm": "causal",
+          "inputs": "base",
+          "depth": 4,
+          "width": 64
+        },
+        "selected_validation_loss": 0.0002621934441636406,
+        "selected_training_loss": 0.0004697511103634855,
+        "training_uniform_normalized_pde": 0.00014143236484072082,
+        "training_core_normalized_pde": 3.803560941993567e-11,
+        "independent_uniform_normalized_pde": 0.00014530087053348507,
+        "independent_core_normalized_pde": 5.0583541896256924e-11,
+        "original_training_objective": 0.0001414323724478427,
+        "independent_objective": 0.00014530088065019346,
+        "full_percent": 2.302491841639619,
+        "full_final_percent": 7.394529301760682,
+        "core_percent": 2.0334042086280926,
+        "core_final_percent": 7.3319111238881005
+      },
+      "replay_cpu_seconds": 1749652,
+      "finalists": [
+        {
+          "final": "final-01",
+          "replay_cpu_seconds": 218761,
+          "pbs": [
+            {
+              "job_id": "1613336.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 171835,
+              "wall_seconds": 172814
+            },
+            {
+              "job_id": "1622147.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 46926,
+              "wall_seconds": 47134
+            }
+          ]
+        },
+        {
+          "final": "final-02",
+          "replay_cpu_seconds": 218720,
+          "pbs": [
+            {
+              "job_id": "1613322.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 171841,
+              "wall_seconds": 172864
+            },
+            {
+              "job_id": "1622146.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 46879,
+              "wall_seconds": 47135
+            }
+          ]
+        },
+        {
+          "final": "final-03",
+          "replay_cpu_seconds": 218694,
+          "pbs": [
+            {
+              "job_id": "1613337.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 171774,
+              "wall_seconds": 172814
+            },
+            {
+              "job_id": "1622148.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 46920,
+              "wall_seconds": 47136
+            }
+          ]
+        },
+        {
+          "final": "final-04",
+          "replay_cpu_seconds": 218737,
+          "pbs": [
+            {
+              "job_id": "1613338.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 171824,
+              "wall_seconds": 172814
+            },
+            {
+              "job_id": "1622149.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 46913,
+              "wall_seconds": 47129
+            }
+          ]
+        },
+        {
+          "final": "final-05",
+          "replay_cpu_seconds": 218657,
+          "pbs": [
+            {
+              "job_id": "1613339.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 171742,
+              "wall_seconds": 172814
+            },
+            {
+              "job_id": "1622150.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 46915,
+              "wall_seconds": 47130
+            }
+          ]
+        },
+        {
+          "final": "final-06",
+          "replay_cpu_seconds": 218677,
+          "pbs": [
+            {
+              "job_id": "1613340.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 171815,
+              "wall_seconds": 172813
+            },
+            {
+              "job_id": "1622151.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 46862,
+              "wall_seconds": 47131
+            }
+          ]
+        },
+        {
+          "final": "final-07",
+          "replay_cpu_seconds": 218702,
+          "pbs": [
+            {
+              "job_id": "1613341.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 171786,
+              "wall_seconds": 172813
+            },
+            {
+              "job_id": "1622152.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 46916,
+              "wall_seconds": 47132
+            }
+          ]
+        },
+        {
+          "final": "final-08",
+          "replay_cpu_seconds": 218704,
+          "pbs": [
+            {
+              "job_id": "1613342.<pbs-server>",
+              "exit_status": -29,
+              "cpu_seconds": 171787,
+              "wall_seconds": 172813
+            },
+            {
+              "job_id": "1622153.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 46917,
+              "wall_seconds": 47126
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "original_winner": "final-07",
+      "winner": "final-07",
+      "winner_selected_step": 176000,
+      "original_matched_readout": {
+        "run": 3,
+        "selected_fit": "final-07",
+        "seed": 2026116357,
+        "selected_state_sha256": "29b00a437a019f62181cac18485427d6f93eacfbb4ed9a93fcb3a3fc0e666e20",
+        "parameters": 25027,
+        "selected_config": {
+          "name": "sweep-02",
+          "arm": "causal",
+          "inputs": "base",
+          "depth": 4,
+          "width": 64
+        },
+        "selected_validation_loss": 0.0003636030373001042,
+        "selected_training_loss": 0.0021675479304423097,
+        "training_uniform_normalized_pde": 0.0021011760383189354,
+        "training_core_normalized_pde": 1.1926381766302564e-08,
+        "independent_uniform_normalized_pde": 0.0005039213591606917,
+        "independent_core_normalized_pde": 1.2436359005879267e-08,
+        "original_training_objective": 0.0021011784235952886,
+        "independent_objective": 0.0005039238464324929,
+        "full_percent": 6.58645075771862,
+        "full_final_percent": 24.002844116575687,
+        "core_percent": 8.22389165157125,
+        "core_final_percent": 24.78111081936711
+      },
+      "completed_readout": {
+        "run": 3,
+        "selected_fit": "final-07",
+        "seed": 2026116357,
+        "selected_state_sha256": "84ae4533982f14e2e600e582c368766d179dda9952bc1ba2dfdcc279948399bf",
+        "parameters": 25027,
+        "selected_config": {
+          "name": "sweep-02",
+          "arm": "causal",
+          "inputs": "base",
+          "depth": 4,
+          "width": 64
+        },
+        "selected_validation_loss": 0.00010515426877841112,
+        "selected_training_loss": 0.0005023381831704536,
+        "training_uniform_normalized_pde": 2.335088716748816e-05,
+        "training_core_normalized_pde": 4.2065822701358206e-10,
+        "independent_uniform_normalized_pde": 0.000570681490171463,
+        "independent_core_normalized_pde": 4.789356772931575e-10,
+        "original_training_objective": 2.3350971299133563e-05,
+        "independent_objective": 0.0005706815859585984,
+        "full_percent": 1.4720003466858869,
+        "full_final_percent": 3.719000143743146,
+        "core_percent": 1.49530572891892,
+        "core_final_percent": 3.4985913192822244
+      },
+      "replay_cpu_seconds": 1751588,
+      "finalists": [
+        {
+          "final": "final-01",
+          "replay_cpu_seconds": 218823,
+          "pbs": [
+            {
+              "job_id": "1613343.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 218823,
+              "wall_seconds": 220179
+            }
+          ]
+        },
+        {
+          "final": "final-02",
+          "replay_cpu_seconds": 218829,
+          "pbs": [
+            {
+              "job_id": "1613345.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 218829,
+              "wall_seconds": 220180
+            }
+          ]
+        },
+        {
+          "final": "final-03",
+          "replay_cpu_seconds": 219013,
+          "pbs": [
+            {
+              "job_id": "1613346.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 219013,
+              "wall_seconds": 220181
+            }
+          ]
+        },
+        {
+          "final": "final-04",
+          "replay_cpu_seconds": 219012,
+          "pbs": [
+            {
+              "job_id": "1613347.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 219012,
+              "wall_seconds": 220182
+            }
+          ]
+        },
+        {
+          "final": "final-05",
+          "replay_cpu_seconds": 218993,
+          "pbs": [
+            {
+              "job_id": "1613348.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 218993,
+              "wall_seconds": 220183
+            }
+          ]
+        },
+        {
+          "final": "final-06",
+          "replay_cpu_seconds": 218888,
+          "pbs": [
+            {
+              "job_id": "1613349.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 218888,
+              "wall_seconds": 220184
+            }
+          ]
+        },
+        {
+          "final": "final-07",
+          "replay_cpu_seconds": 219004,
+          "pbs": [
+            {
+              "job_id": "1613323.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 219004,
+              "wall_seconds": 220268
+            }
+          ]
+        },
+        {
+          "final": "final-08",
+          "replay_cpu_seconds": 219026,
+          "pbs": [
+            {
+              "job_id": "1613350.<pbs-server>",
+              "exit_status": 143,
+              "cpu_seconds": 219026,
+              "wall_seconds": 220187
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

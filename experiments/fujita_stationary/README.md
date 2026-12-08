@@ -31,7 +31,16 @@ uv run python experiments/fujita_stationary/evaluate.py \
   --output /tmp/fujita-profile-reference.json
 ```
 
-The reference generator retains the original collocation continuation and
-independent two-sided integration checks. It finds two observed positive
-branches; the manuscript uses branch 1. The saved relative profile error is
-`2.70e-9%`, comparable to the reference methods' numerical difference.
+The generator writes both observed positive branches to a fresh output
+directory and records their qualification in `qualification.json`. Branch 1
+uses the original continuation in the physical coordinate. Branch 2 uses
+the archived amplitude-scaled solve, with `x = a eta` and `f(x) = Phi(eta)/a`
+for unknown origin amplitude `a`. It starts from the original seed at
+`R = 20`, then continues in the scaled coordinate through outer endpoints
+1000, 2500, 5000, 11000 and 22000. The final tolerance is `1e-10`, and the
+scaled solve allows up to 60,000 mesh nodes. Both profiles are checked by
+independent two-sided integration in physical coordinates. The archived
+reference runs used NumPy 2.4.3 and SciPy 1.17.1.
+
+The manuscript uses branch 1. Its saved relative profile error is `2.70e-9%`,
+comparable to the reference methods' numerical difference.

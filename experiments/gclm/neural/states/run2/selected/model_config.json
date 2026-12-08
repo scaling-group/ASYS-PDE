@@ -1,0 +1,11 @@
+{
+  "initial_beta": 1.0,
+  "stages": [
+    {
+      "coordinate": "logr",
+      "width": 64,
+      "depth": 4,
+      "seed": 2026111511
+    }
+  ]
+}

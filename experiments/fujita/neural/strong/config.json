@@ -1,0 +1,13 @@
+{
+  "total_seconds": 14400,
+  "sweep_seconds": 5400,
+  "driver_margin_seconds": 60,
+  "arms": ["causal", "windows"],
+  "inputs": ["base", "similarity"],
+  "architectures": [[4, 32], [4, 64]],
+  "fourier_scale": 1.0,
+  "adam_fraction": 0.6667,
+  "lr": 0.001,
+  "final_fits": 8,
+  "seed_base": 2026116000
+}

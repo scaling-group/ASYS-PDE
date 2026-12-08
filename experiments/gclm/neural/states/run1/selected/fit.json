@@ -1,0 +1,73 @@
+{
+  "name": "final-0-multi",
+  "eligible": true,
+  "failure": null,
+  "stops": {
+    "stage1": [
+      "lm_stalled"
+    ],
+    "stage2": [
+      "lm_stalled"
+    ]
+  },
+  "training_loss": 7.140435805081213e-23,
+  "selection_loss": 7.893589627137533e-22,
+  "lowest_recorded_training_loss": 3.733203303142587e-27,
+  "parameters": 1139,
+  "trainable_parameters": 0,
+  "beta": 0.6845136212355644,
+  "updates": 808,
+  "second_stage": {
+    "residual_rms": 8.90081579288436e-12,
+    "dominant_frequency_log_x": 0.7989031640773487,
+    "dominant_frequency_input": 7.870525652788186,
+    "frequency_cap": 13.444126278423417,
+    "magnitude": 1.7731921648151084e-12,
+    "analysis_sites": 1025,
+    "core": [
+      -8.267465060988595,
+      6.738474609774978
+    ]
+  },
+  "kept_second_stage": true,
+  "replay_exact": true,
+  "validation": {
+    "resolved": true,
+    "coarse": 7.140435805081213e-23,
+    "fine": 7.893589627137533e-22,
+    "absolute_change": 7.179546046629411e-22,
+    "tolerance": 5e-05,
+    "raw_core": [
+      -8.267465060987314,
+      6.738474609780194
+    ],
+    "canonical_core": [
+      -180.31479072822933,
+      -165.30885105746182
+    ],
+    "mass": 5.238466410173854e+74,
+    "support_history": [
+      {
+        "extent": 18,
+        "mass": 5.238466368135872e+74,
+        "mesh": 3.12645170599577e-11,
+        "domain_change": null,
+        "shell_fraction": 4.3123566099116997e-07,
+        "sites": 289,
+        "status": "continue"
+      },
+      {
+        "extent": 36,
+        "mass": 5.238466410173854e+74,
+        "mesh": 1.8213717318598022e-14,
+        "domain_change": 8.024864346160727e-09,
+        "shell_fraction": 6.547549696482885e-15,
+        "sites": 577,
+        "status": "resolved"
+      }
+    ]
+  },
+  "reference_access": false,
+  "wall_seconds": 179.24750829394907,
+  "cpu_seconds": 173.604513456
+}

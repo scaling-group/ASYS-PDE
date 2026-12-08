@@ -1,0 +1,7 @@
+{
+  "coarse_seconds_min": 600,
+  "coarse_seconds_max": 1800,
+  "pool_max": 2,
+  "terminal_fit_seconds": 1200,
+  "description": "Per-candidate search allowance for the pilot. Terminal fits use the ASYS schedule (20,000 Adam updates, 1,200 s)."
+}

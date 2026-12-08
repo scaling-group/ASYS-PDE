@@ -1,0 +1,397 @@
+{
+  "run": 1,
+  "pilot": false,
+  "config": {
+    "arms": [
+      "causal",
+      "windows"
+    ],
+    "inputs": [
+      "base",
+      "similarity"
+    ],
+    "architectures": [
+      [
+        4,
+        32
+      ],
+      [
+        4,
+        64
+      ]
+    ],
+    "ansatz": [
+      "seed"
+    ],
+    "fourier_scale": 1.0,
+    "lr": 0.001,
+    "sweep_adam_steps": 50000,
+    "sweep_lbfgs_steps": 2000,
+    "adam_steps": 200000,
+    "lbfgs_steps": 20000,
+    "validate_every": 1000,
+    "final_fits": 4,
+    "concurrent_fits": 8,
+    "dtype": "float32",
+    "seed_base": 2026116000
+  },
+  "validation_seeds": [
+    2026116198,
+    2026116199
+  ],
+  "start_wall": 1795198950.7730722,
+  "host": "<compute-node-a>",
+  "pbs_job": "1599518.<pbs-server>",
+  "python": "python",
+  "reference_access": false,
+  "sweep_from": "runs/fj-strong-gpu/sweep-1599515",
+  "sweep_from_run": 1,
+  "sweep_from_validation_seeds": [
+    2026116198,
+    2026116199
+  ],
+  "selected_config": {
+    "name": "sweep-01",
+    "arm": "causal",
+    "inputs": "base",
+    "depth": 4,
+    "width": 32,
+    "ansatz": "seed"
+  },
+  "sweep_end_elapsed": 0.13192001380957663,
+  "final": [
+    {
+      "name": "final-01",
+      "seed": 2026116151,
+      "arm": "causal",
+      "inputs": "base",
+      "depth": 4,
+      "width": 32,
+      "ansatz": "seed",
+      "returncode": 0,
+      "fourier_scale": 1.0,
+      "lr": 0.001,
+      "parameters": 6371,
+      "validation_seeds": [
+        2026116198,
+        2026116199
+      ],
+      "adam_steps": 200000,
+      "lbfgs_steps": 20000,
+      "lbfgs_done": 959,
+      "refresh_steps": [
+        11765,
+        23529,
+        35294,
+        47059,
+        58824,
+        70588,
+        82353,
+        94118,
+        105882,
+        117647,
+        129412,
+        141176,
+        152941,
+        164706,
+        176471,
+        188235
+      ],
+      "stop": "unchanged_lbfgs_steps",
+      "failure": null,
+      "eligible": true,
+      "selected_validation_loss": 7.663881115149707e-05,
+      "selected": {
+        "step": 167000,
+        "phase": "adam",
+        "elapsed": 13785.841136711882,
+        "validation_loss": 7.663881115149707e-05,
+        "training_loss": 0.00024174344434868544,
+        "uniform_points": 5888,
+        "core_points": 2392
+      },
+      "steps": 200959,
+      "adam_seconds": 16822.683651897823,
+      "final_points": {
+        "uniform": 6144,
+        "core": 2496,
+        "uniform_sha256": "cd90ad7c04b9280d1aaf5631db521e5e9216b5565d6b42ef3f151fafca012860",
+        "core_sha256": "4d68ec1ffc1992486ee6e13d8daeb112ef55ccc071176e73b29de7152e51b7f0"
+      },
+      "validation_sha256": {
+        "uniform": "e58a1e5354c782d8ba1f0c2e459b17c0ed790d4c92000fc76e609a194af57327",
+        "core": "c4079cc308cd2bddf30360bf3182fce598e3088a177597b7f50f8a8c1c8d5255"
+      },
+      "device": "cuda",
+      "dtype": "float32",
+      "device_name": "NVIDIA A40",
+      "max_memory_gb": 0.15024757385253906,
+      "reference_access": false,
+      "opened_files": [
+        "/dev/urandom",
+        "/proc/641858/maps",
+        "runs/fj-strong-gpu/run1-1599518/final/final-01/history.json",
+        "<job-tmp>/9x1p70en"
+      ],
+      "torch": "2.6.0+cu124",
+      "wall_seconds": 17049.091382378945,
+      "cpu_seconds": 16973.78287361
+    },
+    {
+      "name": "final-02",
+      "seed": 2026116152,
+      "arm": "causal",
+      "inputs": "base",
+      "depth": 4,
+      "width": 32,
+      "ansatz": "seed",
+      "returncode": 0,
+      "fourier_scale": 1.0,
+      "lr": 0.001,
+      "parameters": 6371,
+      "validation_seeds": [
+        2026116198,
+        2026116199
+      ],
+      "adam_steps": 200000,
+      "lbfgs_steps": 20000,
+      "lbfgs_done": 4911,
+      "refresh_steps": [
+        11765,
+        23529,
+        35294,
+        47059,
+        58824,
+        70588,
+        82353,
+        94118,
+        105882,
+        117647,
+        129412,
+        141176,
+        152941,
+        164706,
+        176471,
+        188235
+      ],
+      "stop": "failed",
+      "failure": "ValueError: nonfinite loss",
+      "eligible": true,
+      "selected_validation_loss": 7.686754543101415e-05,
+      "selected": {
+        "step": 129000,
+        "phase": "adam",
+        "elapsed": 10429.17505168193,
+        "validation_loss": 7.686754543101415e-05,
+        "training_loss": 0.00030713676824234426,
+        "uniform_points": 5376,
+        "core_points": 2184
+      },
+      "steps": 204911,
+      "adam_seconds": 16829.973228956107,
+      "final_points": {
+        "uniform": 6144,
+        "core": 2496,
+        "uniform_sha256": "e856b007a6be3b77d5ed701522162b89b67fc821a16b810b4d9b1b1cdeba2fea",
+        "core_sha256": "7e4fa178659932b86f0dede301a4b7b38d66bb3f391fcfa55d3e3cd91b0833ab"
+      },
+      "validation_sha256": {
+        "uniform": "e58a1e5354c782d8ba1f0c2e459b17c0ed790d4c92000fc76e609a194af57327",
+        "core": "c4079cc308cd2bddf30360bf3182fce598e3088a177597b7f50f8a8c1c8d5255"
+      },
+      "device": "cuda",
+      "dtype": "float32",
+      "device_name": "NVIDIA A40",
+      "max_memory_gb": 0.15024757385253906,
+      "reference_access": false,
+      "opened_files": [
+        "/dev/urandom",
+        "/proc/641861/maps",
+        "runs/fj-strong-gpu/run1-1599518/final/final-02/history.json",
+        "<job-tmp>/u_p2yu4w"
+      ],
+      "torch": "2.6.0+cu124",
+      "wall_seconds": 17290.381028881064,
+      "cpu_seconds": 17212.068860501
+    },
+    {
+      "name": "final-03",
+      "seed": 2026116153,
+      "arm": "causal",
+      "inputs": "base",
+      "depth": 4,
+      "width": 32,
+      "ansatz": "seed",
+      "returncode": 0,
+      "fourier_scale": 1.0,
+      "lr": 0.001,
+      "parameters": 6371,
+      "validation_seeds": [
+        2026116198,
+        2026116199
+      ],
+      "adam_steps": 200000,
+      "lbfgs_steps": 20000,
+      "lbfgs_done": 552,
+      "refresh_steps": [
+        11765,
+        23529,
+        35294,
+        47059,
+        58824,
+        70588,
+        82353,
+        94118,
+        105882,
+        117647,
+        129412,
+        141176,
+        152941,
+        164706,
+        176471,
+        188235
+      ],
+      "stop": "unchanged_lbfgs_steps",
+      "failure": null,
+      "eligible": true,
+      "selected_validation_loss": 0.0001364672789350152,
+      "selected": {
+        "step": 200552,
+        "phase": "end",
+        "elapsed": 16983.74549410306,
+        "validation_loss": 0.0001364672789350152,
+        "training_loss": 0.0008804064709693193,
+        "uniform_points": 6144,
+        "core_points": 2496
+      },
+      "steps": 200552,
+      "adam_seconds": 16822.178829959128,
+      "final_points": {
+        "uniform": 6144,
+        "core": 2496,
+        "uniform_sha256": "d29e32b3a322e5396104d277627f4b65eca2e8e85df88859cb83ed98cb68b7c6",
+        "core_sha256": "c8aca5273cb03b5153802a939effc5bd7a034013d71bebcc06ce83344edd3e29"
+      },
+      "validation_sha256": {
+        "uniform": "e58a1e5354c782d8ba1f0c2e459b17c0ed790d4c92000fc76e609a194af57327",
+        "core": "c4079cc308cd2bddf30360bf3182fce598e3088a177597b7f50f8a8c1c8d5255"
+      },
+      "device": "cuda",
+      "dtype": "float32",
+      "device_name": "NVIDIA A40",
+      "max_memory_gb": 0.15024757385253906,
+      "reference_access": false,
+      "opened_files": [
+        "/dev/urandom",
+        "/proc/641863/maps",
+        "runs/fj-strong-gpu/run1-1599518/final/final-03/history.json",
+        "<job-tmp>/6qqbn0pf"
+      ],
+      "torch": "2.6.0+cu124",
+      "wall_seconds": 16983.795092662098,
+      "cpu_seconds": 16907.27830284
+    },
+    {
+      "name": "final-04",
+      "seed": 2026116154,
+      "arm": "causal",
+      "inputs": "base",
+      "depth": 4,
+      "width": 32,
+      "ansatz": "seed",
+      "returncode": 0,
+      "fourier_scale": 1.0,
+      "lr": 0.001,
+      "parameters": 6371,
+      "validation_seeds": [
+        2026116198,
+        2026116199
+      ],
+      "adam_steps": 200000,
+      "lbfgs_steps": 20000,
+      "lbfgs_done": 13364,
+      "refresh_steps": [
+        11765,
+        23529,
+        35294,
+        47059,
+        58824,
+        70588,
+        82353,
+        94118,
+        105882,
+        117647,
+        129412,
+        141176,
+        152941,
+        164706,
+        176471,
+        188235
+      ],
+      "stop": "unchanged_lbfgs_steps",
+      "failure": null,
+      "eligible": true,
+      "selected_validation_loss": 0.0001553928741486743,
+      "selected": {
+        "step": 201500,
+        "phase": "lbfgs",
+        "elapsed": 17076.7130094429,
+        "validation_loss": 0.0001553928741486743,
+        "training_loss": 0.0002560011052992195,
+        "uniform_points": 6144,
+        "core_points": 2496
+      },
+      "steps": 213364,
+      "adam_seconds": 16818.23747867206,
+      "final_points": {
+        "uniform": 6144,
+        "core": 2496,
+        "uniform_sha256": "d7783908cc1a33580ce4097519850d09453c4f1c4354aa8043e384bafab7dd5c",
+        "core_sha256": "f297fd84b98827f80ce63ce85e23542789a0b6f4f273b11a4e7934cc41fae32b"
+      },
+      "validation_sha256": {
+        "uniform": "e58a1e5354c782d8ba1f0c2e459b17c0ed790d4c92000fc76e609a194af57327",
+        "core": "c4079cc308cd2bddf30360bf3182fce598e3088a177597b7f50f8a8c1c8d5255"
+      },
+      "device": "cuda",
+      "dtype": "float32",
+      "device_name": "NVIDIA A40",
+      "max_memory_gb": 0.15024757385253906,
+      "reference_access": false,
+      "opened_files": [
+        "/dev/urandom",
+        "/proc/641866/maps",
+        "runs/fj-strong-gpu/run1-1599518/final/final-04/history.json",
+        "<job-tmp>/dby79q5e"
+      ],
+      "torch": "2.6.0+cu124",
+      "wall_seconds": 17585.772240588907,
+      "cpu_seconds": 17506.673340409
+    }
+  ],
+  "selected_fit": "final-01",
+  "selected_seed": 2026116151,
+  "selected_validation_loss": 7.663881115149707e-05,
+  "selected_training_loss": 0.00024174344434868544,
+  "parameters": 6371,
+  "fit_cpu_seconds": 68599.80337736,
+  "children_cpu_seconds": 68601.93874700001,
+  "wall_seconds": 17590.407969689928,
+  "opened_files": [
+    "experiments/fujita/neural/strong_gpu/config.json",
+    "runs/fj-strong-gpu/run1-1599518/config.json",
+    "runs/fj-strong-gpu/run1-1599518/final/final-01.log",
+    "runs/fj-strong-gpu/run1-1599518/final/final-01/fit.json",
+    "runs/fj-strong-gpu/run1-1599518/final/final-01/selected.pt",
+    "runs/fj-strong-gpu/run1-1599518/final/final-02.log",
+    "runs/fj-strong-gpu/run1-1599518/final/final-02/fit.json",
+    "runs/fj-strong-gpu/run1-1599518/final/final-03.log",
+    "runs/fj-strong-gpu/run1-1599518/final/final-03/fit.json",
+    "runs/fj-strong-gpu/run1-1599518/final/final-04.log",
+    "runs/fj-strong-gpu/run1-1599518/final/final-04/fit.json",
+    "runs/fj-strong-gpu/run1-1599518/run.json",
+    "runs/fj-strong-gpu/run1-1599518/selected.pt",
+    "runs/fj-strong-gpu/sweep-1599515/run.json"
+  ],
+  "gpu_hours": 4.88622443602498
+}

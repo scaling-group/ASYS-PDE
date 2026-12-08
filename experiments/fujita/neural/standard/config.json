@@ -1,0 +1,10 @@
+{
+  "total_seconds": 14400,
+  "sweep_seconds": 3600,
+  "driver_margin_seconds": 60,
+  "lr": 0.001,
+  "architectures": [[4, 32], [4, 64], [4, 128], [6, 64]],
+  "adam_fractions": [0.6667, 0.2],
+  "final_fits": 8,
+  "seed_base": 2026113000
+}

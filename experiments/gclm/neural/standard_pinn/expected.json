@@ -1,0 +1,122 @@
+{
+  "relative_error_units": "fraction",
+  "rows": [
+    {
+      "run": "<scratch>/runs/gclm-jaxpi/r1-1582262.<pbs-server>/seed0",
+      "seed": 0,
+      "steps": 200000,
+      "beta": 0.6845171121410611,
+      "amplitude": 0.999999013519879,
+      "state_sha256": "d2dfc8f7256acfc6baa2d32c11fbd497bd0d2b684ea77794b03d5642400de2c4",
+      "parameters": 264579,
+      "train_seconds": 17258.945694409078,
+      "device": "NVIDIA A40",
+      "val_res": 2.1989233493606298e-11,
+      "val_gauge": 1.3715092077488658e-12,
+      "reference_metrics": {
+        "fine": {
+          "log_grid_relative_l2": 2.3591649132139752e-05,
+          "physical_radius_relative_l2": 3.03651711990504e-05,
+          "peak_normalized_maximum_error": 2.1114105872863477e-05,
+          "absolute_beta_error": 3.490890287838333e-06
+        },
+        "coarse": {
+          "log_grid_relative_l2": 2.3591649336341798e-05,
+          "physical_radius_relative_l2": 3.0365171011899328e-05,
+          "peak_normalized_maximum_error": 2.111410550306734e-05,
+          "absolute_beta_error": 3.4908903095987043e-06
+        },
+        "medium": {
+          "log_grid_relative_l2": 2.359164913244742e-05,
+          "physical_radius_relative_l2": 3.036517119296502e-05,
+          "peak_normalized_maximum_error": 2.1114105868654854e-05,
+          "absolute_beta_error": 3.490890284507664e-06
+        },
+        "extended_domain": {
+          "log_grid_relative_l2": 2.3591649132280184e-05,
+          "physical_radius_relative_l2": 3.036517119927039e-05,
+          "peak_normalized_maximum_error": 2.1114105873255033e-05,
+          "absolute_beta_error": 3.490890287838333e-06
+        }
+      }
+    },
+    {
+      "run": "<scratch>/runs/gclm-jaxpi/r1-1582262.<pbs-server>/seed1",
+      "seed": 1,
+      "steps": 200000,
+      "beta": 0.6845139036405297,
+      "amplitude": 1.0000013612050704,
+      "state_sha256": "e04f855493b178e650c281fc184cef001d69eb1e1489912a08f8b9156170b809",
+      "parameters": 264579,
+      "train_seconds": 17248.638931573834,
+      "device": "NVIDIA A40",
+      "val_res": 1.9268223809508057e-11,
+      "val_gauge": 5.215656703364414e-12,
+      "reference_metrics": {
+        "fine": {
+          "log_grid_relative_l2": 2.4756931757294383e-06,
+          "physical_radius_relative_l2": 3.1426027176838946e-06,
+          "peak_normalized_maximum_error": 3.2348662691418586e-06,
+          "absolute_beta_error": 2.8238975635641594e-07
+        },
+        "coarse": {
+          "log_grid_relative_l2": 2.475693393511571e-06,
+          "physical_radius_relative_l2": 3.142602559719523e-06,
+          "peak_normalized_maximum_error": 3.2348674677510446e-06,
+          "absolute_beta_error": 2.8238977811678723e-07
+        },
+        "medium": {
+          "log_grid_relative_l2": 2.4756931760913386e-06,
+          "physical_radius_relative_l2": 3.142602712030545e-06,
+          "peak_normalized_maximum_error": 3.2348662732531147e-06,
+          "absolute_beta_error": 2.8238975302574687e-07
+        },
+        "extended_domain": {
+          "log_grid_relative_l2": 2.475693175869186e-06,
+          "physical_radius_relative_l2": 3.142602717895156e-06,
+          "peak_normalized_maximum_error": 3.2348662693376316e-06,
+          "absolute_beta_error": 2.8238975635641594e-07
+        }
+      }
+    },
+    {
+      "run": "<scratch>/runs/gclm-jaxpi/r1-1582262.<pbs-server>/seed2",
+      "seed": 2,
+      "steps": 200000,
+      "beta": 0.6845172792073951,
+      "amplitude": 0.999997072965046,
+      "state_sha256": "0151ba0f0f7141705d4e15b056c67b26b2cbbf77a8f31bb887d2ce1ff63f6adf",
+      "parameters": 264579,
+      "train_seconds": 17255.300465843175,
+      "device": "NVIDIA A40",
+      "val_res": 1.0576786591573954e-10,
+      "val_gauge": 8.628122913668965e-12,
+      "reference_metrics": {
+        "fine": {
+          "log_grid_relative_l2": 2.5760750435813507e-05,
+          "physical_radius_relative_l2": 3.3476640805973533e-05,
+          "peak_normalized_maximum_error": 2.5840654184732664e-05,
+          "absolute_beta_error": 3.6579566218275517e-06
+        },
+        "coarse": {
+          "log_grid_relative_l2": 2.5760750624494406e-05,
+          "physical_radius_relative_l2": 3.347664060034436e-05,
+          "peak_normalized_maximum_error": 2.58406543563441e-05,
+          "absolute_beta_error": 3.657956643587923e-06
+        },
+        "medium": {
+          "log_grid_relative_l2": 2.5760750435951197e-05,
+          "physical_radius_relative_l2": 3.347664079969945e-05,
+          "peak_normalized_maximum_error": 2.5840654187669777e-05,
+          "absolute_beta_error": 3.6579566184968826e-06
+        },
+        "extended_domain": {
+          "log_grid_relative_l2": 2.576075043595385e-05,
+          "physical_radius_relative_l2": 3.347664080619149e-05,
+          "peak_normalized_maximum_error": 2.5840654184830567e-05,
+          "absolute_beta_error": 3.6579566218275517e-06
+        }
+      }
+    }
+  ]
+}

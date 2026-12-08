@@ -36,8 +36,8 @@ def errors(values, truth, y):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--family', choices=('original-sigs','tail-sigs','original-fex','tail-fex'), required=True)
-    p.add_argument('--candidate', type=Path, required=True, help='SIGS saved/ directory or FEX terminal candidate directory')
+    p.add_argument('--family', choices=('original-sigs','tail-sigs','original-fex','tail-fex','pinn'), required=True)
+    p.add_argument('--candidate', type=Path, required=True, help='SIGS saved/ directory, FEX terminal candidate directory or PINN fit directory')
     p.add_argument('--references', type=Path, required=True, help='Directory containing fine/coarse/medium/extended_domain')
     args = p.parse_args()
     torch.set_num_threads(1)
@@ -46,10 +46,22 @@ def main():
     sys.path.insert(0, str(root / 'scripts/references'))
     global CanonicalProfile, LogProfile
     from fixed_point_reference import CanonicalProfile, LogProfile
-    variant, family = args.family.split('-')
+    variant, family = args.family.split('-') if '-' in args.family else (None, args.family)
     source = root / 'baseline/gclm' / ('original' if variant == 'original' else 'tail_capable') / family
     folder = args.candidate
-    if family == 'sigs':
+    if family == 'pinn':
+        raw_module = module(root / 'baseline/gclm/pinn/model.py', 'readout_pinn_model')
+        raw = raw_module.build_model(json.loads((folder / 'model_config.json').read_text()))
+        normal = json.loads((folder / 'normalization.json').read_text())
+        frozen = module(root / 'configs/eve/application/asys-gclm-profile/frozen_profile.py', 'readout_pinn_frozen')
+        model = frozen.FrozenProfile(raw, normal['amplitude'], normal['origin_slope'])
+        model.load_state_dict(torch.load(folder / 'state_dict.pt', map_location='cpu', weights_only=True), strict=True)
+        if float(model.amplitude) != normal['amplitude'] or float(model.coordinate_scale) != normal['coordinate_scale']:
+            raise ValueError('Saved normalization metadata/state disagreement')
+        model.eval()
+        beta = float(model.beta(.25))
+        evaluate = lambda points: model(.25, points)
+    elif family == 'sigs':
         sys.path[:0] = [str(source), str(root / 'baseline/gclm/kernel')]
         from single_anchor import load_profile
         model = load_profile(folder).eval()

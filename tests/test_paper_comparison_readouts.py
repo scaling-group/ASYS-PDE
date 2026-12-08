@@ -73,8 +73,8 @@ with tempfile.TemporaryDirectory() as directory:
 by_key = {(row['candidate'], row['initial_regularizer']): row for row in rows}
 assert len(rows) == 6
 assert set(by_key) == {('formula14', 1e-14), ('formula12', 1e-14),
-                      ('formula14', 1e-12), ('2026110401', 1e-12),
-                      ('2026110411', 1e-12), ('2026110421', 1e-12)}
+                      ('formula14', 1e-12), ('run1', 1e-12),
+                      ('run2', 1e-12), ('run3', 1e-12)}
 a, b = by_key['formula14', 1e-14], by_key['formula14', 1e-12]
 assert a['per_time'] == b['per_time']
 assert a['field_error_percent'] == b['field_error_percent']

@@ -15,7 +15,7 @@ From the repository root, using the assessment references prepared for the main
 constructions:
 
 ```bash
-uv run python experiments/single_session/evaluate.py --task gclm --reference references/gclm --output /tmp/gclm-single-session.json
+uv run python experiments/single_session/evaluate.py --task gclm --reference experiments/gclm/assessment_reference --output /tmp/gclm-single-session.json
 uv run python experiments/single_session/evaluate.py --task fujita --reference references/fujita/fujita-forward.npz --output /tmp/fujita-single-session.json
 ```
 

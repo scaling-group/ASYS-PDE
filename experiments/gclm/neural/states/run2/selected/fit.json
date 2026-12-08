@@ -1,0 +1,59 @@
+{
+  "name": "final-2-single",
+  "eligible": true,
+  "failure": null,
+  "stops": {
+    "stage1": [
+      "lm_stalled"
+    ]
+  },
+  "training_loss": 1.8165620999106576e-22,
+  "selection_loss": 8.867286848328549e-22,
+  "lowest_recorded_training_loss": 1.814906553450739e-22,
+  "parameters": 12674,
+  "trainable_parameters": 0,
+  "beta": 0.6845136212399076,
+  "updates": 27340,
+  "second_stage": null,
+  "kept_second_stage": null,
+  "replay_exact": true,
+  "validation": {
+    "resolved": true,
+    "coarse": 1.8165620999106576e-22,
+    "fine": 8.867286848328549e-22,
+    "absolute_change": 7.050724748417891e-22,
+    "tolerance": 5e-05,
+    "raw_core": [
+      -7.614683167446487,
+      7.3911833423826385
+    ],
+    "canonical_core": [
+      -71.6185342457872,
+      -56.61266773595808
+    ],
+    "mass": 6.259207423936188e+27,
+    "support_history": [
+      {
+        "extent": 18,
+        "mass": 6.259207397729295e+27,
+        "mesh": 1.6389013708901843e-11,
+        "domain_change": null,
+        "shell_fraction": 2.2731148224259314e-07,
+        "sites": 289,
+        "status": "continue"
+      },
+      {
+        "extent": 36,
+        "mass": 6.259207423936188e+27,
+        "mesh": 3.249766901168504e-14,
+        "domain_change": 4.186934855790553e-09,
+        "shell_fraction": 3.409653505384391e-15,
+        "sites": 577,
+        "status": "resolved"
+      }
+    ]
+  },
+  "reference_access": false,
+  "wall_seconds": 19799.838235178962,
+  "cpu_seconds": 19736.042120975
+}

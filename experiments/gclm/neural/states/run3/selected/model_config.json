@@ -1,0 +1,24 @@
+{
+  "initial_beta": 1.0,
+  "stages": [
+    {
+      "coordinate": "logr",
+      "width": 32,
+      "depth": 3,
+      "seed": 2026111709
+    },
+    {
+      "coordinate": "logr",
+      "width": 32,
+      "depth": 3,
+      "fourier_features": 32,
+      "fourier_sigma": 84.47193670045698,
+      "scale": 8.851396835293145e-13,
+      "input_shift": 7.252650622761578,
+      "input_stretch": 0.13788062840875695,
+      "bounded": true,
+      "zero_output": false,
+      "seed": 2026111759
+    }
+  ]
+}
