@@ -1,0 +1,16 @@
+# @package _global_
+# Claude Code driver shared by both gCLM ablation arms (same model and effort).
+driver:
+  driver: claude_code
+  executable: claude
+  model: claude-opus-5-5
+  reasoning_effort: medium
+  rollout_max_turns: 10000
+  budget_prompt: false
+  web_search: disabled  # 2026-11-21 19:4x: study runs offline (WebSearch/WebFetch also refused by the workspace guard)
+  timeout_seconds: 3600
+  # Pass the subscription token of the account the study runs on to every worker
+  # (the driver strips inherited CLAUDE_CODE_* variables otherwise). Missing -> refuse to start.
+  model_providers:
+    claude:
+      env_key: CLAUDE_CODE_OAUTH_TOKEN

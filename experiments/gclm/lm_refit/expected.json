@@ -1,0 +1,325 @@
+{
+  "units": "Profile errors are relative L2 percentages on 257 logarithmic radii against the fine bank; tail balance is 100 [D/(C^2 K) - 1].",
+  "rows": [
+    {
+      "program": "H1",
+      "label": "ASYS Run 1",
+      "group": "ASYS",
+      "adam": {
+        "beta": 0.6845137820770234,
+        "profile_error_percent": 0.00015348413433410432,
+        "tail_balance_error_percent": -1.0881347657010738,
+        "tail_balance_source": "cohort_tail.py",
+        "state_sha256": "93838ca8831c0e67e3fb0bda330fc27c42ed9249f1f9d2a17431315b2a3a17d4"
+      },
+      "lm": {
+        "beta": 0.6845136392221927,
+        "profile_error_percent": 1.9483669095722312e-05,
+        "tail_balance_error_percent": null,
+        "tail_balance_source": null,
+        "final_residual": 1.6264871115854452e-14,
+        "iterations": 28,
+        "accepted_steps": 25,
+        "fit_seconds": 13.34662177390419,
+        "stop": "lm_stalled",
+        "public_status": "qualified",
+        "exactly_zero_jacobian_columns": [],
+        "state_sha256": "1a0ffb38bd422490ae252b98a9f22811a2822c241fe85b9fa97cd994900bccab"
+      }
+    },
+    {
+      "program": "H2",
+      "label": "ASYS Run 2",
+      "group": "ASYS",
+      "adam": {
+        "beta": 0.6845136205577332,
+        "profile_error_percent": 1.5142143813243033e-06,
+        "tail_balance_error_percent": 0.6704300316525612,
+        "tail_balance_source": "cohort_tail.py",
+        "state_sha256": "994204e9b5017abf5c7cb0fd211a140d211be3a88944ac2803069b2c3f702b75"
+      },
+      "lm": {
+        "beta": 0.6845136167854309,
+        "profile_error_percent": 7.364775875289223e-06,
+        "tail_balance_error_percent": null,
+        "tail_balance_source": null,
+        "final_residual": 1.2586081770844684e-14,
+        "iterations": 819,
+        "accepted_steps": 814,
+        "fit_seconds": 95.66797043406405,
+        "stop": "lm_stalled",
+        "public_status": "qualified",
+        "exactly_zero_jacobian_columns": [
+          "pole_shape",
+          "pole_shift"
+        ],
+        "state_sha256": "866e6074d9d1f593c41af1657ef3313fac7b69b2f357aff235680a8d094cd9c6"
+      }
+    },
+    {
+      "program": "H3",
+      "label": "ASYS Run 3",
+      "group": "ASYS",
+      "adam": {
+        "beta": 0.6845136212067134,
+        "profile_error_percent": 2.4694033235487934e-08,
+        "tail_balance_error_percent": 0.002493038465600783,
+        "tail_balance_source": "lm_refit/score.py",
+        "state_sha256": "d017e83c8982e12860d39911be372f0e584f6ebb8c4a09d69ffe5cad6ac8ef06"
+      },
+      "lm": {
+        "beta": 0.684513621212987,
+        "profile_error_percent": 2.097679663309489e-08,
+        "tail_balance_error_percent": 0.0024990821025694387,
+        "tail_balance_source": "lm_refit/score.py",
+        "final_residual": 8.66342287668227e-20,
+        "iterations": 18,
+        "accepted_steps": 15,
+        "fit_seconds": 11.538336977828294,
+        "stop": "lm_stalled",
+        "public_status": "qualified",
+        "exactly_zero_jacobian_columns": [],
+        "state_sha256": "ed17b722986fb36646e4345d2372062ec6fa22830f94d70e06747ae773074da3"
+      }
+    },
+    {
+      "program": "H4",
+      "label": "ASYS Run 4",
+      "group": "ASYS",
+      "adam": {
+        "beta": 0.6845136544313124,
+        "profile_error_percent": 3.89607678376863e-05,
+        "tail_balance_error_percent": 1.5313560202249594,
+        "tail_balance_source": "cohort_tail.py",
+        "state_sha256": "6d412fc36faf3859229f1c5022d467a791763e96eac3a4b76b72d51ff82bf572"
+      },
+      "lm": {
+        "beta": 0.6845136057991158,
+        "profile_error_percent": 2.1923008115622652e-05,
+        "tail_balance_error_percent": null,
+        "tail_balance_source": null,
+        "final_residual": 2.867807721522856e-13,
+        "iterations": 19,
+        "accepted_steps": 16,
+        "fit_seconds": 11.308479915140197,
+        "stop": "lm_stalled",
+        "public_status": "qualified",
+        "exactly_zero_jacobian_columns": [],
+        "state_sha256": "65d49c86706e57c17be610f046071e7f34bb4a42ffe1053d3cb4d3eefadf66f0"
+      }
+    },
+    {
+      "program": "H5",
+      "label": "ASYS Run 5",
+      "group": "ASYS",
+      "adam": {
+        "beta": 0.6845135736060771,
+        "profile_error_percent": 5.3518026105749207e-05,
+        "tail_balance_error_percent": -10.640189337489074,
+        "tail_balance_source": "cohort_tail.py",
+        "state_sha256": "bbb0acfceaf67c66ead1160ec3766f7955f768ab3d0e54d90a018da1b3fc76d1"
+      },
+      "lm": {
+        "beta": 0.6845135629099869,
+        "profile_error_percent": 6.45276078945789e-05,
+        "tail_balance_error_percent": null,
+        "tail_balance_source": null,
+        "final_residual": 1.2849367244278621e-12,
+        "iterations": 15,
+        "accepted_steps": 12,
+        "fit_seconds": 10.554645669879392,
+        "stop": "lm_stalled",
+        "public_status": "qualified",
+        "exactly_zero_jacobian_columns": [],
+        "state_sha256": "aee833fd875be048db0c9af20d15c7281fae0133e4dbf08fd22e79542053a05f"
+      }
+    },
+    {
+      "program": "poly_identity",
+      "label": "Polynomial family, identity coordinates",
+      "group": "matched_coordinates",
+      "adam": {
+        "beta": 0.6845136212067134,
+        "profile_error_percent": 0.0007177190179745459,
+        "tail_balance_error_percent": -11.754818917751486,
+        "tail_balance_source": "lm_refit/score.py",
+        "state_sha256": "2384271a7e5241980d4f7e92f02e7d862b92edf9748accc021a2d4c423a6459c"
+      },
+      "lm": {
+        "beta": 0.6845136212067134,
+        "profile_error_percent": 0.00026440054469481825,
+        "tail_balance_error_percent": -11.80494537513611,
+        "tail_balance_source": "lm_refit/score.py",
+        "final_residual": 6.618522224919124e-11,
+        "iterations": 21,
+        "accepted_steps": 18,
+        "fit_seconds": 11.224589742952958,
+        "stop": "lm_stalled",
+        "public_status": "qualified",
+        "exactly_zero_jacobian_columns": [],
+        "state_sha256": "8e11164560eeb883200f43b8df5df9b33ad0f0cd3a6582c0f3cf027c55f743f4"
+      }
+    },
+    {
+      "program": "poly_gram",
+      "label": "Polynomial family, Gram coordinates",
+      "group": "matched_coordinates",
+      "adam": {
+        "beta": 0.6845136212067134,
+        "profile_error_percent": 0.23467186410732208,
+        "tail_balance_error_percent": -14.98247936187097,
+        "tail_balance_source": "lm_refit/score.py",
+        "state_sha256": "43771d6663dc4eabdace41c301724e06c2ced76cc304e4508eb3f00638868669"
+      },
+      "lm": {
+        "beta": 0.6845136212067134,
+        "profile_error_percent": 0.00026440054524225876,
+        "tail_balance_error_percent": -11.804945375117237,
+        "tail_balance_source": "lm_refit/score.py",
+        "final_residual": 6.618522224929938e-11,
+        "iterations": 21,
+        "accepted_steps": 17,
+        "fit_seconds": 10.898652166128159,
+        "stop": "lm_stalled",
+        "public_status": "qualified",
+        "exactly_zero_jacobian_columns": [],
+        "state_sha256": "80b398f7fa413ecb20903980b45f30c38d12c2b85051d02433ace1851e59ffdb"
+      }
+    },
+    {
+      "program": "asys_identity",
+      "label": "ASYS family, identity coordinates",
+      "group": "matched_coordinates",
+      "adam": {
+        "beta": 0.6845136212067134,
+        "profile_error_percent": 0.0004806841315051959,
+        "tail_balance_error_percent": 1.4924765369798365,
+        "tail_balance_source": "lm_refit/score.py",
+        "state_sha256": "64cfeb39da0705267291fd201ca0206103a43ac10863e02b69dd01d84a7f1ef3"
+      },
+      "lm": {
+        "beta": 0.6845136212067134,
+        "profile_error_percent": 2.1392232898355833e-08,
+        "tail_balance_error_percent": 0.00249899368596207,
+        "tail_balance_source": "lm_refit/score.py",
+        "final_residual": 8.663630112998183e-20,
+        "iterations": 25,
+        "accepted_steps": 22,
+        "fit_seconds": 11.47692248201929,
+        "stop": "lm_stalled",
+        "public_status": "qualified",
+        "exactly_zero_jacobian_columns": [],
+        "state_sha256": "6ad0407206f39f3271688c24690e3e0e78fd290bd9afd63ba4382543d52d65b6"
+      }
+    },
+    {
+      "program": "asys_gram",
+      "label": "ASYS family, Gram coordinates",
+      "group": "matched_coordinates",
+      "adam": {
+        "beta": 0.6845136212067134,
+        "profile_error_percent": 2.227399730890649e-08,
+        "tail_balance_error_percent": 0.0024973825818452866,
+        "tail_balance_source": "lm_refit/score.py",
+        "state_sha256": "371c864ad8cbe46e01250b54b9021351fc146c2b01a2933770ac9b538e62b581"
+      },
+      "lm": {
+        "beta": 0.6845136212067134,
+        "profile_error_percent": 2.1392234638881667e-08,
+        "tail_balance_error_percent": 0.0024989936565411597,
+        "tail_balance_source": "lm_refit/score.py",
+        "final_residual": 8.663630461983423e-20,
+        "iterations": 28,
+        "accepted_steps": 25,
+        "fit_seconds": 12.616780363023281,
+        "stop": "lm_stalled",
+        "public_status": "qualified",
+        "exactly_zero_jacobian_columns": [],
+        "state_sha256": "fd01fd1898c0c687d698267be2f7a768f62db782f445b4ebcf0192586d51b08c"
+      }
+    },
+    {
+      "program": "single_session_1",
+      "label": "Single session 1",
+      "group": "single_session",
+      "adam": {
+        "beta": 0.6845128871281951,
+        "profile_error_percent": 0.0007697093721102257,
+        "tail_balance_error_percent": null,
+        "tail_balance_source": null,
+        "state_sha256": "96a25bd9555411cc416ab17c59cb6fe24dbb7eeb92e2d86868d9bd40847ee6f8"
+      },
+      "lm": {
+        "beta": 0.6845127129400315,
+        "profile_error_percent": 0.0007712012129876674,
+        "tail_balance_error_percent": null,
+        "tail_balance_source": null,
+        "final_residual": 2.5181509798148824e-11,
+        "iterations": 342,
+        "accepted_steps": 339,
+        "fit_seconds": 22.81808887887746,
+        "stop": "lm_stalled",
+        "public_status": "qualified",
+        "exactly_zero_jacobian_columns": [],
+        "state_sha256": "a94453cc729991b352004a25dc8e188c9528d8432e276baee820a223a2830082"
+      }
+    },
+    {
+      "program": "single_session_2",
+      "label": "Single session 2",
+      "group": "single_session",
+      "adam": {
+        "beta": 0.6845129193229664,
+        "profile_error_percent": 0.0007827360931461359,
+        "tail_balance_error_percent": null,
+        "tail_balance_source": null,
+        "state_sha256": "477cdcfe30e891221bb1b56f8e9818d290d707942f988426139f8cb3367946cb"
+      },
+      "lm": {
+        "beta": 0.6845127129422472,
+        "profile_error_percent": 0.0007712002739363168,
+        "tail_balance_error_percent": null,
+        "tail_balance_source": null,
+        "final_residual": 2.5181509729391665e-11,
+        "iterations": 338,
+        "accepted_steps": 335,
+        "fit_seconds": 24.81206061784178,
+        "stop": "lm_stalled",
+        "public_status": "qualified",
+        "exactly_zero_jacobian_columns": [],
+        "state_sha256": "5717731beb3f3d25d9b56d41fcec45438fef1011a2970a5824c6bf414e7560f0"
+      }
+    },
+    {
+      "program": "single_session_3",
+      "label": "Single session 3",
+      "group": "single_session",
+      "adam": {
+        "beta": 0.6845118325943427,
+        "profile_error_percent": 0.0018936274612619342,
+        "tail_balance_error_percent": null,
+        "tail_balance_source": null,
+        "state_sha256": "fc18fc99af6e2f0820906bcc155bd2aa670bee3bcc94633dbded3d663acd0d78"
+      },
+      "lm": {
+        "beta": 0.6845134383629271,
+        "profile_error_percent": 0.00015809013744844027,
+        "tail_balance_error_percent": null,
+        "tail_balance_source": null,
+        "final_residual": 1.1140996918053871e-12,
+        "iterations": 296,
+        "accepted_steps": 292,
+        "fit_seconds": 22.602603025035933,
+        "stop": "lm_stalled",
+        "public_status": "qualified",
+        "exactly_zero_jacobian_columns": [],
+        "state_sha256": "c2a30b6ed2c4ff3e8f3d82ffded3636500f2a255a0bbacf2091dd5e488ccca5f"
+      }
+    }
+  ],
+  "asys_runs": {
+    "adam_median_profile_error_percent": 3.89607678376863e-05,
+    "lm_median_profile_error_percent": 1.9483669095722312e-05,
+    "lm_best_profile_error_percent": 2.097679663309489e-08
+  }
+}

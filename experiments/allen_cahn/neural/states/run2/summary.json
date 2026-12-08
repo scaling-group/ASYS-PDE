@@ -1,0 +1,97 @@
+{
+  "base_seed": 2026110411,
+  "wall_allowance_seconds": 12600.0,
+  "driver_wall_seconds": 12526.477999520954,
+  "within_allowance": true,
+  "cpu_seconds_children": 74681.00320600001,
+  "cpu_seconds_driver": 9.393977,
+  "concurrency": 6,
+  "sweep": {
+    "rule": "lowest best training loss among eligible sweep fits",
+    "ranking": [
+      [
+        "d4w64-adam-lbfgs",
+        0.0006125454761998046,
+        true
+      ],
+      [
+        "d6w64-adam-lbfgs",
+        0.0012913106334603447,
+        true
+      ],
+      [
+        "d4w128-adam-lbfgs",
+        0.0015008479688892419,
+        true
+      ],
+      [
+        "d6w64-lbfgs",
+        0.0015995057654666946,
+        true
+      ],
+      [
+        "d4w64-lbfgs",
+        0.001786180207520504,
+        true
+      ],
+      [
+        "d4w128-lbfgs",
+        0.004836465017915912,
+        true
+      ]
+    ],
+    "selected": "d4w64-adam-lbfgs",
+    "driver_seconds": 3586.890823993017
+  },
+  "final_ranking": [
+    [
+      "final-5",
+      0.00014824034560112276,
+      true
+    ],
+    [
+      "final-4",
+      0.00015705986191721802,
+      true
+    ],
+    [
+      "final-3",
+      0.0001683537044660102,
+      true
+    ],
+    [
+      "final-0",
+      0.00019455914734967043,
+      true
+    ],
+    [
+      "final-1",
+      0.0002035905971360257,
+      true
+    ],
+    [
+      "final-2",
+      0.00023698467061464583,
+      true
+    ]
+  ],
+  "frozen": {
+    "fit": "final-5",
+    "config": {
+      "name": "d4w64-adam-lbfgs",
+      "depth": 4,
+      "width": 64,
+      "adam_fraction": 0.3333333333333333
+    },
+    "best_loss": 0.00014824034560112276,
+    "parameters": 12801,
+    "initialization_seed": 2028110416,
+    "selected_sha256": "659212326e8e974971c7e464e9963118c12a5279a965da6031ed6a8f16707c91"
+  },
+  "reference_access": false,
+  "sources": {
+    "driver.py": "9ecb578dda9b2c510dec040c41f0c680d12769d199e35d2ae8068fe882435553",
+    "fit.py": "6cb0b68a171b2b696901434aed7edf8853efffbb7b7c2e4b94aeb19fd14fc121",
+    "model.py": "b423102eb4c53b444d62df9cff743f46109b5fb38106d07ffe5c1aaa31941bab"
+  }
+}

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/asys-banner.png" width="900" alt="Agentic Symbolic Search: Approximating Solutions of PDEs Beyond Hand-crafted Expressions, Meshes, and Neural Networks.">
+  <img src="docs/images/asys-banner.png" width="900" alt="Agentic Symbolic Search: Explicit, Analyzable Approximate Solutions of Nonlinear PDEs">
 </p>
 
 # Agentic Symbolic Search (ASYS)
@@ -25,9 +25,11 @@ The paper's returned expressions, fitted coefficient states and comparison
 models are packaged in [`experiments/`](experiments/README.md). Its index links
 directly to model sources and saved states, with study READMEs explaining how to
 assess them without launching a new search.
-Allen–Cahn and transient Fujita also include the paper's neural comparison
-baselines in their `neural/` directories; their ASYS constructions are in
-`selected/`.
+gCLM, transient Fujita and Allen–Cahn also include the paper's end-to-end
+PINN baselines in their `neural/` directories; their ASYS constructions are in
+`selected/`. The paper's Fujita PINN is `experiments/fujita/neural/strong/`;
+`experiments/fujita/neural/standard/` is an earlier run kept as a record and
+not reported in the paper.
 
 ## Search setups
 
@@ -119,9 +121,14 @@ argument. Full reference generation can take hours and several GB of storage;
 the small `--check` fixtures do not generate the full banks. Keep assessment
 references outside solver workspaces and fitting objectives.
 
+The [gCLM study](experiments/gclm/README.md) includes the fixed-point banks
+used for the archived readouts. Use those files when checking the saved
+results, including the Levenberg–Marquardt comparison.
+
 ## Baselines
 
-The original [SIGS and FEX gCLM searches](baseline/gclm/README.md) and
+The original [SIGS and FEX gCLM searches](baseline/gclm/README.md), the
+[gCLM end-to-end PINN driver](baseline/gclm/README.md#end-to-end-pinn) and the
 [earlier Allen–Cahn hard-jet control](baseline/allen_cahn/README.md) are under
 `baseline/`. Install their dependencies with `uv sync --extra baseline`.
 SIGS additionally requires the pinned assets fetched by

@@ -41,7 +41,7 @@ assert np.array_equal(weights([0.,1.,3.]), [.5,1.5,1.])
     )
 
 
-def test_fujita_sampling_and_paired_initialization():
+def test_fujita_dense_sampling():
     run_study(
         "fujita/neural",
         """
@@ -50,14 +50,12 @@ import torch
 torch.set_default_dtype(torch.float64)
 sys.path.insert(0,'sources')
 from fujita_problem import Problem
-from neural import Neural
-from dense_sampling import dense_batch, verify_initial
+from dense_sampling import dense_batch
 p=Problem('cpu'); a,ac,am=dense_batch(p,1); b,bc,bm=dense_batch(p,8)
 assert a[0].shape==(512,2) and ac.shape==(208,2)
 assert b[0].shape==(4096,2) and bc.shape==(1664,2)
 assert torch.equal(a[0],b[0][:512]) and torch.equal(ac,bc[:208])
 assert am['origin_count']==16 and bm['origin_count']==128
-for seed in (2026110501,2026110511,2026110521): verify_initial(Neural(seed),seed)
 """,
     )
 

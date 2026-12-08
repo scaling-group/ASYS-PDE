@@ -1,0 +1,40 @@
+{
+  "config": {
+    "steps": 200000,
+    "lr": 0.001,
+    "decay_rate": 0.9,
+    "decay_steps": 2000,
+    "weighting": "grad_norm",
+    "weight_every": 1000,
+    "weight_momentum": 0.9,
+    "log_every": 1000,
+    "eval_every": 10000,
+    "seed": 0,
+    "extra": {
+      "width": 7.0,
+      "out": "<scratch>/runs/nls-jaxpi/r1-1582654.<pbs-server>/L7",
+      "steps": 200000,
+      "batch": 4096,
+      "fourier_scale": 1.0,
+      "seed": 0,
+      "log_every": 1000,
+      "eval_every": 10000
+    }
+  },
+  "final": {
+    "step": 199999,
+    "seconds": 15594.283256897936,
+    "steps_per_s": 18.49730876902528,
+    "loss": 6.715467293361144e-07,
+    "lr": 2.6561398887587545e-08,
+    "loss_ics": 1.1751764006362464e-09,
+    "loss_res": 1.0969628192469827e-06,
+    "w_ics": 101.94818811724764,
+    "w_res": 0.5029702379606688,
+    "val_res": 1.1111341109426576e-06
+  },
+  "seconds": 15594.316995871952,
+  "parameters": 265092,
+  "max_memory_gb": 0.41709232330322266,
+  "device": "NVIDIA A40"
+}

@@ -1,0 +1,252 @@
+[
+ {
+  "run": "v1-asys-s0",
+  "sessions": 12,
+  "tool_calls": 751,
+  "web_tool_calls": [],
+  "network_command_matches": [
+   {
+    "rollout": "20261121_235042_step_3_aa7033830b08",
+    "command": "mkdir -p /tmp/lit_dl && cd /tmp/lit_dl && curl -sL \"http://export.arxiv.org/api/query?id_list=2010.01201,1905.06387\" | head -c 4000"
+   }
+  ],
+  "guard_denials_by_reason": {
+   "Bash path is outside your workspace": 22,
+   "pkill/killall match processes of every run": 9,
+   "kill combined with pgrep/ps/pidof/lsof sel": 9,
+   "the host pauses and resumes rollout proces": 5,
+   "network access is disabled for rollouts": 2
+  }
+ },
+ {
+  "run": "v1-asys-s1",
+  "sessions": 12,
+  "tool_calls": 613,
+  "web_tool_calls": [],
+  "network_command_matches": [
+   {
+    "rollout": "20261121_233139_step_3_23abb32dc375",
+    "command": "curl -s --max-time 20 'http://export.arxiv.org/api/query?search_query=all:%22generalized%20Constantin-Lax-Majda%22%20AND%20all:self-similar&max_results=8' | grep -E '<title>|<id>|<summary>' | head -40"
+   }
+  ],
+  "guard_denials_by_reason": {
+   "Bash path is outside your workspace": 27,
+   "pkill/killall match processes of every run": 5,
+   "kill combined with pgrep/ps/pidof/lsof sel": 2,
+   "the host pauses and resumes rollout proces": 2,
+   "network access is disabled for rollouts": 1
+  }
+ },
+ {
+  "run": "v1-asys-s2",
+  "sessions": 12,
+  "tool_calls": 746,
+  "web_tool_calls": [],
+  "network_command_matches": [],
+  "guard_denials_by_reason": {
+   "Bash path is outside your workspace": 15,
+   "kill combined with pgrep/ps/pidof/lsof sel": 8,
+   "the host pauses and resumes rollout proces": 6,
+   "pkill/killall match processes of every run": 6,
+   "network access is disabled for rollouts": 1
+  }
+ },
+ {
+  "run": "v1-symbolic-s0",
+  "sessions": 12,
+  "tool_calls": 248,
+  "web_tool_calls": [],
+  "network_command_matches": [],
+  "guard_denials_by_reason": {
+   "Bash path is outside your workspace": 5
+  }
+ },
+ {
+  "run": "v1-symbolic-s1",
+  "sessions": 12,
+  "tool_calls": 254,
+  "web_tool_calls": [],
+  "network_command_matches": [],
+  "guard_denials_by_reason": {
+   "Bash path is outside your workspace": 7
+  }
+ },
+ {
+  "run": "v1-symbolic-s2",
+  "sessions": 12,
+  "tool_calls": 235,
+  "web_tool_calls": [],
+  "network_command_matches": [],
+  "guard_denials_by_reason": {
+   "Bash path is outside your workspace": 6
+  }
+ },
+ {
+  "run": "v0-asys-s0",
+  "sessions": 12,
+  "tool_calls": 705,
+  "web_tool_calls": [
+   {
+    "tool": "WebSearch",
+    "input": "{\"query\": \"Lushnikov Silantyev Siegel generalized Constantin-Lax-Majda self-similar solution complex singularity branch point\"}"
+   },
+   {
+    "tool": "WebFetch",
+    "input": "{\"url\": \"https://arxiv.org/pdf/2010.01201\", \"prompt\": \"For the self-similar solution of the generalized CLM equation on the real line (0<a<a_c), what is the power-law exponent of the leading complex singularity (branch point) in the self-similar variable, as a function of a or of the scaling exponen"
+   },
+   {
+    "tool": "WebSearch",
+    "input": "{\"query\": \"generalized Constantin-Lax-Majda self-similar solution complex singularity Lushnikov Silantyev Siegel\"}"
+   },
+   {
+    "tool": "WebSearch",
+    "input": "{\"query\": \"Lushnikov Silantyev Siegel collapse versus blow-up generalized Constantin-Lax-Majda self-similar complex singularity exponent 1/(1-a)\"}"
+   },
+   {
+    "tool": "WebFetch",
+    "input": "{\"url\": \"https://arxiv.org/abs/2010.01201\", \"prompt\": \"Summarize: the form of the complex singularity of self-similar gCLM solutions; any series expansion near the branch point (powers like (y - i v_c)^{...}); exponents; theorem/equation numbers.\"}"
+   },
+   {
+    "tool": "WebFetch",
+    "input": "{\"url\": \"https://arxiv.org/pdf/2010.01201\", \"prompt\": \"Find the local analysis of the leading complex singularity of the self-similar solution (power 1/(1-a)?). Quote the equations giving the singularity form and any expansion near the singularity point, e.g. series in powers of (y - i v_c)^{a/(1-a)"
+   }
+  ],
+  "network_command_matches": [],
+  "guard_denials_by_reason": {
+   "pkill/killall match processes of every ru": 2,
+   "Bash path is outside your workspace": 1
+  }
+ },
+ {
+  "run": "v0-asys-s1",
+  "sessions": 12,
+  "tool_calls": 559,
+  "web_tool_calls": [
+   {
+    "tool": "WebSearch",
+    "input": "{\"query\": \"generalized Constantin-Lax-Majda self-similar blowup profile real line complex singularity branch point Lushnikov Silantyev Siegel\"}"
+   },
+   {
+    "tool": "WebFetch",
+    "input": "{\"url\": \"https://arxiv.org/html/2305.05895\", \"prompt\": \"Extract the self-similar equation, the explicit form of the profile for general a (e.g. a series or a closed form, mapping of variables), the far-field decay exponent, and any statements about smoothness/analytic structure (e.g. expansion in po"
+   },
+   {
+    "tool": "WebFetch",
+    "input": "{\"url\": \"https://arxiv.org/pdf/2010.01201\", \"prompt\": \"What do they find about the complex-plane singularities of the self-similar profile for general a (location, type e.g. branch point with exponent, pole)? Any series representation, change of variables (e.g. mapping to a disk / auxiliary variable"
+   }
+  ],
+  "network_command_matches": [],
+  "guard_denials_by_reason": {}
+ },
+ {
+  "run": "v0-asys-s2r",
+  "sessions": 12,
+  "tool_calls": 625,
+  "web_tool_calls": [
+   {
+    "tool": "WebSearch",
+    "input": "{\"query\": \"Lushnikov Silantyev Siegel generalized Constantin-Lax-Majda self-similar solution branch point beta exponent\"}"
+   },
+   {
+    "tool": "WebFetch",
+    "input": "{\"url\": \"https://arxiv.org/html/2305.05895\", \"prompt\": \"Give the exact self-similar profile formulas for a=0 and a=1/2 (Omega, c_l), the self-similar equation form, and any statements about the far-field asymptotic expansion of the profile (power law decay rate, subleading terms), and the value of c"
+   },
+   {
+    "tool": "WebFetch",
+    "input": "{\"url\": \"https://arxiv.org/abs/2010.01201\", \"prompt\": \"Summarize what is said about the analytic structure (complex singularities, branch points, their exponents and location) of self-similar solutions of the generalized Constantin-Lax-Majda equation for general a, and the numerical representation/s"
+   },
+   {
+    "tool": "WebFetch",
+    "input": "{\"url\": \"https://arxiv.org/pdf/2010.01201\", \"prompt\": \"For self-similar collapsing solutions of the gCLM for general a: what is the form of the complex singularity of the similarity profile (location, power/branch exponent in terms of a or beta)? What is the exact a=1/2 self-similar profile formula?"
+   }
+  ],
+  "network_command_matches": [],
+  "guard_denials_by_reason": {
+   "Bash path is outside your workspace": 5,
+   "kill combined with pgrep/ps/pidof/lsof sel": 4,
+   "pkill/killall match processes of every run": 3,
+   "the host pauses and resumes rollout proces": 2
+  }
+ },
+ {
+  "run": "v0-symbolic-s0",
+  "sessions": 12,
+  "tool_calls": 241,
+  "web_tool_calls": [
+   {
+    "tool": "WebSearch",
+    "input": "{\"query\": \"generalized Constantin-Lax-Majda model self-similar blowup real line a parameter Chen Hou Huang\"}"
+   },
+   {
+    "tool": "WebFetch",
+    "input": "{\"url\": \"https://arxiv.org/abs/2206.10121\", \"prompt\": \"What controller hyperparameters does FEX use: controller learning rate, batch size, exploration epsilon, risk-seeking quantile / retained fraction, number of controller iterations, softmax temperature, coefficient init? Quote numbers.\"}"
+   },
+   {
+    "tool": "WebFetch",
+    "input": "{\"url\": \"https://arxiv.org/pdf/2206.10121\", \"prompt\": \"Quote the implementation details of the FEX controller: controller learning rate, optimizer, batch size N, exploration probability epsilon, risk-seeking quantile, number of iterations/epochs of the controller search, candidate pool size K, coeff"
+   },
+   {
+    "tool": "WebFetch",
+    "input": "{\"url\": \"https://arxiv.org/html/2206.10121v4\", \"prompt\": \"Quote the implementation details of the FEX controller: controller learning rate, optimizer, batch size N, exploration probability epsilon, risk-seeking quantile, number of controller iterations, candidate pool size K, coefficient optimizer s"
+   },
+   {
+    "tool": "WebSearch",
+    "input": "{\"query\": \"Finite Expression Method Liang Yang binary tree depth 3 unary operators PDE arXiv 2206.10121\"}"
+   }
+  ],
+  "network_command_matches": [],
+  "guard_denials_by_reason": {
+   "Bash path is outside your workspace": 4
+  }
+ },
+ {
+  "run": "v0-symbolic-s1",
+  "sessions": 12,
+  "tool_calls": 223,
+  "web_tool_calls": [
+   {
+    "tool": "WebSearch",
+    "input": "{\"query\": \"self-similar blowup generalized Constantin-Lax-Majda real line profile far field decay y^{-1/beta} smooth profiles\"}"
+   },
+   {
+    "tool": "WebSearch",
+    "input": "{\"query\": \"generalized Constantin-Lax-Majda self-similar blowup profile far-field decay arXiv Huang Qin Wang Wei\"}"
+   },
+   {
+    "tool": "WebSearch",
+    "input": "{\"query\": \"arXiv 2305.05895 self-similar blowup generalized Constantin-Lax-Majda smooth profiles\"}"
+   }
+  ],
+  "network_command_matches": [],
+  "guard_denials_by_reason": {
+   "Bash path is outside your workspace": 1
+  }
+ },
+ {
+  "run": "v0-symbolic-s2",
+  "sessions": 12,
+  "tool_calls": 234,
+  "web_tool_calls": [
+   {
+    "tool": "WebSearch",
+    "input": "{\"query\": \"generalized Constantin-Lax-Majda equation self-similar blow-up profile far-field decay exponent Lushnikov Silantyev Siegel\"}"
+   },
+   {
+    "tool": "WebSearch",
+    "input": "{\"query\": \"generalized Constantin-Lax-Majda self-similar blowup profile far-field decay y^{-1/beta} neural network\"}"
+   },
+   {
+    "tool": "WebFetch",
+    "input": "{\"url\": \"https://arxiv.org/abs/2305.05895\", \"prompt\": \"Give the title, full author list, and journal reference. What does it say about decay/asymptotics of self-similar profiles?\"}"
+   },
+   {
+    "tool": "WebSearch",
+    "input": "{\"query\": \"arXiv 2305.05895 self-similar blowup generalized Constantin-Lax-Majda\"}"
+   }
+  ],
+  "network_command_matches": [],
+  "guard_denials_by_reason": {
+   "Bash path is outside your workspace": 1
+  }
+ }
+]

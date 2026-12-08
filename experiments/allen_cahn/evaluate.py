@@ -1,4 +1,4 @@
-"""Assess frozen formulas and neural controls against their stated references."""
+"""Assess frozen formulas and end-to-end PINN runs against their stated references."""
 import argparse
 import importlib.util
 import json
@@ -45,9 +45,11 @@ def evaluate(original_reference=None, current_reference=None):
             cases.append((name, folder/'model.py', folder/'state_dict.pt',
                           yaml.safe_load((folder/'config.yaml').read_text())))
         if label == 'neural':
-            cases.extend((str(seed), ROOT/'neural/sources/neural_template.py',
-                          ROOT/f'neural/states/{seed}/selected.pt', {})
-                         for seed in (2026110401, 2026110411, 2026110421))
+            for run in ('run1', 'run2', 'run3'):
+                frozen = json.loads((ROOT/f'neural/states/{run}/frozen.json').read_text())
+                cases.append((run, ROOT/'neural/end_to_end/model.py',
+                              ROOT/f'neural/states/{run}/selected.pt',
+                              dict(depth=frozen['config']['depth'], width=frozen['config']['width'])))
         for name, source, state, config in cases:
             model = load(source, state, config)
             per_time = []

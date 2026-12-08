@@ -1,0 +1,41 @@
+{
+  "config": {
+    "steps": 200000,
+    "lr": 0.001,
+    "decay_rate": 0.9,
+    "decay_steps": 2000,
+    "weighting": "grad_norm",
+    "weight_every": 1000,
+    "weight_momentum": 0.9,
+    "log_every": 1000,
+    "eval_every": 10000,
+    "seed": 0,
+    "extra": {
+      "out": "<scratch>/runs/gclm-jaxpi/r1-1582262.<pbs-server>/seed0",
+      "steps": 200000,
+      "batch": 256,
+      "fourier_scale": 1.0,
+      "seed": 0,
+      "log_every": 1000,
+      "eval_every": 10000
+    }
+  },
+  "final": {
+    "step": 199999,
+    "seconds": 17258.799388806103,
+    "steps_per_s": 13.34988378124063,
+    "loss": 2.0183565929698943e-10,
+    "lr": 2.6561398887587545e-08,
+    "loss_res": 1.9406167645064087e-11,
+    "loss_gauge": 6.8980442018140575e-12,
+    "w_res": 10.19963199372222,
+    "w_gauge": 0.5653621427644195,
+    "val_res": 2.1989233493606298e-11,
+    "val_gauge": 1.3715092077488658e-12,
+    "beta": 0.6845171121410611
+  },
+  "seconds": 17258.945694409078,
+  "parameters": 264579,
+  "max_memory_gb": 3.0393967628479004,
+  "device": "NVIDIA A40"
+}

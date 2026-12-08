@@ -1,0 +1,161 @@
+{
+  "reference": {
+    "spatial_grid": 384,
+    "time_samples": 262,
+    "time_span": [
+      0,
+      8
+    ],
+    "weighting": "trapezoidal_time",
+    "initial_regularizer": 1e-12,
+    "per_time_metrics": "<scratch>/ac/score.json"
+  },
+  "matched_budget_seconds": 12600,
+  "matched_median_field_error_percent": 0.0818538256418159,
+  "completed_median_field_error_percent": 0.08224424392682257,
+  "common_reference_formula14_error_percent": 0.7981393905138152,
+  "incremental_training_cpu_seconds": 189101,
+  "post_hoc_pbs": {
+    "job_id": "1620064.<pbs-server>",
+    "exit_status": 0,
+    "cpu_seconds": 416,
+    "wall_seconds": 422
+  },
+  "runs": [
+    {
+      "run": "run1",
+      "original_final": "final-4",
+      "base_seed": 2026110401,
+      "parameters": 12801,
+      "matched": {
+        "driver_wall_seconds": 12526.424908257904,
+        "driver_cpu_seconds": 74579.403659,
+        "training_loss": 0.00016272473058506903,
+        "field_error_percent": 0.0818538256418159
+      },
+      "completed": {
+        "stop": "relative_loss_plateau",
+        "original_steps": 6865,
+        "new_lbfgs_steps": 37394,
+        "stop_window_relative_improvement": 9.997812603657064e-05,
+        "training_loss": 1.1544856288741761e-05,
+        "weighted_E": 2.290653365412632e-05,
+        "weighted_R": 30.405561493563187,
+        "field_error_percent": 0.08679669191409731,
+        "band_error_percent": 0.49606848084838856,
+        "weighted_band_E": 2.2534641800727792e-05,
+        "weighted_band_R": 0.9157298933099389,
+        "interface_time_rms": 0.00035071291288601026,
+        "interface_max": 0.002805792514234131,
+        "interface_time_coverage": 8.0,
+        "empty_contour_times": 0,
+        "Linf": 0.020571972940473415
+      },
+      "pbs_segments": [
+        {
+          "job_id": "1613289.<pbs-server>",
+          "exit_status": -29,
+          "cpu_seconds": 42984,
+          "wall_seconds": 43266
+        },
+        {
+          "job_id": "1617114.<pbs-server>",
+          "exit_status": 0,
+          "cpu_seconds": 19461,
+          "wall_seconds": 19628
+        }
+      ],
+      "history": "<scratch>/ac/run1/history.jsonl"
+    },
+    {
+      "run": "run2",
+      "original_final": "final-5",
+      "base_seed": 2026110411,
+      "parameters": 12801,
+      "matched": {
+        "driver_wall_seconds": 12526.477999520954,
+        "driver_cpu_seconds": 74690.39718300001,
+        "training_loss": 0.00014824034560112276,
+        "field_error_percent": 0.11550775667947093
+      },
+      "completed": {
+        "stop": "relative_loss_plateau",
+        "original_steps": 7094,
+        "new_lbfgs_steps": 40257,
+        "stop_window_relative_improvement": 9.995942516305423e-05,
+        "training_loss": 1.3775972610165937e-05,
+        "weighted_E": 4.699125178022187e-06,
+        "weighted_R": 30.405561493563187,
+        "field_error_percent": 0.03931262042544238,
+        "band_error_percent": 0.22345353120063458,
+        "weighted_band_E": 4.572374940816985e-06,
+        "weighted_band_R": 0.9157298933099389,
+        "interface_time_rms": 0.00017865891495442458,
+        "interface_max": 0.0028668298275891994,
+        "interface_time_coverage": 8.0,
+        "empty_contour_times": 0,
+        "Linf": 0.024184600583642357
+      },
+      "pbs_segments": [
+        {
+          "job_id": "1613290.<pbs-server>",
+          "exit_status": -29,
+          "cpu_seconds": 42962,
+          "wall_seconds": 43311
+        },
+        {
+          "job_id": "1618078.<pbs-server>",
+          "exit_status": 0,
+          "cpu_seconds": 27675,
+          "wall_seconds": 27918
+        }
+      ],
+      "history": "<scratch>/ac/run2/history.jsonl"
+    },
+    {
+      "run": "run3",
+      "original_final": "final-0",
+      "base_seed": 2026110421,
+      "parameters": 21121,
+      "matched": {
+        "driver_wall_seconds": 12526.395515323966,
+        "driver_cpu_seconds": 74692.155967,
+        "training_loss": 0.00011195556855550131,
+        "field_error_percent": 0.055716134522221225
+      },
+      "completed": {
+        "stop": "relative_loss_plateau",
+        "original_steps": 7091,
+        "new_lbfgs_steps": 24865,
+        "stop_window_relative_improvement": 9.998468890992651e-05,
+        "training_loss": 1.259580330350062e-05,
+        "weighted_E": 2.056667346221773e-05,
+        "weighted_R": 30.405561493563187,
+        "field_error_percent": 0.08224424392682257,
+        "band_error_percent": 0.4701596042727369,
+        "weighted_band_E": 2.024221418984593e-05,
+        "weighted_band_R": 0.9157298933099389,
+        "interface_time_rms": 0.0003329407214078937,
+        "interface_max": 0.002868984530043979,
+        "interface_time_coverage": 8.0,
+        "empty_contour_times": 0,
+        "Linf": 0.02908398742044871
+      },
+      "pbs_segments": [
+        {
+          "job_id": "1613291.<pbs-server>",
+          "exit_status": -29,
+          "cpu_seconds": 42964,
+          "wall_seconds": 43311
+        },
+        {
+          "job_id": "1619502.<pbs-server>",
+          "exit_status": 0,
+          "cpu_seconds": 13055,
+          "wall_seconds": 13209
+        }
+      ],
+      "history": "<scratch>/ac/run3/history.jsonl"
+    }
+  ]
+}

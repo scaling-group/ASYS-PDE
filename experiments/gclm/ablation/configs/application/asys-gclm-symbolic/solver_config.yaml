@@ -1,0 +1,17 @@
+# One SIGS/FEX solver configuration for the real-line gCLM profile at a=0.25.
+# This file is the whole candidate. Fields and limits: README.md and FEEDABLE.md.
+# The starter mirrors the ASYS starter: the supplied envelope with beta
+# initialized at 1 and a correction in the starter coordinate s = 1/(1+x^2).
+solver:
+  name: fex            # fex | sigs
+  settings:
+    depth: 2
+    unary: [zero, one, identity, square, cube, fourth, exp, sin, cos]
+    binary: [add, multiply, subtract]
+coordinate: "1/(1+q)"  # s(q, beta), q = x**2
+initial_beta: 1.0
+seed: 0
+search:
+  coarse_seconds: 1800
+  pool: 2
+notes: "Starter configuration: supplied envelope, starter coordinate, default FEX search."

@@ -1,0 +1,13 @@
+# @package _global_
+# The unchanged ASYS gCLM evaluator, run as a single-core PBS job (ablation arm).
+evaluation:
+  steps:
+  - configs/eve/evaluation/asys-gclm-profile-cluster/evaluation.sh
+  failure_score:
+    physics: -1000000000.0
+    normalization: -1000000000.0
+    refinement: -1000000000.0
+    summary: matched profile evaluation failed
+    score: -1000000000.0
+  seed_solver_score: null
+  seed_solver_skip_evaluation: false

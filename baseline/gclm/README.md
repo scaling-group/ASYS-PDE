@@ -43,6 +43,27 @@ Use the terminal candidate selected by the run's `public_selected` record:
 .venv/bin/python baseline/gclm/readout.py --family original-sigs --candidate /path/to/terminal/saved --references references/gclm
 ```
 
-`--family` accepts `original-sigs`, `tail-sigs`, `original-fex` and `tail-fex`.
-For FEX, pass the terminal candidate directory directly. Relative errors are
-reported as fractions.
+`--family` accepts `original-sigs`, `tail-sigs`, `original-fex`, `tail-fex` and
+`pinn`. For FEX, pass the terminal candidate directory directly; for `pinn`,
+pass the returned fit directory. Relative errors are reported as fractions.
+
+## End-to-end PINN
+
+`pinn/` holds the end-to-end PINN baseline: the network correcting the
+supplied starter (`model.py`), Adam, L-BFGS and Levenberg–Marquardt fitting
+with an optional second-stage network (`fit.py`), the exact residual Jacobian
+(`jacobian.py`) and the exact far-field expansion of a fitted network
+(`tail.py`). `run_e2e.py` runs one nine-hour run from `e2e_plan.json`: a
+two-hour sweep, final fits and selection by validation loss. The three
+manuscript runs, their frozen states and the readout are in
+[experiments/gclm](../../experiments/gclm/README.md#end-to-end-pinn-baseline).
+
+```bash
+.venv/bin/python baseline/gclm/pinn/run_e2e.py --run 1 --out runs/gclm-pinn-1
+.venv/bin/python -m pytest tests/test_gclm_pinn.py
+```
+
+## Completion and budget-sensitivity audit
+
+[completion_audit/](completion_audit/README.md) documents the terminal-completion
+and budget-sensitivity checks for the agent-driven SIGS/FEX comparison winners.

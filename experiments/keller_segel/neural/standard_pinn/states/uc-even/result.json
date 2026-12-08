@@ -1,0 +1,49 @@
+{
+  "config": {
+    "steps": 200000,
+    "lr": 0.001,
+    "decay_rate": 0.9,
+    "decay_steps": 2000,
+    "weighting": "grad_norm",
+    "weight_every": 1000,
+    "weight_momentum": 0.9,
+    "log_every": 1000,
+    "eval_every": 20000,
+    "seed": 0,
+    "extra": {
+      "out": "<scratch>/runs/ks-jaxpi/uce-1582943.<pbs-server>/uc-even",
+      "steps": 200000,
+      "batch": 4096,
+      "fourier_scale": 1.0,
+      "sampling": "uniform",
+      "form": "uc-even",
+      "seed": 0,
+      "log_every": 1000,
+      "eval_every": 20000
+    }
+  },
+  "final": {
+    "step": 199999,
+    "seconds": 2469.758994081989,
+    "steps_per_s": 81.08541671209144,
+    "loss": 0.007554994430392981,
+    "lr": 2.6561398887587545e-08,
+    "loss_res": 0.022606972604990005,
+    "loss_ics": 3.6976584016912284e-09,
+    "loss_bcR": 1.4956770197360747e-11,
+    "w_res": 0.33340307302467115,
+    "w_ics": 4112.859133747456,
+    "w_bcR": 170643.0975445309,
+    "val_res": 0.0360102578997612,
+    "u_origin": [
+      9.500282287597656,
+      22.2886905670166,
+      22.23335838317871,
+      22.362316131591797
+    ]
+  },
+  "seconds": 2469.7923069919925,
+  "parameters": 264964,
+  "max_memory_gb": 0.42566490173339844,
+  "device": "NVIDIA A40"
+}

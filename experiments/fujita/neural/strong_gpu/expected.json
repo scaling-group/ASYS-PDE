@@ -1,0 +1,130 @@
+{
+  "units": "Field errors are percentages (relative L2, dr dt).",
+  "reference": "references/fujita/fujita-forward.npz",
+  "reference_sha256": "1e31f899f297fb4b3936ed74d858b4f9f26aa11f908d2312ed8e588fa1a743a4",
+  "summary": {
+    "full_percent": {
+      "values": [
+        2.4594058876533533,
+        3.4129854561086006,
+        2.1443920997380093
+      ],
+      "median": 2.4594058876533533
+    },
+    "full_final_percent": {
+      "values": [
+        15.369271377346399,
+        22.614874451832296,
+        14.926986000498822
+      ],
+      "median": 15.369271377346399
+    },
+    "selected_training_loss": {
+      "values": [
+        0.00024174344434868544,
+        0.00021884001034777611,
+        3.073264451813884e-05
+      ],
+      "median": 0.00021884001034777611
+    },
+    "selected_validation_loss": {
+      "values": [
+        7.663881115149707e-05,
+        7.671334606129676e-05,
+        1.708263334876392e-05
+      ],
+      "median": 7.663881115149707e-05
+    },
+    "independent_objective": {
+      "values": [
+        0.00019066294313222913,
+        0.00013573736650028135,
+        3.724934212924911e-05
+      ],
+      "median": 0.00013573736650028135
+    }
+  },
+  "rows": [
+    {
+      "run": 1,
+      "selected_fit": "final-01",
+      "seed": 2026116151,
+      "selected_state_sha256": "79c96877a2f6750f82014f05bb1fcdb1a2d84d74182497811c0915807b0710b3",
+      "parameters": 6371,
+      "selected_config": {
+        "name": "sweep-01",
+        "arm": "causal",
+        "inputs": "base",
+        "depth": 4,
+        "width": 32,
+        "ansatz": "seed"
+      },
+      "selected_validation_loss": 7.663881115149707e-05,
+      "selected_training_loss": 0.00024174344434868544,
+      "training_uniform_normalized_pde": 4.941334251411198e-05,
+      "training_core_normalized_pde": 2.6187630416776434e-10,
+      "independent_uniform_normalized_pde": 0.0001906628839403571,
+      "independent_core_normalized_pde": 2.9595936010456155e-10,
+      "original_training_objective": 4.941339488937281e-05,
+      "independent_objective": 0.00019066294313222913,
+      "full_percent": 2.4594058876533533,
+      "full_final_percent": 15.369271377346399,
+      "core_percent": 3.4105308592866828,
+      "core_final_percent": 16.080848807875224
+    },
+    {
+      "run": 2,
+      "selected_fit": "final-04",
+      "seed": 2026116254,
+      "selected_state_sha256": "be841f3cbca033276fca32e73270532727e05e2ce799faff717e0082b1018ac7",
+      "parameters": 6371,
+      "selected_config": {
+        "name": "sweep-01",
+        "arm": "causal",
+        "inputs": "base",
+        "depth": 4,
+        "width": 32,
+        "ansatz": "seed"
+      },
+      "selected_validation_loss": 7.671334606129676e-05,
+      "selected_training_loss": 0.00021884001034777611,
+      "training_uniform_normalized_pde": 7.246711239216597e-06,
+      "training_core_normalized_pde": 9.387170773076266e-11,
+      "independent_uniform_normalized_pde": 0.00013573734705283675,
+      "independent_core_normalized_pde": 9.723722296987769e-11,
+      "original_training_objective": 7.246730013558143e-06,
+      "independent_objective": 0.00013573736650028135,
+      "full_percent": 3.4129854561086006,
+      "full_final_percent": 22.614874451832296,
+      "core_percent": 5.451847046243249,
+      "core_final_percent": 23.805694357160785
+    },
+    {
+      "run": 3,
+      "selected_fit": "final-03",
+      "seed": 2026116353,
+      "selected_state_sha256": "d257df83b8fa552bfec8e082504afea11b12c89114bff19668700c00f5b956ec",
+      "parameters": 6371,
+      "selected_config": {
+        "name": "sweep-01",
+        "arm": "causal",
+        "inputs": "base",
+        "depth": 4,
+        "width": 32,
+        "ansatz": "seed"
+      },
+      "selected_validation_loss": 1.708263334876392e-05,
+      "selected_training_loss": 3.073264451813884e-05,
+      "training_uniform_normalized_pde": 6.5812347515742216e-06,
+      "training_core_normalized_pde": 9.354617602454982e-09,
+      "independent_uniform_normalized_pde": 3.724742733955107e-05,
+      "independent_core_normalized_pde": 9.573948490157454e-09,
+      "original_training_objective": 6.583105675094713e-06,
+      "independent_objective": 3.724934212924911e-05,
+      "full_percent": 2.1443920997380093,
+      "full_final_percent": 14.926986000498822,
+      "core_percent": 3.2775346720430356,
+      "core_final_percent": 15.682567539008746
+    }
+  ]
+}

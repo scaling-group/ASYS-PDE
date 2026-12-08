@@ -1,0 +1,39 @@
+{
+  "config": {
+    "extra": {
+      "variant": "free-norm",
+      "out": "<scratch>/runs/fj-jaxpi/r2-1582242.<pbs-server>/free-rad-200k",
+      "steps": 200000,
+      "batch": 4096,
+      "fourier_scale": 1.0,
+      "windows": 1,
+      "sampling": "rad",
+      "causal_tol": 1.0,
+      "seed": 0,
+      "log_every": 1000,
+      "eval_every": 20000
+    }
+  },
+  "final": {
+    "step": 199999,
+    "seconds": 2747.787532664137,
+    "steps_per_s": 73.05885820227398,
+    "loss": 0.0002694629947654903,
+    "lr": 2.6561398887587545e-08,
+    "loss_res": 0.0002694629947654903,
+    "w_res": 1.0,
+    "val_rho": 1.0834523436642485e-05,
+    "val_plain": 191.6232681274414,
+    "u_origin": [
+      5.0,
+      7.0546875,
+      15.520074844360352,
+      42.01191711425781,
+      73.92536926269531
+    ]
+  },
+  "seconds": 2757.977196665015,
+  "parameters": 264706,
+  "device": "NVIDIA A40",
+  "max_memory_gb": 0.2618703842163086
+}

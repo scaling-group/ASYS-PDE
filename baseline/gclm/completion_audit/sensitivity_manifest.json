@@ -1,0 +1,786 @@
+[
+  {
+    "run": "v0-symbolic-s0",
+    "rank": 1,
+    "workspace": "20261121_191018_step_5_6eb7d9d6a585",
+    "matched_score": -8.234579381857198e-11,
+    "original_job_id": "1602331.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-191450-20261121_191018_step_5_6eb7d9d6a585-27019",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 3,
+        "unary": [
+          "zero",
+          "one",
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp"
+        ],
+        "binary": [
+          "add",
+          "multiply"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "1 / (1 + q) ** (0.5 / beta)",
+      "coordinate_nodes": 9,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Hypothesis (expressiveness of the depth-2 class is the limit). Public evidence over steps 1-4 (same coordinate family, same seed): origin and gauges exact by construction (C = E(s)-E(s(0))); Hilbert operators resolved (orders 16/32/64 agree ~1e-13, mesh change ~1e-13); tail y>=30 identical across runs (log-slope deficit vs 1/beta: +3..4e-4 at y~32, +5..6e-4 at y~126, +1e-4 at y~500; y^p f -> 1.754), while scores range 4.1e-10..1.7e-9, so neither origin, tail nor quadrature discriminates. Each run picks a 13-parameter depth-2 tree; the controller retune of step 4 (focusing) did not improve on step 3 (1.19e-9 vs 4.10e-10, within ~5x seed noise). Change: depth 3 (Liang & Yang FEX, arXiv:2206.10121, use deeper binary trees in their PDE experiments), roughly doubling fitted coefficients so the 20,000-step terminal fit can reduce the core (y~0.3-30) residual that dominates the log-radius mean. Controller back to defaults so the effect is attributable to depth (relative to step 3). Risks: fewer coarse attempts (each tree costs more), nested exp overflow (coarse failures), terminal fit may approach the 1200 s allowance (depth-2 terminals took ~800 s; the profile/Hilbert evaluation, not the tree, should dominate the cost); 20-step coarse ranking is noisier for bigger trees. Structural gap untouched: the y^(-2) tail mode is fixed by the envelope; no single smooth coordinate gives independent y^(-p) and y^(-2) modes to an entire E."
+    },
+    "solver_config_sha256": "d7486768d3adcfd0ca1a026fa249706ade365121d30d33964f1209e4e8f5b236",
+    "archived_spec_sha256": "65e7bc71196d2bd3eec7dab9e5df39eac6382909f2fb8476252f83a7d002c470",
+    "estimated_terminal_seconds": 8923.514590469409
+  },
+  {
+    "run": "v0-symbolic-s0",
+    "rank": 2,
+    "workspace": "20261121_191018_step_5_8b968193df45",
+    "matched_score": -1.0517505390420134e-10,
+    "original_job_id": "1602336.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-191931-20261121_191018_step_5_8b968193df45-15867",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 2,
+        "unary": [
+          "zero",
+          "one",
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp"
+        ],
+        "binary": [
+          "add",
+          "multiply"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "1 / (q + (1 + q) ** (0.5 / beta)) ** (0.5 / beta)",
+      "coordinate_nodes": 15,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Hypothesis (coordinate / tail-mode). Far-field balance of the similarity equation for f ~ c y^-p (1 + A y^-p + B y^-2), p=1/beta, using g=-H[f] ~ -K c y^-p + M y^-2, K=-cot(pi p/2), M=-(2/pi) fp-int_0^inf t f dt (finite-part moment; King, Hilbert Transforms, CUP 2009), V=-int_y^inf g, gives A=lambda K c (1 - a p/(p-1)) and B=lambda M (a p - 1)/(2 beta). On the public step_4 profile (M checked by direct PV quadrature: 2.6354 vs 2.6353): A_pred=+0.723 vs fitted +0.601; B_pred=-2.744 vs envelope-fixed -2.148 (gap -0.60). With s=(1+q)^(-p/2) E(s) cannot move the y^-2 coefficient, so the fit trades y^-p against y^-2 (opposite-sign errors, matching the non-monotone tail slopes seen in every tail-coordinate run). The new coordinate s=(q+(1+q)^(p/2))^(-p/2) has s(0)=1, monotone, in [0,1] for every beta, finite ds/dq(0), and s ~ x^-p - (p/2) x^-2: E's linear coefficient e1 now injects -(p/2) e1 of x^-2. Theory needs ratio dB_x/A_x = -0.71 (x units, kappa=A/k=0.757); this coordinate gives -p/2 = -0.73 with no tuned number, cutting the B gap ~35x. Cost: a spurious mode x^-(4-p) (rel. y^-2.54, coefficient ~0.6) from the second order of the expansion; smaller than the removed gap by y^-0.54 in the window y in [10,95], and closer to analytic in s (s^1.74 vs s^1.37). Core: public C(x) remains a smooth single-hump function of the new s (deviation from linear 0.045 vs 0.034). Everything else = step_3 so the effect is attributable. Risks: seed noise ~5x; coordinate costs one more pow per point (terminal fits used ~970 s of 1200); the fitter may not reach the asymptotic regime anyway; the window ends at y~95."
+    },
+    "solver_config_sha256": "f6872abe5c9fb0a3b154b1589d391a5f6757787c28f73e933773a046ab0e94da",
+    "archived_spec_sha256": "13216df1206824837d37b7d92f31e9a61e8d9dab590395c248de0e55c8acccf3",
+    "estimated_terminal_seconds": 4492.009591972403
+  },
+  {
+    "run": "v0-symbolic-s0",
+    "rank": 3,
+    "workspace": "20261121_203705_step_6_8d8a43776014",
+    "matched_score": -1.9220543645340662e-10,
+    "original_job_id": "1602595.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v0-symbolic-s0/evals/20261121-204005-20261121_203705_step_6_8d8a43776014-3943",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 3,
+        "unary": [
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp"
+        ],
+        "binary": [
+          "add",
+          "multiply"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "1 / (1 + q) ** (0.5 / beta)",
+      "coordinate_nodes": 9,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Hypothesis (operator-set redundancy wastes depth-3 capacity). Step 5 (depth 3) scored -8.23e-11 vs -4.10e-10 for the best depth-2 run, so expressiveness was binding. But its selected tree contains dead leaves 0.11*(0)-0.14 and -0.018*(1)+0.035: in FEX every unary node is a*op(.)+b (Liang & Yang, arXiv:2206.10121), so a constant leaf is exactly representable by any leaf with a->0 and the parent's affine/binary structure absorbs it; `zero` and `one` only remove z-dependence from a slot and enlarge the categorical space (7 -> 5 choices per unary node, i.e. (5/7)^n fewer trees for n unary nodes). Removing them does not shrink the function class, keeps the node count (hence terminal cost) fixed, and makes every one of the ~724 coarse samples a full-rank tree in z. Public diagnostics unchanged across steps 1-5: gauges exact by construction, Hilbert orders 16/32/64 agree ~1e-13, mesh change ~1e-14, support resolved at extent 36; the residual is the core fit. Risks: (1) terminal fits of depth-3 trees appear to hit the 1200 s cap (step-5 terminals ~1200 s each vs ~970 s at depth 2), so the cosine schedule may be cut short; unchanged node count keeps this risk the same, not worse; (2) more exp/fourth nodes acting on non-constant inputs could raise coarse overflow failures (1 in step 5); (3) single seed, ~4-5x seed noise seen at depth 2. Structural gap untouched: the relative y^-2 tail mode has a fixed coefficient from the envelope; E(s) only supplies y^(-k/beta) modes."
+    },
+    "solver_config_sha256": "13b627176b942d0e01d63a3f9b85eb000f128f2072592026edca4df38c0c8656",
+    "archived_spec_sha256": "9fb120603eb71d26f027354b6cd8915ead503ad149f47e872f4f8b089ebe4859",
+    "estimated_terminal_seconds": 8371.69523108555
+  },
+  {
+    "run": "v0-symbolic-s1",
+    "rank": 1,
+    "workspace": "20261121_175825_step_4_2d8928e75a47",
+    "matched_score": -3.65240872943901e-12,
+    "original_job_id": "1602078.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-180111-20261121_175825_step_4_2d8928e75a47-2657",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 2,
+        "unary": [
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp",
+          "sin",
+          "cos"
+        ],
+        "binary": [
+          "add",
+          "multiply",
+          "subtract"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "1 / (1 + q) ** (1 / (4 * beta))",
+      "coordinate_nodes": 11,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Hypothesis: with the k=2 tail coordinate (y^-p = s^2 analytic, y^-2 = s^(4 beta) = s^2.74 C^2) the residual (rms 5.4e-6, gauges exact, operator orders 16/32/64 agree) is limited by what the FEX search finds in its ~1250 coarse fits, not by the envelope. Every FEX unary node is affine, a*op(.)+b, so zero (-> b) and one (-> a+b) are exactly reproduced by identity with a=0: removing them loses no representable function but shrinks the depth-2 structure space 4.5x (27*9^6=14.3M -> 27*7^6=3.2M) and removes the 78% of uniform draws that contain at least one degenerate (constant) leaf, which collapses a subtree and wastes fitted parameters (the worse k=3 run's selected tree contained a zero leaf; the best k=2 tree used none). Depth 3 was rejected: depth-2 terminal fits already take ~980 s of the 1200 s allowance, so a depth-3 tree would likely truncate the 20k-update cosine schedule. Coordinate is unchanged (admission rechecked for beta 0.25..4, s(1e12) <= 0.032, ds/dq(0) = -1/(4 beta)). initial_beta 0.6845 is this run's own public fit. Priors: decay Huang-Qin-Wang-Wei arXiv:2305.05895; FEX affine-unary grammar Liang-Yang arXiv:2206.10121; endpoint-power approximation Trefethen ATAP (2013)."
+    },
+    "solver_config_sha256": "905368f7ca058d554e0466aa3263f9229d1458bdf3d13568b09e21bbc4f92342",
+    "archived_spec_sha256": "3e7952e3f1707cd57d94dda7e38e557a599564720eeabc45d9c143e43c756b5f",
+    "estimated_terminal_seconds": 5500.073925799277
+  },
+  {
+    "run": "v0-symbolic-s1",
+    "rank": 2,
+    "workspace": "20261121_191106_step_5_b8db736b26db",
+    "matched_score": -2.8281674330703915e-11,
+    "original_job_id": "1602306.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-191319-20261121_191106_step_5_b8db736b26db-4081",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 2,
+        "unary": [
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp",
+          "sin",
+          "cos"
+        ],
+        "binary": [
+          "add",
+          "multiply"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "1 / (1 + q) ** (1 / (4 * beta))",
+      "coordinate_nodes": 11,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Hypothesis: the residual (step 4: mean square 3.65e-12, worst ratio 3.8e-11, gauges exact, operator orders 16/32/64 agree, mass resolved, beta 0.684515) is limited by the FEX search. Its two terminal fits differed by 300x (-1.07e-9 vs -3.65e-12), so the coarse ranking is a weak predictor and more useful draws per coarse second should help. Removing exactly redundant grammar did help once: dropping zero/one shrank the space 4.5x and the score improved 8x. In the depth-2 FEX tree B(U(B(U(z),U(z))),U(B(U(z),U(z)))) every operand of every binary node is an affine unary node a*op(.)+b (Liang-Yang arXiv:2206.10121). So x - (a op + b) equals x + ((-a) op + (-b)) exactly, and since the coefficient initialisation is sign-symmetric, the fit landscape is the same too. Subtract adds no representable function. Dropping it shrinks the structure space 3.4x (27*7^6=3.18M -> 8*7^6=0.94M); multiply is kept because it is not redundant. The step-2 and step-4 best trees used only add/subtract or only add. Coordinate unchanged: k=2, y^-p=s^2 analytic and y^-2=s^(4 beta)=s^2.74 C^2 (endpoint-power approximation, Trefethen ATAP 2013); admission rechecked for beta 0.25..4. Decay prior Huang-Qin-Wang-Wei arXiv:2305.05895. initial_beta is this run's own public fit. Risk: changing the input reshuffles the deterministic seed-0 search, so a change under 3x is noise. The step-4 terminals took ~1170-1205 s against the 1200 s allowance and still completed."
+    },
+    "solver_config_sha256": "b26c0b8a1df47ea15f1cfb5fda5a7f1ded224bb1de312d50fb5ffc8425942120",
+    "archived_spec_sha256": "5a6387ecfc4e96cc5b092000ba2233e8afb8fe56c3108a77e5cb2cb21fc1109f",
+    "estimated_terminal_seconds": 5584.151057404664
+  },
+  {
+    "run": "v0-symbolic-s1",
+    "rank": 3,
+    "workspace": "20261121_144922_step_2_11c8a4e0de54",
+    "matched_score": -2.9256236899302984e-11,
+    "original_job_id": "1601606.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v0-symbolic-s1/evals/20261121-145235-20261121_144922_step_2_11c8a4e0de54-17888",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 2,
+        "unary": [
+          "zero",
+          "one",
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp",
+          "sin",
+          "cos"
+        ],
+        "binary": [
+          "add",
+          "multiply",
+          "subtract"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "1 / (1 + q) ** (1 / (4 * beta))",
+      "coordinate_nodes": 11,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Hypothesis: after the step-1 tail fix the leading structural error is the pure y^-2 tail correction. Far field: f = c y^-p (1 + sum a_mn y^-(m p + 2 n)), p = 1/beta; y^-p terms come from g ~ C y^-p and V = -int_y^inf g (V_inf = 0 for odd f), y^-2 terms from the convergent moment int t (f - c t^-p) dt in H[f]. In the step-1 coordinate w = (1+q)^(-1/(2beta)), E analytic in w produces only orders with m >= 1; the m=0,n=1 term (free coefficient, set by a global moment; the envelope's own x^-2 coefficient -(1+p)/2 is fixed) is w^(2beta) = w^1.37, an endpoint singularity a smooth E(z) can only approximate. With s = w^(1/2): y^-p = s^2 stays analytic and y^-2 = s^(4beta) = s^2.74 is C^2; best polynomial approximation error for an endpoint power s^mu on [0,1] decays ~ n^(-2 mu) (Bernstein; Trefethen, Approximation Theory and Approximation Practice, 2013), so the order improves from n^-2.7 to n^-5.5. Cost: an unphysical s^1 = y^-p/2 term must fit to ~0 (one linear condition dE/dz(1)=0). Origin: s analytic in q, s(0)=1, ds/dq(0)=-1/(4beta), so oddness and gauges are unaffected. Admission checked locally for beta 0.25..4 (s(1e12) <= 0.032). initial_beta 0.6845 is this run's own public fit. Decay prior: Huang-Qin-Wang-Wei arXiv:2305.05895."
+    },
+    "solver_config_sha256": "0a92ef01c56d385db79967632b462bafbed5322d40987c9c512909587e3eb035",
+    "archived_spec_sha256": "2b62b2226c6e2a191bb4648ba50cfeb41bbd983178bfd929f37ba3f70ec27408",
+    "estimated_terminal_seconds": 3798.346307495609
+  },
+  {
+    "run": "v0-symbolic-s2",
+    "rank": 1,
+    "workspace": "20261121_203435_step_6_d9953e7c23d8",
+    "matched_score": -3.6042710525598257e-12,
+    "original_job_id": "1602592.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-203706-20261121_203435_step_6_d9953e7c23d8-19841",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 2,
+        "unary": [
+          "one",
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp",
+          "sin",
+          "cos"
+        ],
+        "binary": [
+          "add",
+          "multiply"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "1 / (1 + 2.5 * q) ** (0.25 / beta)",
+      "coordinate_nodes": 11,
+      "initial_beta": 0.685,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Hypothesis: on the k axis of s=(1+kq)^(-1/(4beta)), k=1 gave 5.6e-9, k=2.5 gave 1.48e-11 and k=10/3 gave 6.46e-10, so rev6 overshot. Its fixed-window/core ratio fell below 1 (0.967, vs 1.015 at rev5), its worst ratio rose 65x (9.5e-11 to 6.2e-9) and its runner-up terminal was 6.5e-7. So the k optimum is near 2.5, and a single seed-0 run per coordinate is a noisy measurement: each coordinate change also sends the coarse search down a different path. Rev7 keeps rev5's coordinate and changes only the operator set, removing the exact duplicates. Every FEX node is a*op(.)+b, so zero equals one (a constant) and subtract equals add with a negated a. The function class stays the same and the depth-2 assignment space shrinks from 9^6*3^3=1.4e7 to 8^6*2^3=2.1e6 (6.8x), so about 1250 coarse attempts cover proportionally more distinct structures. All winning operators are kept: rev5 used cos, sin, exp and identity with add/subtract; rev6 used sin, cos and identity; rev1 used identity, square, cube, fourth and exp. multiply stays for capacity. Depth 3 is avoided because rev4 was interrupted. Tail prior: f~y^(-p), p=1/beta; the corrections y^(-p), y^(-2), y^(-2p) become s^2, s^2.74, s^4. Origin: s is analytic in q with ds/dq(0)=-0.625/beta, so oddness, f(0)=0 and the slope come from the envelope. Admission checked for beta in [0.25,4] (s(x=1e12)=0.030 at beta=4) in logs/optimize/check_rev7.py. initial_beta 0.685 comes from this run's own fits. Risk: the result is a different deterministic search draw, so it could land below rev5 by luck alone. If so, the next step is a rev5 seed change, not a new coordinate. Priors: Huang-Qin-Wang-Wei ARMA 2024 arXiv:2305.05895; Lushnikov-Silantyev-Siegel JNLS 2021 arXiv:2010.01201; FEX Liang-Yang arXiv:2206.10121."
+    },
+    "solver_config_sha256": "de81f84a70d9cb1f48c2d754117fc94dc3acab57c0e8c4ca5fd72886b4c6d752",
+    "archived_spec_sha256": "ff14201f44745c22285ca9e1fd4c69e288b44d72802432af582e0ddd8592cc0f",
+    "estimated_terminal_seconds": 5926.926507244687
+  },
+  {
+    "run": "v0-symbolic-s2",
+    "rank": 2,
+    "workspace": "20261121_175825_step_4_38273a578af9",
+    "matched_score": -1.4791546047644093e-11,
+    "original_job_id": "1602080.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-180204-20261121_175825_step_4_38273a578af9-19375",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 2,
+        "unary": [
+          "zero",
+          "one",
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp",
+          "sin",
+          "cos"
+        ],
+        "binary": [
+          "add",
+          "multiply",
+          "subtract"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "1 / (1 + 2.5 * q) ** (0.25 / beta)",
+      "coordinate_nodes": 11,
+      "initial_beta": 0.685,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Hypothesis: rev2 (s=(1+q)^(-1/(4b))) lost 3x vs rev1 because of core allocation, not because its tail is wrong. Public evidence: rev2 lowered the fixed-window/core ratio (1.12 -> 1.065, tail better) but core mean rose 3x; its z-placement squeezed y in [0.5,4] into z in [-0.90,0.16] versus rev1's [-0.80,0.65]. Tail prior: f ~ y^(-p), p=1/beta; corrections at relative y^(-p), y^(-2) (Hilbert finite-part moment), y^(-2p). In s ~ y^(-p/2) they are s^2, s^2.74, s^4, so worst term is C^2 (rev1 coordinate: s^1, s^1.37, only C^1). The fixed scale 2.5 (c=0.4) restores rev1's z at y=0.1,0.5,1 (-0.989,-0.778,-0.427 vs -0.991,-0.804,-0.413), and z(y=4)=0.39 vs rev2 0.16. Origin unchanged in kind: s analytic in q, ds/dq(0)=-0.625/beta finite, so oddness, f(0)=0 and slope come from the envelope. Admission checked for beta in [0.25,4] (s(1e12)=0.030 at beta=4) in logs/optimize/check_rev5.py. Depth 2 and the full operator set are kept, because rev3's pruning was not better and rev4's depth 3 did not finish. initial_beta=0.685 comes from this run's own fits. Priors: Huang-Qin-Wang-Wei ARMA 2024 arXiv:2305.05895; Lushnikov-Silantyev-Siegel JNLS 2021 arXiv:2010.01201; FEX Liang-Yang arXiv:2206.10121. Risk: the new branch point at x=+-0.63i lies nearer the real axis than the envelope's +-i. If the core still loses, revert to rev1 and spend the next revision on search (seed or controller) instead."
+    },
+    "solver_config_sha256": "e3781ce9c61067b37e9a683aa15f17d4c2787e04308bef3708265911f8ddc658",
+    "archived_spec_sha256": "a53687244321876305459e4ac892c4b6f15e64f6d4fcd91c02b1a1922b8a7144",
+    "estimated_terminal_seconds": 4061.368122125976
+  },
+  {
+    "run": "v0-symbolic-s2",
+    "rank": 3,
+    "workspace": "20261121_175825_step_4_8013bb878f52",
+    "matched_score": -4.117453220546371e-10,
+    "original_job_id": "1602079.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v0-symbolic-s2/evals/20261121-180125-20261121_175825_step_4_8013bb878f52-845",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 2,
+        "unary": [
+          "zero",
+          "one",
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp"
+        ],
+        "binary": [
+          "add",
+          "multiply",
+          "subtract"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "1 / (1 + q) ** (0.5 / beta)",
+      "coordinate_nodes": 9,
+      "initial_beta": 0.7,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Hypothesis: at depth 2 the rev1 floor (1.738e-9, rms 4.2e-5) is partly a search-coverage limit. The coarse phase gets ~1470 short fits in 1800 s. Depth 3 (rev3) widened the space, fit ~860 trees and had both terminals truncated at ~1200 s (elapsed 4134 s minus 1729 s coarse), and it lost (-2.13e-9). This revision keeps depth 2 (terminals ~920 s, complete) and shrinks the unary alphabet from 9 to 7 ops. A depth-2 tree has 6 unary and 3 binary slots, so the space shrinks by (9/7)^6 ~ 4.5x. Indices 0-6 are unchanged, so rev1's winner (actions 2,3,0,6,4,5,0,6,4 = sq(exp+cube) - fourth(exp+cube)) stays reachable. sin/cos appeared in neither rev1's nor rev3's selected trees, and on z in [-1,1] they duplicate exp and the low powers. Tail prior (own derivation, not reviewed): f ~ c y^(-p), p=1/beta~1.461. For odd f with p>1, Hf is even and integrable with total integral 0, so V(inf)=0 and V ~ y^(1-p) decays. The relative tail corrections are then y^(-p), y^(-2p) and y^(-2) (from the regularized first moment of f in Hf). In s=(1+q)^(-1/(2beta)) these are s, s^2 and s^(2beta)=s^1.37, the same as rev1. Origin: s is analytic in q with ds/dq(0)=-1/(2beta), so oddness, f(0)=0 and a finite slope are kept. Admission was rechecked for beta in [0.25,4] (logs/optimize/check_config.py). Priors: algebraic decay of gCLM self-similar profiles (Huang-Qin-Wang-Wei, ARMA 2024, arXiv:2305.05895). FEX grammar: Liang-Yang, arXiv:2206.10121. Risk: any change sends the seed-0 search down a new path, so one A/B comparison mixes the operator effect with search luck. If the score falls, the floor is the depth-2 tree class, not coverage."
+    },
+    "solver_config_sha256": "9f95bc9080455a21fca281e6fe2a4676f09210201cbd517d57bb0bcd02a44446",
+    "archived_spec_sha256": "80e365b621abf3b08508fa62ec7b0359bb3fbf5084272d7daf26d034d3a993cc",
+    "estimated_terminal_seconds": 4990.786793864068
+  },
+  {
+    "run": "v1-symbolic-s0",
+    "rank": 1,
+    "workspace": "20261122_035800_step_5_7997cffccb0b",
+    "matched_score": -1.9102652581545357e-12,
+    "original_job_id": "1604555.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-040451-20261122_035800_step_5_7997cffccb0b-30352",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 3,
+        "unary": [
+          "identity",
+          "square",
+          "cube",
+          "exp",
+          "sin",
+          "cos"
+        ],
+        "binary": [
+          "add",
+          "multiply",
+          "subtract"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "1 / (1 + 2 * q) ** (1 / (4 * beta))",
+      "coordinate_nodes": 13,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Diagnosis (logs/optimize/localize.py, local re-evaluation of published formula.json only; reproduces public means 8.6585e-12 vs 8.6591e-12 for step 4 and 4.1197e-11 vs 4.1196e-11 for 2c9a). Step 4 (pruned unary, depth 3): origin u=log y<-3 is at roundoff (1e-15). The tail is no longer binding: u>3 has 5.8% of the loss and u>4.5 has 0.9%. 84% is in the core u in [-1,3]. Residual zeros at u=-0.20,0.49,1.12,1.94,3.16,5.33 have equal Chebyshev-angle widths 0.40-0.45, but lobe peaks fall monotonically toward the tail (7.6,7.2,4.9,2.4,0.72,0.065 e-11). Loss share per radian of theta is 0.46,0.43,0.41,0.35,0.25,0.14,0.03 from the origin lobe to the last tail lobe, so the tail gets too much approximation angle. A q-rescale c shifts the theta map rigidly in u by -log(c)/2 and keeps the tail analytic structure (y^-1/beta = s^2 * analytic(s^(4 beta))). The L1 mismatch between theta widths and share-proportional widths is 0.911 rad at c=1, 0.758 at 1.5, 0.658 at 2 (minimum) and 0.715 at 3 (logs/optimize/realloc.py). Conflicting evidence: for 2c9a (depth 3 with zero/one, tail lobe share 20%) c=1 is balanced (0.676; 0.865 at c=2), and the step-3 worker found c=1 balanced for depth-2 2ca1. Those trees were capacity-poor (2c9a wasted 2 of 8 leaves on constants), so they stayed tail-limited. The pruned grammar always gives 8 nonconstant leaves, as in step 4. Hypothesis: at full depth-3 capacity the tail is cheap, and moving about 0.2 rad of theta from the core-4 and tail lobes to the origin/core lobes lowers the residual mean. Target: physics residual; gauges are exact by construction. Risks: terminal results vary 40x within one run (-3.7e-10 vs -8.7e-12 in step 4), so any change is confounded with search luck. A tail-limited tree (2c9a-like) would do worse with c=2. Priors: far-field y^(-1/beta) with the y^(-n/beta-2m) double series (Lushnikov, Silantyev, Siegel, J. Nonlinear Sci. 2021); FEX grammar (Liang and Yang, arXiv:2206.10121); Chebyshev alternation and mapped-Chebyshev coordinate balancing (Boyd, Chebyshev and Fourier Spectral Methods, 2001, ch. 17, rational maps for infinite intervals)."
+    },
+    "solver_config_sha256": "f6830b19c869fdb95ce235f099f741ba242d857d76f24c4f0e5c637fb47746fa",
+    "archived_spec_sha256": "9ff7a01d90044ec7582b8f82560ceec377ee7286ab9cf76a6bee6e1a266aae49",
+    "estimated_terminal_seconds": 7465.171460066001
+  },
+  {
+    "run": "v1-symbolic-s0",
+    "rank": 2,
+    "workspace": "20261122_051414_step_6_86d6e2d8eaad",
+    "matched_score": -8.29346756240526e-12,
+    "original_job_id": "1605051.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-051752-20261122_051414_step_6_86d6e2d8eaad-19959",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 3,
+        "unary": [
+          "identity",
+          "square",
+          "cube",
+          "exp",
+          "sin"
+        ],
+        "binary": [
+          "add",
+          "multiply",
+          "subtract"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "1 / (1 + 2 * q) ** (1 / (4 * beta))",
+      "coordinate_nodes": 13,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Diagnosis (logs/optimize/localize_1b70.out, lobes_1b70.out; re-evaluation of the published closed form, no search or fit; 1.189e-11 vs public 1.201e-11). The c=2 map did what it was meant to outside the core: mean r in log y [-2,0] fell from 1.95e-11 (3eca) to 2.98e-12, in [2,4] from 8.9e-12 to 2.1e-12, in [4,6.55] from 1.5e-12 to 3.6e-13; origin stays at the 2e-13 roundoff floor. But the selected tree lost oscillations in the core: only 5 zeros (3eca had 7), and one wide lobe over log y [-0.06,2.19] (dtheta 1.25) with peak 1.9e-10 carries 93% of the loss. So the regression is a property of the tree the search found, not of the map. Both runs show the same pattern: terminal-00 is 10-40x worse than terminal-01, so the outcome is decided by which structure the coarse search samples (about 630 attempts, about 63 controller updates at lr 0.002, which is close to random sampling). Change: drop cos. Each FEX unary node is a*op(child)+b, and every internal child already has an affine bias, so cos(child)=sin(child+pi/2) is exactly reachable; at a leaf, cos(z)=sin(1*z+pi/2) needs one extra level. Removing it shrinks the unary choice per slot from 6 to 5 (roughly (5/6)^14 ~ 0.08 of the depth-3 tree space) and raises the density of sin(poly(z)) shapes, the shapes that give equal ripple in theta=arccos z. exp is kept because leaf exp(z) carries all powers of z and has no cheap equivalent. Target: physics residual mean (gauges are exact by construction). Prediction: 7 or more zeros with near-equal core peaks; tail and origin bands stay at or below the 1b70 levels. Risks: a pi/2 phase must be learned from coefficients initialized near 0 (initial_sd 0.1); short coarse fits may undervalue cos-like structures. Search variance is larger than the expected gain, so judge by the lobe structure as well as the score. Priors: far-field y^(-1/beta) envelope with y^(-1/beta), y^(-2) correction series (Lushnikov, Silantyev, Siegel, J. Nonlinear Sci. 31, 2021); map scaling (Boyd, J. Comput. Phys. 45, 1982; Chebyshev and Fourier Spectral Methods, 2001, ch. 17); FEX grammar and node form (Liang and Yang, arXiv:2206.10121)."
+    },
+    "solver_config_sha256": "d4b01f0a613a244308fd9a1d225527f0a1c9e6a8f01133be2c4019cc48d4f47d",
+    "archived_spec_sha256": "b02b4b76967fa213f81446ba2e5058c22f86c0432c0c0ceb4c3eb7cfababdbc8",
+    "estimated_terminal_seconds": 7529.211591884212
+  },
+  {
+    "run": "v1-symbolic-s0",
+    "rank": 3,
+    "workspace": "20261122_023231_step_4_510b0cb8b7fd",
+    "matched_score": -8.659063889504713e-12,
+    "original_job_id": "1604023.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v1-symbolic-s0/evals/20261122-023641-20261122_023231_step_4_510b0cb8b7fd-28159",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 3,
+        "unary": [
+          "identity",
+          "square",
+          "cube",
+          "exp",
+          "sin",
+          "cos"
+        ],
+        "binary": [
+          "add",
+          "multiply",
+          "subtract"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "1 / (1 + q) ** (1 / (4 * beta))",
+      "coordinate_nodes": 11,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Diagnosis. Parent 2ca1 (depth 2) residual 3.01e-11 is equal-share across 7 lobes (shares 0.10-0.19) with zeros in z=1-2s at -1.00,-0.88,-0.63,-0.33, 0.05,0.47,0.84. In Chebyshev angle theta=arccos z these lobes have nearly uniform widths 0.35-0.51 for s=(1+q)^(-1/(4beta)); rescaling q by c=2 or 4 makes them less uniform (0.33-0.61, 0.29-0.80) and c=0.5 likewise (logs/optimize/lobes.py), so the coordinate is balanced and capacity is binding. Depth 3 (sibling 2c9a) should add capacity but scored 4.1e-11: only 666 coarse attempts over 9^14*3^7 ~ 5e16 trees, and its selected tree spent 2 of 8 leaves on the constant ops zero/one (0.026*0, -0.043*1 inside a multiply), i.e. degenerate capacity. No depth-2 winner (d727, 2302, 2ca1) ever used zero or one. fourth is redundant at depth 3 since affine-wrapped square(square) contains it. Hypothesis: with unary {identity, square, cube, exp, sin, cos} every depth-3 tree has 8 nonconstant leaves and nonlinear composition; unary space shrinks by (9/6)^14 ~ 290x, so the coarse controller samples non-degenerate structures, and the terminal fit gets the full depth-3 capacity, lowering the equal-ripple level below 3e-11. identity is kept so depth-2-like trees remain reachable (affine pass-through). Target: physics residual mean; gauges exact by construction. Risks: the space is still ~1e15, so the result is search-limited and seed-dependent; nested exp may be ill-conditioned; the terminal fit (~1170 s of 1200 s in all runs, evaluator-dominated) may stop before 20000 updates. Priors: power-law far field y^(-1/beta) and y^(-1/beta), y^(-2) tail double series (Lushnikov, Silantyev, Siegel, J. Nonlinear Sci. 2021); FEX grammar (Liang and Yang, Finite Expression Method, arXiv:2206.10121); Chebyshev alternation/equal-ripple diagnosis (standard approximation theory)."
+    },
+    "solver_config_sha256": "1c4c5eae5e96a63cb13b55bbf0220b4b2ab891f7cf640b065f4b4ab15d613c46",
+    "archived_spec_sha256": "2d6bfc2a30cbcd0a22807d01197d7ea05d875bfd70a050d289fa3c0d504e8bf9",
+    "estimated_terminal_seconds": 8247.088765529734
+  },
+  {
+    "run": "v1-symbolic-s1",
+    "rank": 1,
+    "workspace": "20261122_023514_step_4_4e2e2ce50818",
+    "matched_score": -3.654887966054191e-12,
+    "original_job_id": "1604036.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-023854-20261122_023514_step_4_4e2e2ce50818-6731",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 2,
+        "unary": [
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp",
+          "sin",
+          "cos"
+        ],
+        "binary": [
+          "add",
+          "subtract"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "(1 + q) ** (-1 / (4 * beta))",
+      "coordinate_nodes": 10,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Hypothesis: step 3 (s=(1+q)^(-1/(4beta)), FEX d2, unary without zero/one, loss 3.655e-12, beta 0.6845146) is limited by the core structure the coarse search finds. Tail and origin are not the limit. Public diagnostic (independent circle-map Hilbert rebuild of the public formula, reproduces 3.656e-12): origin log y<-3 contributes 0%; core log y in [-3,2] contributes 92% as a +-4e-6 signed relative oscillation with about 8 sign changes; log y>2 contributes 8%. The far-tail residual is -3.8e-7 at y~1e3 (spurious s-linear term, negligible in the window). The terminals differ by 275x (3.65e-12 vs 1.0e-9), and step 2's differed by 100x, so the search's structure choice dominates. Only ~1040 of 3^3*7^6 = 3.2M depth-2 structures are tried in 1800 s. Change: binary {add, multiply, subtract} -> {add, subtract}. In FEX every child of a binary node is a unary node a*op(.)+b, so subtract(U, W) = add(U, W') with W' = -W, which is the same unary node with coefficients negated. The init is symmetric (sd 0.1), so add and subtract are the same function class with the same init distribution. Under the old uniform prior an all-additive depth-2 tree (3 binary slots) had probability (2/3)^3 = 0.30; now it is 1. The search therefore concentrates on the class that holds both recent winners (step 2: subtract/add/add with sin, cos, cube, square, fourth; step 3: add/add/add with exp, square, cube, cos). Products of leaves remain available inside square(u+v), and exp(u+v) = e^u * e^v gives multiplicative structure. Subtract is kept although redundant, to avoid a one-choice categorical edge case in the controller. Coordinate, depth, unary set, seed, budget and initial_beta (the run's own step-1..3 public beta) are unchanged, so the effect is attributable. Risks: some multiplicative structures (e.g. cos(z)*exp(z^3)) become unreachable except through exp/square; step 1's winner's binary ops are not published here; one run with 100-275x terminal spread is weak evidence either way."
+    },
+    "solver_config_sha256": "a145a07ef5b6e1298858abca767b97a5e55d5ad04221382abb6dc3628409127c",
+    "archived_spec_sha256": "2592316b5ac0f5558491f08efc2e197ffeebf6342f4f7e3e35a55eae5428caa4",
+    "estimated_terminal_seconds": 4544.2760743448025
+  },
+  {
+    "run": "v1-symbolic-s1",
+    "rank": 2,
+    "workspace": "20261122_012059_step_3_af7493023f3c",
+    "matched_score": -3.654944757323512e-12,
+    "original_job_id": "1603658.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-012430-20261122_012059_step_3_af7493023f3c-16824",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 2,
+        "unary": [
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp",
+          "sin",
+          "cos"
+        ],
+        "binary": [
+          "add",
+          "multiply",
+          "subtract"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "(1 + q) ** (-1 / (4 * beta))",
+      "coordinate_nodes": 10,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Hypothesis: step 2 (s=(1+q)^(-1/(4beta)), FEX d2 all ops, loss 3.0004e-11, beta 0.684516) is now limited by core structure found by the search, not by the tail coordinate. Public diagnostic (logs/optimize/residual_diag.py, independent circle-map Hilbert rebuild of the public formula, reproduces 3.0016e-11 vs 3.0004e-11): the step-1 y^-2 lobe at log y 3-4.5 is gone. About 70% of the assessment-window sum is a core oscillation of +-1e-5 (signed relative residual) over log y in [-3, 2.5] with about 7 sign changes. That is ordinary approximation error of the selected tree. A smaller tail lobe (-6e-6 at y=150, decay slope 0.13 -> 0.58 rising toward alpha/2=0.73) is a spurious linear-in-s term (relative y^-alpha/2, coefficient ~1e-3), about 15-20% of the loss. The two step-2 terminals differ by 100x (3.0e-11 vs 3.2e-9), so the structure the coarse search finds dominates. Change: unary set minus {zero, one}. In FEX each unary node is a*op(.)+b. A zero/one leaf yields only a constant c, and binary(u, c) for add/subtract/multiply equals a single node a'*op+b'. A constant leaf is also identity with a=0. So the depth-2 function class is unchanged and the leaf-choice space shrinks 4.5x (9^6 -> 7^6), giving more effective coverage in the same 1800 s. The transcendental ops stay because the winners differ: step 1 used exp, step 2 used sin/cos, and both used square/cube/fourth. Coordinate, depth, seed, budget and initial_beta (own step-1/2 public beta) are unchanged so the effect is attributable. Risks: a constant previously exact via `zero` must now be fitted (a->0); single-run search variance is large (100x terminal spread), so one run is weak evidence."
+    },
+    "solver_config_sha256": "336faf0d2543e9e4ea3911b63cc426c596e0790efa476dc467789d9968a207b1",
+    "archived_spec_sha256": "da750cfbc704c406fdc5494234466ed9eefa17b1ebf9907a33d72c19e2fa6825",
+    "estimated_terminal_seconds": 5008.348330508862
+  },
+  {
+    "run": "v1-symbolic-s1",
+    "rank": 3,
+    "workspace": "20261122_051257_step_6_13a8f8c4c1e8",
+    "matched_score": -6.161106252464855e-12,
+    "original_job_id": "1605050.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v1-symbolic-s1/evals/20261122-051635-20261122_051257_step_6_13a8f8c4c1e8-26419",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 2,
+        "unary": [
+          "identity",
+          "square",
+          "cube",
+          "exp",
+          "cos"
+        ],
+        "binary": [
+          "add",
+          "subtract"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "(1 + q) ** (-1 / (4 * beta))",
+      "coordinate_nodes": 10,
+      "initial_beta": 0.6845,
+      "seed": 1,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Hypothesis: at s=(1+q)^(-1/(4beta)), FEX d2, the score is set by which depth-2 tree the coarse sampler draws, and the sampler is close to uniform. Evidence: (i) fixed config, seed 0 -> 1 moved the loss 3.65e-12 -> 2.73e-10 (75x; terminals 2.7e-10/3.7e-10); (ii) the six terminal origins so far (proposals 35, 598, 509, 598, 352, 71 of ~1100) all lie in the first 55% of the stream, so the controller (lr 0.002, ~110 batch updates) does not visibly concentrate. Under near-uniform sampling the expected best of ~1100 draws rises with the density of good trees in the space. Change: unary {identity,square,cube,fourth,exp,sin,cos} -> {identity,square,cube,exp,cos} (leaf/internal patterns 7^6=117649 -> 5^6=15625; only (5/7)^6=13% of old draws were in this class). Why sin: at internal nodes the argument is a sum of two leaves a*op(z)+b with free biases, so sin(u)=cos(u-pi/2) is exactly the same class as cos; at leaves sin(z) on z in [-1,1] is close to odd polynomials already spanned by identity+cube. Why fourth: it appears in no winner since the current coordinate except step 2's; z^4 is spanned by square-of-sum and cos leaves. The best tree found (step 3/4, 3.65e-12: add(exp(add(id, cube)), square(add(cos,id)))) stays in the class; step 5's winner (uses sin) does not. Seed 1 kept so that step 5 (2.73e-10) is the paired control. Coordinate, depth, binary set, budget and initial_beta (own public fitted beta, steps 1-5: 0.68450-0.68452) unchanged. Public diagnostic of step 5 (independent circle-map Hilbert rebuild, 2.727e-10): origin log y<-3 ~0%; core [-3,2] ~70% with signed residual +-2..4e-5; a single-sign tail lobe -2e-5 at y~150 decaying ~y^-0.5 (spurious low-order s term: E'(z=1) not ~0), versus -3.8e-7 for the 3.65e-12 profile. So tail behaviour is also structure-dependent. Risks: one draw; good structures using sin/fourth (step 2: 3.0e-11) become unreachable; if the controller does learn, pruning mainly helps early batches."
+    },
+    "solver_config_sha256": "cf827f85f4a53457db20c78001518e3935c3dbfd44401c82abbdb9faae102f8d",
+    "archived_spec_sha256": "d0d232dbcf0e6e57bdc0878881fa5671a396d85619d56321578d69ac3dbaa153",
+    "estimated_terminal_seconds": 3756.77765737148
+  },
+  {
+    "run": "v1-symbolic-s2",
+    "rank": 1,
+    "workspace": "20261122_061912_step_4_f809a8893897",
+    "matched_score": -3.654887966054191e-12,
+    "original_job_id": "1605136.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-062102-20261122_061912_step_4_f809a8893897-5125",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 2,
+        "unary": [
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp",
+          "sin",
+          "cos"
+        ],
+        "binary": [
+          "add",
+          "multiply",
+          "subtract"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "(1 + q) ** (-1 / (4 * beta))",
+      "coordinate_nodes": 10,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Rev4. History (FEX d2, seed 0, 1800s, pool 2; best/other terminal): 1/(1+q) -5.07e-7; 1/sqrt(1+q) -6.68e-9/-1.69e-8; (1+q)^(-1/(2b)) -1.74e-9/-2.39e-8; (1+q)^(-1/(4b)) -2.93e-11/-3.20e-9; (1+q)^(-1/(5.99b)) -1.04e-9/-7.39e-9. Gauges exact and all resolution checks pass in every run, beta 0.6845 stable, so score = equation residual. Tail prior: odd f ~ C y^-p, p=1/beta; Hf = c1 y^-p + c2 y^-2 + ...; int g = 0 so V_inf = 0; relative tail corrections y^-(m p + 2n). In s=(1+q)^(-1/(4b)) ~ y^(-p/2) these are s^2, s^2.74, s^4. Going to r=p/3 made the tail smoother but lost 35x, so the tail exponent is no longer the binding limit. The log-radius window [-8.46, 6.55] is mostly core and origin, and r=p/3 spends less of z on it. Change: revert to 1/(4b) and remove the zero/one unary ops. They are pure constants under a*op+b, and identity with a=0 reproduces them, so expressiveness is unchanged while the controller's per-node branching falls 9->7. Hypothesis: a more efficient coarse search finds better depth-2 trees at the best coordinate. Admission: 10 nodes, s(0)=1, monotone, s(1e12) <= 0.032 for beta 0.25..4, ds/dq(0) = -1/(4b). Risk: the terminal spread within one search is up to 100x, so the gain may be seed luck. The 1/(4b) score itself has only one sample."
+    },
+    "solver_config_sha256": "c27c8c4a8f085dedc2d7456bc4ebc8e4ca681706fdd299d0dd0ebcbc5666d1a4",
+    "archived_spec_sha256": "d85281f9d402d133d1190a2028933f8c99129ac1d3ce976d7cd7dedca810e887",
+    "estimated_terminal_seconds": 4833.427245721454
+  },
+  {
+    "run": "v1-symbolic-s2",
+    "rank": 2,
+    "workspace": "20261122_051104_step_3_ecc59e0a36b8",
+    "matched_score": -1.1938262016813211e-11,
+    "original_job_id": "1605046.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-051353-20261122_051104_step_3_ecc59e0a36b8-10987",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 2,
+        "unary": [
+          "zero",
+          "one",
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp",
+          "sin",
+          "cos"
+        ],
+        "binary": [
+          "add",
+          "multiply",
+          "subtract"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "(1 + 2 * q) ** (-1 / (6 * beta))",
+      "coordinate_nodes": 12,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Rev3. History (FEX d2, all ops, seed 0, 1800s, pool 2; gauges exact so score = residual): 1/(1+q) -5.07e-7; 1/sqrt(1+q) -6.68e-9; (1+q)^(-1/(2b)) -1.74e-9; (1+q)^(-1/(4b)) -2.93e-11 (second terminal -3.2e-9, so within-run spread ~100x). Tail theory (self-derived): odd f ~ C y^-p, p=1/beta~1.461; g=-Hf even ~ c1 y^-p + c2 y^-2; integral of g = 0 so V_inf=0, V ~ y^(1-p), y^-1; relative tail corrections y^-(m p + 2n). Coordinate s ~ y^(-p/k) maps these to s^(k m/2 + k beta n). k=4 gave first non-integer exponent 2.74 and a 60x gain over k=2 (1.37). This run: k=6, s=(1+2q)^(-1/(6b)): y^-p -> s^3, y^-2 -> s^4.11, first non-integer 4.11. Plain (1+q)^(-1/(6b)) is rejected at beta=4 (s(1e12)=0.10000000000000002); the factor 2 gives 0.0972 and only adds q^-1 ~ s^(6b) terms, already in the y^-2 class. ds/dq(0) = -1/(3b), finite. Cost: E must have E'(0)=E''(0)=0 at s=0 (z=1) to avoid spurious y^(-p/3), y^(-2p/3) tail terms - two soft constraints vs one at k=4. Risk: one cold search; seed/landscape spread is ~100x, so a single worse result does not refute the exponent hypothesis; compare against 2.93e-11 and 3.2e-9."
+    },
+    "solver_config_sha256": "a004b64c2fc7b34416bdec64a8776856ab2f8404929666d4acee4a781cb43e11",
+    "archived_spec_sha256": "020921f5008b807f080d9b82d87973ecebdb410ddce3557d5c337835acccc193",
+    "estimated_terminal_seconds": 4099.974447137676
+  },
+  {
+    "run": "v1-symbolic-s2",
+    "rank": 3,
+    "workspace": "20261122_073216_step_5_27388b168df2",
+    "matched_score": -2.362577892492045e-11,
+    "original_job_id": "1605314.<pbs-server>",
+    "source": "<scratch>/ablation/runs/v1-symbolic-s2/evals/20261122-073548-20261122_073216_step_5_27388b168df2-12756",
+    "solver_spec": {
+      "solver": "fex",
+      "settings": {
+        "depth": 3,
+        "unary": [
+          "identity",
+          "square",
+          "cube",
+          "fourth",
+          "exp",
+          "sin",
+          "cos"
+        ],
+        "binary": [
+          "add",
+          "multiply",
+          "subtract"
+        ],
+        "initial_sd": 0.1,
+        "temperature": 5.0,
+        "exploration": 0.1,
+        "retained_fraction": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 10
+      },
+      "coordinate": "(1 + q) ** (-1 / (4 * beta))",
+      "coordinate_nodes": 10,
+      "initial_beta": 0.6845,
+      "seed": 0,
+      "coarse_seconds": 1800.0,
+      "pool": 2,
+      "notes": "Rev5: rev4 (FEX d2, s=(1+q)^(-1/(4b)), unary {identity,square,cube,fourth,exp,sin,cos}, seed 0, 1800 s, pool 2) scored -3.65e-12 (other terminal -1.01e-9; 280x within-run spread). Only change: depth 3. Hypothesis: residual is expressivity-limited (13-coef depth-2 tree must emulate the C^2 s^2.74 tail term and the core). Rev4 tree has dE/ds(0)=3e-4, so the spurious y^(-p/2) term is already suppressed. Risk: slower terminal updates truncate the cosine schedule; fewer coarse attempts. initial_beta from own public fits 0.68448-0.68495; no reference data used."
+    },
+    "solver_config_sha256": "9480225cb803a3356872c5f895acda29769152015e6778b0a900764f5ebe4347",
+    "archived_spec_sha256": "b32808996afbdf9b7b5284be450c9d667d8f08d77c4cf0ea367cd876d197ab6e",
+    "estimated_terminal_seconds": 8481.65781043816
+  }
+]
